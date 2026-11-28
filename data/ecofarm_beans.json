@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-11-27T19:31:19",
+  "updated_at": "2026-11-28T19:31:07",
   "seller": "Nanjing Eco Farm Trading Co., Ltd. (南京意可坊进出口贸易有限公司)",
   "note": "Green beans per pack (bukan per lb) — harga Taobao apa adanya, CNY",
   "sources": [
@@ -174,21 +174,6 @@
    "url_verified": false
   },
   {
-   "lot": "2026空运 埃塞 西达摩 歌塔 74158 厌氧日晒 G1",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Ethiopia",
-   "process": "74158 · Anaerobic natural",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥280 / pack",
-   "price_cny": 280.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/V05ncU5vRnJsb0NUU1pyU2JEM0tFUT09.htm",
-   "url_verified": false
-  },
-  {
    "lot": "2026空运埃塞 瑰夏村 金标 奥马/苏尔玛 瑰夏1931 日晒G1",
    "roaster": "Ecofarm 意可坊",
    "origin": "Ethiopia",
@@ -339,6 +324,21 @@
    "url_verified": false
   },
   {
+   "lot": "2026肯尼亚 咖穆古 SL28&鲁伊鲁11&巴蒂安 水洗AA",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Kenya",
+   "process": "SL28 · Washed",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥145 / pack",
+   "price_cny": 145.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/NGZCRmtlZXVJT1V2bWZwTU5uYVRtdz09.htm",
+   "url_verified": false
+  },
+  {
    "lot": "2026肯尼亚 佳琪莎 SL28&SL34&鲁伊鲁11 水洗 AA",
    "roaster": "Ecofarm 意可坊",
    "origin": "Kenya",
@@ -444,24 +444,9 @@
    "url_verified": false
   },
   {
-   "lot": "2026肯尼亚 麒麟雅加 #2676 SL28&SL34&鲁伊鲁11 水洗 AA",
+   "lot": "2026 巴拿马 芭芭拉庄园 宝藏地块 Lot1 卡杜艾 水洗 SHB",
    "roaster": "Ecofarm 意可坊",
-   "origin": "Kenya",
-   "process": "SL28 · Washed",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥145 / pack",
-   "price_cny": 145.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/WW9mRkl4NEk5K2tnbmFjc09xY0l3QT09.htm",
-   "url_verified": false
-  },
-  {
-   "lot": "2026 巴\u0000\u0000拿马 芭芭拉庄园 宝藏地块 Lot1 卡杜艾 水洗 SHB",
-   "roaster": "Ecofarm 意可坊",
-   "origin": null,
+   "origin": "Panama",
    "process": "Catuai · Washed",
    "tasting_notes": [],
    "score": null,
@@ -486,21 +471,6 @@
    "price_cny": 280.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/dG10bXdudEtkT3ZMc3FJdTlKbGlHdz09.htm",
-   "url_verified": false
-  },
-  {
-   "lot": "2026空运巴拿马加里多 帕洛玛尔-坎特拉Lot#3瑰夏水洗SHB",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Panama",
-   "process": "Geisha · Washed",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥500 / pack",
-   "price_cny": 500.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/WHU1ellCWFdsUnU3WUtQNFNrWFpPdz09.htm",
    "url_verified": false
   },
   {
@@ -864,18 +834,18 @@
    "url_verified": false
   },
   {
-   "lot": "2026空运哥斯达黎加 翡翠庄园 E-Z0743 瑰夏 白蜜 SHB",
+   "lot": "2026空运 巴拿马 东本杰庄园 美景/面纱/寂静地块 瑰夏",
    "roaster": "Ecofarm 意可坊",
-   "origin": "Costa Rica",
+   "origin": "Panama",
    "process": "Geisha",
    "tasting_notes": [],
    "score": null,
    "arrival": null,
    "price_per_lb": null,
-   "price_display": "¥480 / pack",
-   "price_cny": 480.0,
+   "price_display": "¥580 / pack",
+   "price_cny": 580.0,
    "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/ck0xaVZ2dExNTGJTay9HTXRtbjRlZz09.htm",
+   "url": "https://www.taobao.com/list/item/OUZNTC9OcEdjbkpKRHJzQTRpQnpLZz09.htm",
    "url_verified": false
   }
  ]
