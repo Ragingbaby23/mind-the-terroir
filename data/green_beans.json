@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-11-28T19:31:51",
+  "updated_at": "2026-11-29T19:32:10",
   "note": "Green beans: beans mentah, untuk roaster. Shrub/C2C per lb USD; Ecofarm per pack CNY",
   "sources": [
    "sweetmarias.com (Coffee Shrub)",
@@ -5963,21 +5963,6 @@
    "url_verified": false
   },
   {
-   "lot": "2026海运 埃塞俄比亚 古伎 燃情琥珀 74110 厌氧日晒 G1",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Ethiopia",
-   "process": "74110 · Anaerobic natural",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥160 / pack",
-   "price_cny": 160.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/TnEvWGtBQWR0MHR2L2lSYXJ6Uk1idz09.htm",
-   "url_verified": false
-  },
-  {
    "lot": "2026空运巴拿马 芭芭拉 宝藏地块 Lot9 瑰夏 水洗 SHB",
    "roaster": "Ecofarm 意可坊",
    "origin": "Panama",
@@ -6023,6 +6008,21 @@
    "url_verified": false
   },
   {
+   "lot": "2026肯尼亚 麒麟雅加 #2676 SL28&SL34&鲁伊鲁11 水洗 AA",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Kenya",
+   "process": "SL28 · Washed",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥145 / pack",
+   "price_cny": 145.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/WW9mRkl4NEk5K2tnbmFjc09xY0l3QT09.htm",
+   "url_verified": false
+  },
+  {
    "lot": "2026 巴拿马 芭芭拉庄园 宝藏地块 Lot1 卡杜艾 水洗 SHB",
    "roaster": "Ecofarm 意可坊",
    "origin": "Panama",
@@ -6050,6 +6050,21 @@
    "price_cny": 280.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/dG10bXdudEtkT3ZMc3FJdTlKbGlHdz09.htm",
+   "url_verified": false
+  },
+  {
+   "lot": "2026空运巴拿马加里多 帕洛玛尔-坎特拉Lot#3瑰夏水洗SHB",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Panama",
+   "process": "Geisha · Washed",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥500 / pack",
+   "price_cny": 500.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/WHU1ellCWFdsUnU3WUtQNFNrWFpPdz09.htm",
    "url_verified": false
   },
   {
