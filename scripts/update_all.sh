@@ -7,7 +7,9 @@
 # dari nggak update), TAPI total hasil nyaris 0 = jangan deploy.
 
 set -u
-cd /root/projects/mind-the-terroir
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+REPO_ROOT="$(git -C "$SCRIPT_DIR" rev-parse --show-toplevel 2>/dev/null || (cd "$SCRIPT_DIR/.." && pwd))"
+cd "$REPO_ROOT" || exit 1
 LOG=/tmp/mtt_update.log
 stamp() { date -u +"%Y-%m-%dT%H:%M:%SZ"; }
 say() { echo "[$(stamp)] $*" | tee -a "$LOG"; }
