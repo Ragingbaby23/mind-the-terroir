@@ -1,0 +1,176 @@
+name: Update Catalog & Deploy Pages
+
+on:
+  schedule:
+    # Daily at 01:00 UTC (08:00 WIB)
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Run fetch, validation, and render without committing or deploying"
+        required: false
+        type: boolean
+        default: false
+      enrich_limit:
+        description: "Maximum number of new LLM calls for enrichment (cost control)"
+        required: false
+        type: string
+        default: "50"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: catalog-update
+  cancel-in-progress: false
+
+jobs:
+  update-catalog:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+
+    steps:
+      - name: Checkout main branch
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Fetch catalog sources
+        run: |
+          python scripts/fetch_roasters.py || echo "::warning::fetch_roasters.py failed; continuing with existing data"
+          python scripts/fetch_images.py || echo "::warning::fetch_images.py failed; continuing"
+          python scripts/fetch_ecofarm.py || echo "::warning::fetch_ecofarm.py failed; continuing with existing data"
+          python scripts/green_beans.py || echo "::warning::green_beans.py failed; continuing with existing data"
+
+      - name: Validate catalog guard rails
+        id: guard
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          MIN_ROASTED = 20
+          MIN_GREEN = 100
+
+          beans_data = json.loads(Path("data/beans.json").read_text(encoding="utf-8"))
+          green_data = json.loads(Path("data/green_beans.json").read_text(encoding="utf-8"))
+
+          beans = beans_data.get("beans")
+          lots = green_data.get("lots")
+          if not isinstance(beans, list) or not isinstance(lots, list):
+              raise SystemExit("ABORT: invalid catalog schema in data/beans.json or data/green_beans.json")
+
+          roasted_count = len(beans)
+          green_count = len(lots)
+          print(f"Catalog counts: roasted={roasted_count}, green={green_count}")
+
+          if roasted_count < MIN_ROASTED or green_count < MIN_GREEN:
+              raise SystemExit(
+                  f"ABORT: catalog counts below guard rail thresholds "
+                  f"(roasted={roasted_count} < {MIN_ROASTED} or green={green_count} < {MIN_GREEN})"
+              )
+
+          github_output = os.environ.get("GITHUB_OUTPUT")
+          if github_output:
+              with open(github_output, "a", encoding="utf-8") as fh:
+                  fh.write(f"roasted={roasted_count}\n")
+                  fh.write(f"green={green_count}\n")
+          PY
+
+      - name: Enrich catalog (optional)
+        env:
+          GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          LLM_PROVIDER: ${{ vars.LLM_PROVIDER || 'gemini' }}
+          ENRICH_LIMIT: ${{ inputs.enrich_limit || '50' }}
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+        run: |
+          if [ -z "${GOOGLE_API_KEY:-}" ] && [ -z "${OPENAI_API_KEY:-}" ]; then
+            echo "Skipping enrichment: no GOOGLE_API_KEY or OPENAI_API_KEY configured."
+            exit 0
+          fi
+
+          if ! [[ "$ENRICH_LIMIT" =~ ^[0-9]+$ ]]; then
+            echo "::error::Invalid enrich_limit value; expected a non-negative integer."
+            exit 1
+          fi
+
+          args=(--limit "$ENRICH_LIMIT")
+          if [ "$DRY_RUN" = "true" ]; then
+            args+=(--dry-run)
+          fi
+
+          python scripts/enrich_beans.py "${args[@]}" || echo "::warning::enrich_beans.py failed; continuing without enrichment"
+
+      - name: Render and verify static site
+        run: |
+          python site/generate.py
+          python - <<'PY'
+          from pathlib import Path
+
+          html = Path("site/index.html").read_text(encoding="utf-8")
+          assert len(html) > 1000, "Generated site/index.html is unexpectedly small"
+          assert "<!DOCTYPE html>" in html, "Missing DOCTYPE in site/index.html"
+          assert "Mind the Terroir" in html, "Missing site title in site/index.html"
+          print(f"Verified site/index.html ({len(html)} bytes)")
+          PY
+
+      - name: Commit and push updates to main
+        env:
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+          ROASTED_COUNT: ${{ steps.guard.outputs.roasted }}
+          GREEN_COUNT: ${{ steps.guard.outputs.green }}
+        run: |
+          if [ "$DRY_RUN" = "true" ]; then
+            echo "Dry run enabled; skipping commit and push to main."
+            git status --short
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add data/ site/index.html
+          if git diff --cached --quiet; then
+            echo "No catalog changes to commit."
+          else
+            git commit -m "daily auto-update: roasted ${ROASTED_COUNT} + green ${GREEN_COUNT} $(date -u +%F)"
+            git push origin HEAD:main
+          fi
+
+      - name: Deploy site to gh-pages
+        env:
+          DRY_RUN: ${{ inputs.dry_run || 'false' }}
+        run: |
+          if [ "$DRY_RUN" = "true" ]; then
+            echo "Dry run enabled; skipping gh-pages deployment."
+            exit 0
+          fi
+
+          TMP_SITE="$(mktemp -d)"
+          cp site/index.html "$TMP_SITE/index.html"
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git checkout --orphan gh-pages
+          git rm -rf --cached . >/dev/null
+          git clean -fdx >/dev/null
+          cp "$TMP_SITE/index.html" index.html
+          rm -rf "$TMP_SITE"
+
+          git add index.html
+          git commit -m "gh-pages: daily render $(date -u +%F)"
+          git push --force origin gh-pages
