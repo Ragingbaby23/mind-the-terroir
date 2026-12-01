@@ -35,6 +35,14 @@ if [ "$ROASTED" -lt 20 ] || [ "$GREEN" -lt 100 ]; then
     exit 1
 fi
 
+# ---------- 2.5 ENRICH (opsional; skip aman tanpa API key / mode no_agent) ----------
+if [ -n "${GOOGLE_API_KEY:-}" ] || [ -n "${OPENAI_API_KEY:-}" ]; then
+    say "enrich beans (LangChain structured extraction)..."
+    python3 scripts/enrich_beans.py >>"$LOG" 2>&1 || say "PERINGATAN: enrich_beans gagal (lanjut tanpa enrichment)"
+else
+    say "skip enrich_beans (no_agent / API key tidak diset)"
+fi
+
 # ---------- 3. RENDER ----------
 say "render site..."
 python3 site/generate.py >>"$LOG" 2>&1 || { say "ABORT: render gagal"; exit 1; }
