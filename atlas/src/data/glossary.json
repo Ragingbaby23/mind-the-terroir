@@ -1,0 +1,226 @@
+[
+  {
+    "id": "mucilage",
+    "term": {
+      "en": "Mucilage (Mesocarp)",
+      "id": "Musilase (Lendir Buah / Mesokarp)"
+    },
+    "category": "biochemistry",
+    "shortDef": {
+      "en": "The sticky, sugar- and pectin-rich gelatinous layer surrounding the coffee parchment inside the cherry.",
+      "id": "Lapisan lengket mirip gel yang kaya gula dan pektin, menyelimuti kulit tanduk (parchment) di dalam buah kopi."
+    },
+    "labNote": {
+      "en": "Composed of roughly 84% water, 9% pectin polysaccharides, and 4–5% reducing sugars (glucose, fructose) plus sucrose. It is the primary carbon substrate for yeasts and lactic acid bacteria during wet, honey, and natural fermentations.",
+      "id": "Tersusun atas sekitar 84% air, 9% polisakarida pektin, serta 4–5% gula pereduksi (glukosa, fruktosa) dan sukrosa. Lapisan ini menjadi substrat karbon utama bagi ragi dan bakteri asam laktat selama fermentasi basah, honey, maupun natural."
+    }
+  },
+  {
+    "id": "brix",
+    "term": {
+      "en": "Degrees Brix (°Bx)",
+      "id": "Derajat Brix (°Bx)"
+    },
+    "category": "biochemistry",
+    "shortDef": {
+      "en": "A refractometer measurement of dissolved sugar concentration in coffee cherry juice, used to judge ripeness at harvest.",
+      "id": "Pengukuran refraktometer untuk kadar gula terlarut dalam sari buah kopi, digunakan untuk menilai kematangan saat panen."
+    },
+    "labNote": {
+      "en": "1 °Bx equals 1 g of sucrose equivalent per 100 g of solution. Specialty Arabica cherries typically harvest between 18–24 °Bx; tracking °Bx decline during fermentation quantifies microbial sugar consumption alongside pH drop.",
+      "id": "1 °Bx setara dengan 1 g ekuivalen sukrosa per 100 g larutan. Ceri Arabika spesialti umumnya dipanen pada 18–24 °Bx; pemantauan penurunan °Bx selama fermentasi mengukur laju konsumsi gula mikroba bersama penurunan pH."
+    }
+  },
+  {
+    "id": "anoxic",
+    "term": {
+      "en": "Anoxic Fermentation",
+      "id": "Fermentasi Anoksik"
+    },
+    "category": "biochemistry",
+    "shortDef": {
+      "en": "Fermentation conducted under strict absence of molecular oxygen (zero O₂) inside a hermetically sealed, purged vessel.",
+      "id": "Fermentasi yang berlangsung tanpa oksigen molekuler sama sekali (nol O₂) di dalam wadah tertutup rapat yang telah dibersihkan dari oksigen."
+    },
+    "labNote": {
+      "en": "Distinct from generic 'anaerobic' labeling: true anoxic conditions require purging headspace O₂ with inert gas (N₂ or CO₂) or complete O₂ depletion in a one-way-valved reactor. Zero molecular O₂ suppresses acetic acid bacteria (Acetobacter) and favors lactic acid bacteria and fermentative yeasts.",
+      "id": "Berbeda dari label 'anaerobik' umum: kondisi anoksik sejati menuntut pengusiran O₂ ruang kepala dengan gas inert (N₂ atau CO₂) atau pengurasan O₂ total dalam reaktor berkatup satu arah. Ketiadaan O₂ molekuler menekan bakteri asam asetat (Acetobacter) dan mendukung bakteri asam laktat serta ragi fermentatif."
+    }
+  },
+  {
+    "id": "anaerobic",
+    "term": {
+      "en": "Anaerobic Fermentation",
+      "id": "Fermentasi Anaerobik"
+    },
+    "category": "process",
+    "shortDef": {
+      "en": "Microbial fermentation in low- or oxygen-restricted sealed tanks, widely used in specialty coffee to amplify fruit esters and organic acids.",
+      "id": "Fermentasi mikroba dalam tangki tertutup dengan oksigen sangat terbatas, populer di kopi spesialti untuk memperkuat ester buah dan asam organik."
+    },
+    "labNote": {
+      "en": "In microbiology, anaerobic refers to metabolic pathways that operate without O₂. In coffee trade usage, however, 'anaerobic' is often applied broadly to sealed tanks that still contain residual headspace O₂ early in the cycle—unlike strictly verified anoxic protocols.",
+      "id": "Dalam mikrobiologi, anaerobik merujuk pada jalur metabolisme tanpa O₂. Namun dalam perdagangan kopi, istilah 'anaerobik' kerap dipakai longgar untuk tangki tertutup yang masih menyisakan O₂ awal—berbeda dengan protokol anoksik yang terverifikasi nol oksigen."
+    }
+  },
+  {
+    "id": "carbonic-maceration",
+    "term": {
+      "en": "Carbonic Maceration",
+      "id": "Maserasi Karbonik"
+    },
+    "category": "process",
+    "shortDef": {
+      "en": "Whole, unpulped coffee cherries sealed in a pressurized tank flushed with CO₂, adapted from Beaujolais winemaking.",
+      "id": "Ceri kopi utuh tanpa dikupas yang disegel dalam tangki bertekanan dan dialiri gas CO₂, diadaptasi dari teknik pembuatan anggur Beaujolais."
+    },
+    "labNote": {
+      "en": "Pressurized CO₂ (typically 0.5–1.5 bar) diffuses into intact cherry cells, triggering intracellular enzymatic fermentation before external microbes dominate. Malic acid is partially converted to ethanol and volatile esters, yielding bright red-berry, vinous, and bubblegum aromatics.",
+      "id": "Gas CO₂ bertekanan (umumnya 0,5–1,5 bar) berdifusi ke dalam sel ceri utuh, memicu fermentasi enzimatik intraseluler sebelum mikroba luar mendominasi. Asam malat sebagian diubah menjadi etanol dan ester volatil, menghasilkan aroma beri merah cerah, vinous, dan permen karet."
+    }
+  },
+  {
+    "id": "dark-room",
+    "term": {
+      "en": "Dark-Room Processing",
+      "id": "Proses Ruang Gelap (Dark-Room)"
+    },
+    "category": "process",
+    "shortDef": {
+      "en": "Fermentation or slow drying conducted in a light-excluded, UV-zero chamber to protect delicate aroma precursors.",
+      "id": "Fermentasi atau pengeringan lambat di dalam ruang kedap cahaya tanpa sinar UV untuk menjaga prekursor aroma yang rentan."
+    },
+    "labNote": {
+      "en": "Eliminating UV and visible radiation prevents photo-oxidation of green-bean lipids and chlorophyll degradation while stabilizing temperature and relative humidity. Slow moisture diffusion over 18–30 days preserves cell-wall integrity and extends green coffee shelf life.",
+      "id": "Menghilangkan radiasi UV dan cahaya tampak mencegah fotooksidasi lipid biji hijau serta degradasi klorofil sembari menstabilkan suhu dan kelembapan relatif. Difusi air yang lambat selama 18–30 hari menjaga keutuhan dinding sel dan memperpanjang daya simpan biji hijau."
+    }
+  },
+  {
+    "id": "mosto",
+    "term": {
+      "en": "Mosto (Coffee Cherry Must)",
+      "id": "Mosto (Sari Fermentasi Ceri Kopi)"
+    },
+    "category": "biochemistry",
+    "shortDef": {
+      "en": "Nutrient-rich liquid leachate collected from fermenting coffee cherries and recycled to inoculate subsequent fermentation lots.",
+      "id": "Cairan sari kaya nutrisi yang dikumpulkan dari fermentasi ceri kopi dan didaur ulang sebagai inokulum untuk lot fermentasi berikutnya."
+    },
+    "labNote": {
+      "en": "Analogous to wine must or sourdough backslopping, mosto carries high cell densities of adapted yeasts and lactic acid bacteria plus dissolved sugars and organic acids (pH ~3.6–4.2). Adding mosto accelerates lag-phase exit and boosts repeatability across harvest days.",
+      "id": "Serupa dengan must anggur atau starter backslopping, mosto membawa kepadatan tinggi ragi dan bakteri asam laktat teradaptasi beserta gula terlarut dan asam organik (pH ~3,6–4,2). Penambahan mosto mempercepat fase adaptasi mikroba dan meningkatkan konsistensi antar batch panen."
+    }
+  },
+  {
+    "id": "co-fermentation",
+    "term": {
+      "en": "Co-Fermentation",
+      "id": "Ko-Fermentasi"
+    },
+    "category": "process",
+    "shortDef": {
+      "en": "Fermenting coffee cherries or parchment together with fruit, spices, or botanicals inside the same tank so microbes co-metabolize both substrates.",
+      "id": "Fermentasi ceri atau gabah kopi bersama buah, rempah, atau bahan botani di dalam tangki yang sama sehingga mikroba memetabolisme kedua substrat secara bersamaan."
+    },
+    "labNote": {
+      "en": "Strictly distinct from infused coffee: adjuncts (e.g., passion fruit, peach, cinnamon) enter the active bioreactor during fermentation. Microbes biotransform exogenous sugars, terpenes, and organic acids alongside coffee mucilage, producing integrated secondary metabolites rather than surface coatings.",
+      "id": "Berbeda tegas dari kopi infusi: bahan tambahan (mis. markisa, persik, kayu manis) masuk ke bioreaktor aktif saat fermentasi berlangsung. Mikroba mentransformasi gula, terpena, dan asam organik eksogen bersama musilase kopi, menghasilkan metabolit sekunder yang menyatu—bukan sekadar pelapisan permukaan."
+    }
+  },
+  {
+    "id": "infused-coffee",
+    "term": {
+      "en": "Infused Coffee",
+      "id": "Kopi Infusi (Infused Coffee)"
+    },
+    "category": "process",
+    "shortDef": {
+      "en": "Coffee flavored after fermentation by adding essential oils, botanical extracts, or aromatics during drying, green storage, or roasting.",
+      "id": "Kopi yang diberi aroma setelah fermentasi selesai melalui penambahan minyak atsiri, ekstrak botani, atau perisa saat pengeringan, penyimpanan biji hijau, atau sangrai."
+    },
+    "labNote": {
+      "en": "Unlike co-fermentation, no microbial co-metabolism occurs between coffee mucilage and the flavoring agent. Volatile compounds adsorb physically onto the porous bean matrix or surface lipids, which is why specialty competitions and transparent roasters label infused lots separately.",
+      "id": "Tidak seperti ko-fermentasi, tidak terjadi ko-metabolisme mikroba antara musilase kopi dan bahan perisa. Senyawa volatil hanya teradsorpsi secara fisik pada matriks biji berpori atau lipid permukaan, sehingga kompetisi spesialti dan roaster transparan melabeli lot infusi secara terpisah."
+    }
+  },
+  {
+    "id": "water-activity",
+    "term": {
+      "en": "Water Activity (a_w)",
+      "id": "Aktivitas Air (a_w)"
+    },
+    "category": "biochemistry",
+    "shortDef": {
+      "en": "A 0-to-1 measure of unbound, free water in green coffee beans that is available to drive mold growth or enzymatic staling.",
+      "id": "Ukuran berskala 0 hingga 1 untuk air bebas tak terikat dalam biji kopi hijau yang tersedia untuk memicu pertumbuhan kapang atau penuaan enzimatik."
+    },
+    "labNote": {
+      "en": "Moisture content measures total water percentage (target 10–12%), whereas a_w measures its thermodynamic energy state (ratio of vapor pressure to pure water). Specialty green coffee targets 0.55–0.62 a_w; above 0.70 a_w risks ochratoxin-A-producing molds and rapid woody fading.",
+      "id": "Kadar air mengukur persentase air total (target 10–12%), sedangkan a_w mengukur keadaan energi termodinamikanya (rasio tekanan uap terhadap air murni). Kopi hijau spesialti menargetkan 0,55–0,62 a_w; di atas 0,70 a_w berisiko memicu kapang penghasil okratoksin-A dan penurunan rasa berkayu secara cepat."
+    }
+  },
+  {
+    "id": "esters",
+    "term": {
+      "en": "Esters",
+      "id": "Ester"
+    },
+    "category": "biochemistry",
+    "shortDef": {
+      "en": "Volatile aromatic compounds formed during fermentation that give specialty coffees their fruity, floral, and tropical perfume.",
+      "id": "Senyawa aromatik volatil yang terbentuk selama fermentasi dan memberi kopi spesialti aroma buah, bunga, serta tropis."
+    },
+    "labNote": {
+      "en": "Synthesized primarily by yeasts via esterification of alcohols and acyl-CoA/organic acids (e.g., ethyl acetate, isoamyl acetate, ethyl butyrate). Low-oxygen, cool-to-moderate fermentations (16–24 °C) maximize desirable fruit-ester synthesis while limiting harsh fusel alcohols.",
+      "id": "Disintesis terutama oleh ragi melalui esterifikasi alkohol dan asil-KoA/asam organik (mis. etil asetat, isoamil asetat, etil butirat). Fermentasi rendah oksigen pada suhu sejuk-sedang (16–24 °C) memaksimalkan sintesis ester buah sekaligus membatasi alkohol fusel yang tajam."
+    }
+  },
+  {
+    "id": "latitude-elevation",
+    "term": {
+      "en": "Latitude–Elevation Compensation",
+      "id": "Kompensasi Lintang–Ketinggian"
+    },
+    "category": "terroir",
+    "shortDef": {
+      "en": "The geographic rule explaining why equatorial coffees grow at 1,800–2,200 masl while subtropical coffees thrive at 600–1,000 masl.",
+      "id": "Prinsip geografis yang menjelaskan mengapa kopi ekuator tumbuh di 1.800–2.200 mdpl sedangkan kopi subtropis tumbuh optimal di 600–1.000 mdpl."
+    },
+    "labNote": {
+      "en": "Mean air temperature drops roughly 0.65 °C per 100 m of elevation gain and decreases moving poleward from the equator. Consequently, a farm at 20° latitude (e.g., Kona or southern Brazil) experiences similar cool diurnal ripening temperatures at 700 masl as an equatorial Ethiopian farm at 2,000 masl.",
+      "id": "Suhu udara rata-rata turun sekitar 0,65 °C setiap kenaikan 100 m ketinggian dan makin sejuk menjauhi ekuator. Akibatnya, kebun di lintang 20° (mis. Kona atau Brasil selatan) mengalami suhu pematangan harian sejuk pada 700 mdpl yang setara dengan kebun ekuator Ethiopia di 2.000 mdpl."
+    }
+  },
+  {
+    "id": "giling-basah",
+    "term": {
+      "en": "Giling Basah (Wet-Hulling)",
+      "id": "Giling Basah"
+    },
+    "category": "process",
+    "shortDef": {
+      "en": "Traditional Indonesian method where parchment is hulled while beans are still semi-wet (~30–35% moisture) before final sun-drying.",
+      "id": "Metode tradisional Indonesia di mana kulit tanduk dikupas saat biji masih setengah basah (kadar air ~30–35%) sebelum penjemuran akhir."
+    },
+    "labNote": {
+      "en": "Developed to cope with high equatorial rainfall in Sumatra and Sulawesi, early hulling exposes the swollen, soft endosperm directly to ambient air. The resulting rapid drying and cell-wall compression produce signature blue-green beans with muted acidity, earthy-herbal spice, and heavy syrupy body.",
+      "id": "Dikembangkan untuk menyiasati curah hujan ekuator yang tinggi di Sumatra dan Sulawesi, pengupasan dini memaparkan endosperma lunak yang masih mengembang langsung ke udara. Pengeringan cepat dan kompresi dinding sel ini menghasilkan biji hijau-kebiruan khas dengan keasaman lembut, rempah herbal-tanah, dan body sirup yang tebal."
+    }
+  },
+  {
+    "id": "thermal-shock",
+    "term": {
+      "en": "Thermal Shock Washing",
+      "id": "Pencucian Thermal Shock (Kejut Suhu)"
+    },
+    "category": "process",
+    "shortDef": {
+      "en": "Rinsing fermented coffee sequentially in warm (~45–50 °C) and then cold (~10–15 °C) water to halt fermentation and lock in aromatics.",
+      "id": "Pembilasan kopi hasil fermentasi secara berurutan dengan air hangat (~45–50 °C) lalu air dingin (~10–15 °C) untuk menghentikan fermentasi dan mengunci aroma."
+    },
+    "labNote": {
+      "en": "Pioneered in Colombia, the warm rinse strips residual mucilage and inactivates heat-sensitive surface microbes, while the immediate cold plunge contracts seed pores and halts residual enzymatic activity. This sharp stop prevents over-fermentation defects and preserves crisp volatile esters.",
+      "id": "Dipopulerkan di Kolombia, bilasan hangat meluruhkan sisa musilase dan menonaktifkan mikroba permukaan yang peka panas, sementara celupan dingin seketika mengerutkan pori biji dan menghentikan aktivitas enzimatik lanjutan. Penghentian tegas ini mencegah cacat over-fermentasi dan menjaga kejernihan ester volatil."
+    }
+  }
+]

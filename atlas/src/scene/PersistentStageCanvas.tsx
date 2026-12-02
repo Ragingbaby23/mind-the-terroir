@@ -1,0 +1,140 @@
+"use client";
+
+import { useEffect, useMemo, useState } from "react";
+import { Canvas, useFrame } from "@react-three/fiber";
+import { OrbitControls } from "@react-three/drei";
+import * as THREE from "three";
+import { easing } from "maath";
+import { getProcessById, PROCESSES } from "@/data/catalog";
+import { interpolateProcessStage } from "@/domain/stageInterpolation";
+import { useStageStore } from "@/store/stageStore";
+import { CameraDirector } from "@/scene/CameraDirector";
+import { GlobeScene } from "@/scene/GlobeScene";
+import { PerfMonitor } from "@/scene/PerfMonitor";
+import { ProcessScene } from "@/scene/ProcessScene";
+
+export function isWebGLAvailable(): boolean {
+  if (typeof window === "undefined" || typeof document === "undefined") {
+    return false;
+  }
+  try {
+    const canvas = document.createElement("canvas");
+    const gl =
+      canvas.getContext("webgl2") ??
+      canvas.getContext("webgl") ??
+      canvas.getContext("experimental-webgl");
+    if (!gl) {
+      return false;
+    }
+    if ("getExtension" in gl) {
+      gl.getExtension("WEBGL_lose_context")?.loseContext();
+    }
+    return true;
+  } catch {
+    return false;
+  }
+}
+
+function SceneAtmosphere() {
+  const lightBg = useMemo(() => new THREE.Color("#f5f0e6"), []);
+  const darkBg = useMemo(() => new THREE.Color("#16151f"), []);
+  const targetBg = useMemo(() => new THREE.Color("#f5f0e6"), []);
+
+  useFrame((state, delta) => {
+    const { scene, processId, stageProgress } = useStageStore.getState();
+    const process = getProcessById(processId) ?? PROCESSES[0];
+    const interp = interpolateProcessStage(process, stageProgress);
+    const darkMix = scene === "process" ? interp.darkRoomFactor * 0.92 : 0;
+
+    targetBg.copy(lightBg).lerp(darkBg, darkMix);
+    if (!state.scene.background) {
+      state.scene.background = targetBg.clone();
+    } else if (state.scene.background instanceof THREE.Color) {
+      easing.dampC(state.scene.background, targetBg, 0.22, Math.min(delta, 0.05));
+    }
+  });
+
+  return null;
+}
+
+export function PersistentStageCanvas() {
+  const renderTier = useStageStore((s) => s.renderTier);
+  const setReducedMotion = useStageStore((s) => s.setReducedMotion);
+  const setRenderTier = useStageStore((s) => s.setRenderTier);
+  const [webglReady, setWebglReady] = useState(false);
+
+  useEffect(() => {
+    const mq = window.matchMedia("(prefers-reduced-motion: reduce)");
+    setReducedMotion(mq.matches);
+    const onChange = (e: MediaQueryListEvent) => setReducedMotion(e.matches);
+    mq.addEventListener("change", onChange);
+    return () => mq.removeEventListener("change", onChange);
+  }, [setReducedMotion]);
+
+  useEffect(() => {
+    if (renderTier === "lite-2d" || webglReady) return;
+    if (!isWebGLAvailable()) {
+      setRenderTier("lite-2d");
+      return;
+    }
+    setWebglReady(true);
+  }, [renderTier, webglReady, setRenderTier]);
+
+  if (renderTier === "lite-2d") {
+    return (
+      <div
+        className="fixed inset-0 z-0 bg-[#f5f0e6] pointer-events-none"
+        data-render-tier="lite-2d"
+      />
+    );
+  }
+
+  if (!webglReady) {
+    return (
+      <div
+        className="fixed inset-0 z-0 bg-[#f5f0e6] pointer-events-none"
+        data-persistent-stage="true"
+        data-render-tier={renderTier}
+        aria-hidden="true"
+      />
+    );
+  }
+
+  return (
+    <div
+      className="fixed inset-0 z-0"
+      data-persistent-stage="true"
+      data-render-tier={renderTier}
+      aria-hidden="true"
+    >
+      <Canvas
+        dpr={[1, 2]}
+        camera={{ position: [0, 0.3, 4.7], fov: 38 }}
+        gl={{ antialias: true, powerPreference: "high-performance" }}
+        onCreated={({ gl }) => {
+          gl.domElement.addEventListener("webglcontextlost", (e) => {
+            e.preventDefault();
+            setRenderTier("lite-2d");
+          });
+        }}
+      >
+        <PerfMonitor />
+        <SceneAtmosphere />
+        <CameraDirector />
+        <ambientLight intensity={0.75} />
+        <directionalLight position={[4, 6, 5]} intensity={1.35} color="#fff7ec" />
+        <directionalLight position={[-4, -2, -3]} intensity={0.45} color="#9bc4b2" />
+        <ProcessScene />
+        <GlobeScene />
+        <OrbitControls
+          enablePan={false}
+          enableZoom
+          minDistance={2.8}
+          maxDistance={7.5}
+          enableDamping
+          dampingFactor={0.08}
+        />
+      </Canvas>
+    </div>
+  );
+}

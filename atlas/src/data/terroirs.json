@@ -1,0 +1,1480 @@
+[
+  {
+    "id": "et-yirgacheffe",
+    "countryCode": "ET",
+    "countryName": { "en": "Ethiopia", "id": "Ethiopia" },
+    "regionName": { "en": "Yirgacheffe (Gedeb & Kochere)", "id": "Yirgacheffe (Gedeb & Kochere)" },
+    "macroRegion": "africa",
+    "editorialTier": "tier-1-deep",
+    "coordinates": { "lat": 6.162, "lng": 38.205 },
+    "elevationMasl": [1750, 2250],
+    "latitudeBand": "equatorial",
+    "latitudeElevationNote": {
+      "en": "At 6.2°N in the Ethiopian Rift Valley, extreme 1,750–2,250 masl altitude produces wide diurnal temperature swings that preserve delicate jasmine and bergamot precursors.",
+      "id": "Pada 6,2°LU di Rift Valley Ethiopia, elevasi ekstrem 1.750–2.250 mdpl menciptakan selisih suhu siang-malam lebar yang menjaga prekursor melati dan bergamot."
+    },
+    "soilGeology": {
+      "en": "Iron-rich red volcanic Nitisols with deep drainage",
+      "id": "Nitisol vulkanik merah kaya besi dengan drainase dalam"
+    },
+    "microclimate": {
+      "en": "Cool highland forest canopy with distinct wet/dry harvest seasonality",
+      "id": "Kanopi hutan dataran tinggi sejuk dengan musim panen basah/kering yang tegas"
+    },
+    "keyVarietals": ["Ethiopian Landraces (74110, 74112)", "Heirloom"],
+    "sensoryProfile": { "acidity": 10, "sweetness": 8, "body": 5, "clarity": 10, "aromaticIntensity": 10, "fermentComplexity": 6 },
+    "explorerSummary": {
+      "en": "The global archetype of tea-like floral clarity—jasmine, bergamot, and white peach expressed vividly through classic highland Fully Washed processing.",
+      "id": "Tolok ukur dunia untuk kejernihan floral seperti teh—melati, bergamot, dan persik putih yang terpancar kuat lewat proses Fully Washed dataran tinggi."
+    },
+    "labMicrobiotaNote": {
+      "en": "Cool highland nights (10–14°C) naturally extend washed tank fermentations to 36–48h without acetic runaway, fostering clean pectin hydrolysis and sparkling citric/malic balance.",
+      "id": "Malam dataran tinggi yang dingin (10–14°C) secara alami memperpanjang fermentasi tangki washed hingga 36–48 jam tanpa lonjakan asetat, mendukung hidrolisis pektin bersih dan keseimbangan asam sitrat/malat berkilau."
+    },
+    "signatureProcessIds": ["fully-washed", "natural", "anoxic-fermentation"]
+  },
+  {
+    "id": "et-sidama",
+    "countryCode": "ET",
+    "countryName": { "en": "Ethiopia", "id": "Ethiopia" },
+    "regionName": { "en": "Sidama (Bensa & Bona Zuria)", "id": "Sidama (Bensa & Bona Zuria)" },
+    "macroRegion": "africa",
+    "editorialTier": "tier-2-summary",
+    "coordinates": { "lat": 6.72, "lng": 38.82 },
+    "elevationMasl": [1800, 2250],
+    "latitudeBand": "equatorial",
+    "latitudeElevationNote": {
+      "en": "At 6.7°N along the eastern Rift escarpment, 1,800–2,250 masl elevation slows cherry development into dense, sugar-rich heirloom fruit.",
+      "id": "Pada 6,7°LU di tepi timur Rift Valley, elevasi 1.800–2.250 mdpl memperlambat pematangan cherry menjadi buah heirloom padat kaya gula."
+    },
+    "soilGeology": {
+      "en": "Fertile deep red clay-loam volcanic soils with rapid drainage",
+      "id": "Tanah lempung merah vulkanik subur berdrainase cepat"
+    },
+    "microclimate": {
+      "en": "Sharp microclimatic gradients across mountain ridges with cool dry harvest nights",
+      "id": "Gradien mikroklimat tajam di punggungan gunung dengan malam panen sejuk dan kering"
+    },
+    "keyVarietals": ["Ethiopian Landraces (74158)", "Kurume", "Heirloom"],
+    "sensoryProfile": { "acidity": 9, "sweetness": 9, "body": 6, "clarity": 8, "aromaticIntensity": 9, "fermentComplexity": 7 },
+    "explorerSummary": {
+      "en": "Celebrated for vibrant blueberry, strawberry, and ripe stone-fruit sweetness—especially expressive in highland Natural and Anoxic Natural lots.",
+      "id": "Tersohor dengan manis blueberry, stroberi, dan stone fruit matang—sangat ekspresif pada lot Natural dan Anoxic Natural dataran tinggi."
+    },
+    "signatureProcessIds": ["natural", "fully-washed", "anoxic-fermentation"]
+  },
+  {
+    "id": "et-guji",
+    "countryCode": "ET",
+    "countryName": { "en": "Ethiopia", "id": "Ethiopia" },
+    "regionName": { "en": "Guji (Hambela & Uraga)", "id": "Guji (Hambela & Uraga)" },
+    "macroRegion": "africa",
+    "editorialTier": "tier-2-summary",
+    "coordinates": { "lat": 5.88, "lng": 38.75 },
+    "elevationMasl": [1850, 2350],
+    "latitudeBand": "equatorial",
+    "latitudeElevationNote": {
+      "en": "Near 5.9°N, Guji climbs to 2,350 masl—among Ethiopia's highest coffee forests—creating pronounced diurnal cooling that drives sparkling acidity.",
+      "id": "Di sekitar 5,9°LU, Guji mencapai 2.350 mdpl—termasuk hutan kopi tertinggi di Ethiopia—menciptakan pendinginan diurnal tajam yang memicu keasaman berkilau."
+    },
+    "soilGeology": {
+      "en": "Mineral-rich red-brown forest loam over weathered volcanic bedrock",
+      "id": "Lempung hutan merah-cokelat kaya mineral di atas batuan vulkanik lapuk"
+    },
+    "microclimate": {
+      "en": "Semi-wild high-altitude forest canopy with wide day-night temperature swings",
+      "id": "Kanopi hutan semi-liar dataran sangat tinggi dengan selisih suhu siang-malam tajam"
+    },
+    "keyVarietals": ["Guji Local Landraces", "Heirloom"],
+    "sensoryProfile": { "acidity": 9, "sweetness": 9, "body": 6, "clarity": 9, "aromaticIntensity": 10, "fermentComplexity": 7 },
+    "explorerSummary": {
+      "en": "Complex tropical fruit, peach, and orange blossom aromatics underpinned by electric highland acidity.",
+      "id": "Aromatik buah tropis kompleks, persik, dan bunga jeruk yang ditopang keasaman dataran tinggi yang berkilau."
+    },
+    "signatureProcessIds": ["natural", "fully-washed", "anoxic-fermentation", "extended-oxidized"]
+  },
+  {
+    "id": "et-harrar",
+    "countryCode": "ET",
+    "countryName": { "en": "Ethiopia", "id": "Ethiopia" },
+    "regionName": { "en": "Harrar Highlands", "id": "Dataran Tinggi Harrar" },
+    "macroRegion": "africa",
+    "editorialTier": "tier-2-summary",
+    "coordinates": { "lat": 9.31, "lng": 42.12 },
+    "elevationMasl": [1500, 2100],
+    "latitudeBand": "equatorial",
+    "latitudeElevationNote": {
+      "en": "At 9.3°N on Ethiopia's drier eastern plateau, 1,500–2,100 masl elevation pairs with semi-arid air ideal for sun-dried whole-cherry processing.",
+      "id": "Pada 9,3°LU di dataran tinggi timur Ethiopia yang lebih kering, elevasi 1.500–2.100 mdpl berpadu dengan udara semi-kering yang ideal untuk pengeringan cherry utuh."
+    },
+    "soilGeology": {
+      "en": "Weathered volcanic basalt and sandy-loam eastern plateau soils",
+      "id": "Basalt vulkanik lapuk dan tanah lempung berpasir dataran timur"
+    },
+    "microclimate": {
+      "en": "Semi-arid highland climate with low relative humidity and sunny harvest skies",
+      "id": "Iklim dataran tinggi semi-kering dengan kelembapan rendah dan cuaca panen cerah"
+    },
+    "keyVarietals": ["Harrar Longberry", "Harrar Shortberry", "Local Landraces"],
+    "sensoryProfile": { "acidity": 7, "sweetness": 9, "body": 9, "clarity": 6, "aromaticIntensity": 9, "fermentComplexity": 8 },
+    "explorerSummary": {
+      "en": "Historic eastern Ethiopian Natural terroir prized for wild blueberry, dark chocolate, cardamom, and exotic winey spice.",
+      "id": "Terroir Natural historis Ethiopia timur yang terkenal dengan wild blueberry, cokelat hitam, kapulaga, dan rempah eksotis."
+    },
+    "signatureProcessIds": ["natural"]
+  },
+  {
+    "id": "ke-nyeri-kirinyaga",
+    "countryCode": "KE",
+    "countryName": { "en": "Kenya", "id": "Kenya" },
+    "regionName": { "en": "Nyeri & Kirinyaga (Mt. Kenya)", "id": "Nyeri & Kirinyaga (Gunung Kenya)" },
+    "macroRegion": "africa",
+    "editorialTier": "tier-1-deep",
+    "coordinates": { "lat": -0.42, "lng": 37.15 },
+    "elevationMasl": [1500, 2100],
+    "latitudeBand": "equatorial",
+    "latitudeElevationNote": {
+      "en": "Virtually on the equator (-0.4°S), Mount Kenya's 1,500–2,100 masl volcanic slopes supply crisp mountain temperatures and dual annual rainfall cycles.",
+      "id": "Tepat di garis khatulistiwa (-0,4°LS), lereng vulkanik Gunung Kenya setinggi 1.500–2.100 mdpl menyediakan suhu pegunungan sejuk dan dua siklus hujan tahunan."
+    },
+    "soilGeology": {
+      "en": "Phosphorus-rich Red Kikuyu volcanic loam on Mount Kenya's foothills",
+      "id": "Lempung vulkanik Red Kikuyu kaya fosfor di kaki Gunung Kenya"
+    },
+    "microclimate": {
+      "en": "Bimodal equatorial rainfall with cold glacial-fed mountain river water",
+      "id": "Curah hujan ekuatorial bimodal dengan pasokan air sungai pegunungan dingin"
+    },
+    "keyVarietals": ["SL28", "SL34", "Ruiru 11", "Batian"],
+    "sensoryProfile": { "acidity": 10, "sweetness": 8, "body": 7, "clarity": 10, "aromaticIntensity": 10, "fermentComplexity": 5 },
+    "explorerSummary": {
+      "en": "The pinnacle of phosphoric sparkling acidity—intense blackcurrant, ruby grapefruit, and savory rhubarb clarity from 72-hour Double Washed factories.",
+      "id": "Puncak keasaman fosfat berkilau—blackcurrant pekat, jeruk bali merah, dan kejernihan rhubarb dari pabrik Double Washed 72 jam."
+    },
+    "labMicrobiotaNote": {
+      "en": "Two-stage dry fermentation followed by 24h cold-river soaking (12–16°C) removes inhibitory organic acids mid-cycle and encourages clean Leuconostoc/Saccharomyces pectinolysis without buttery or acetic masking.",
+      "id": "Fermentasi kering dua tahap diikuti perendaman air sungai dingin 24 jam (12–16°C) membuang asam organik penghambat di tengah siklus dan mendukung pektinolisis bersih Leuconostoc/Saccharomyces tanpa aroma asetat."
+    },
+    "signatureProcessIds": ["kenyan-double-washed", "fully-washed"]
+  },
+  {
+    "id": "ug-elgon-rwenzori",
+    "countryCode": "UG",
+    "countryName": { "en": "Uganda", "id": "Uganda" },
+    "regionName": { "en": "Mount Elgon (Bugisu) & Rwenzori", "id": "Gunung Elgon (Bugisu) & Rwenzori" },
+    "macroRegion": "africa",
+    "editorialTier": "tier-1-deep",
+    "coordinates": { "lat": 1.08, "lng": 34.42 },
+    "elevationMasl": [1300, 2200],
+    "latitudeBand": "equatorial",
+    "latitudeElevationNote": {
+      "en": "At 1.1°N along the Kenya border and western Rwenzori massif, 1,300–2,200 masl slopes deliver cool equatorial ripening for both SL Arabica and highland micro-lots.",
+      "id": "Pada 1,1°LU di perbatasan Kenya dan pegunungan Rwenzori barat, lereng 1.300–2.200 mdpl memberi pematangan ekuatorial sejuk bagi Arabica SL dan micro-lot dataran tinggi."
+    },
+    "soilGeology": {
+      "en": "Deep dark volcanic loam on extinct Mount Elgon caldera slopes",
+      "id": "Lempung vulkanik gelap dalam di lereng kaldera Gunung Elgon purba"
+    },
+    "microclimate": {
+      "en": "Humid equatorial mountain rainfall with misty mornings and fertile banana shade",
+      "id": "Hujan pegunungan ekuatorial lembap dengan kabut pagi dan naungan kebun pisang subur"
+    },
+    "keyVarietals": ["SL14", "SL28", "Nyasaland", "Fine Robusta (lowlands)"],
+    "sensoryProfile": { "acidity": 8, "sweetness": 9, "body": 8, "clarity": 8, "aromaticIntensity": 9, "fermentComplexity": 7 },
+    "explorerSummary": {
+      "en": "Syrupy blackberry, blackcurrant, tropical fruit, and dark chocolate—combining East African volcanic depth with modern washed and anoxic innovation.",
+      "id": "Blackberry sirupi, blackcurrant, buah tropis, dan cokelat pekat—memadukan kedalaman vulkanik Afrika Timur dengan inovasi washed dan anoksik modern."
+    },
+    "labMicrobiotaNote": {
+      "en": "High cherry Brix on volcanic Elgon slopes accelerates wild yeast fermentation; sealed anoxic tanks with temperature monitoring prevent excessive ethanol buildup while amplifying dark-berry esters.",
+      "id": "Brix cherry tinggi di lereng vulkanik Elgon mempercepat fermentasi ragi liar; tangki anoksik tertutup dengan pemantauan suhu mencegah lonjakan etanol berlebih sembari memperkuat ester buah beri gelap."
+    },
+    "signatureProcessIds": ["fully-washed", "natural", "anoxic-fermentation"]
+  },
+  {
+    "id": "tz-kilimanjaro-mbeya",
+    "countryCode": "TZ",
+    "countryName": { "en": "Tanzania", "id": "Tanzania" },
+    "regionName": { "en": "Kilimanjaro / Arusha & Mbeya", "id": "Kilimanjaro / Arusha & Mbeya" },
+    "macroRegion": "africa",
+    "editorialTier": "tier-2-summary",
+    "coordinates": { "lat": -3.25, "lng": 37.35 },
+    "elevationMasl": [1400, 2000],
+    "latitudeBand": "equatorial",
+    "latitudeElevationNote": {
+      "en": "From Kilimanjaro (-3.2°S) to southern Mbeya, 1,400–2,000 masl elevations buffer equatorial heat and foster crisp, winey acidity.",
+      "id": "Dari Kilimanjaro (-3,2°LS) hingga Mbeya selatan, elevasi 1.400–2.000 mdpl meredam panas ekuator dan membangun keasaman winey yang cerah."
+    },
+    "soilGeology": {
+      "en": "Volcanic ash slopes of Mount Kilimanjaro and rich southern highland clays",
+      "id": "Lereng abu vulkanik Gunung Kilimanjaro dan lempung dataran tinggi selatan"
+    },
+    "microclimate": {
+      "en": "Cool alpine-influenced mountain breezes with distinct wet/dry seasons",
+      "id": "Angin pegunungan sejuk pengaruh alpin dengan musim hujan/kering yang jelas"
+    },
+    "keyVarietals": ["Bourbon", "Kent", "Typica (Peaberry)"],
+    "sensoryProfile": { "acidity": 9, "sweetness": 8, "body": 7, "clarity": 9, "aromaticIntensity": 8, "fermentComplexity": 5 },
+    "explorerSummary": {
+      "en": "Famous for vibrant Peaberry selections showing bright winey acidity, blackcurrant, sweet orange, and clean milk chocolate.",
+      "id": "Terkenal dengan seleksi Peaberry yang menampilkan keasaman winey cerah, blackcurrant, jeruk manis, dan cokelat susu bersih."
+    },
+    "signatureProcessIds": ["fully-washed", "kenyan-double-washed", "natural"]
+  },
+  {
+    "id": "rw-nyamasheke-gakenke",
+    "countryCode": "RW",
+    "countryName": { "en": "Rwanda", "id": "Rwanda" },
+    "regionName": { "en": "Nyamasheke & Gakenke", "id": "Nyamasheke & Gakenke" },
+    "macroRegion": "africa",
+    "editorialTier": "tier-1-deep",
+    "coordinates": { "lat": -2.35, "lng": 29.15 },
+    "elevationMasl": [1600, 2100],
+    "latitudeBand": "equatorial",
+    "latitudeElevationNote": {
+      "en": "At -2.4°S in the Land of a Thousand Hills, steep 1,600–2,100 masl hillsides cooled by Lake Kivu breezes elongate Bourbon cherry ripening.",
+      "id": "Pada -2,4°LS di Negeri Seribu Bukit, lereng curam 1.600–2.100 mdpl yang disejukkan angin Danau Kivu memanjangkan pematangan cherry Bourbon."
+    },
+    "soilGeology": {
+      "en": "Nitrogen-rich volcanic highland loam across steep terraced hills",
+      "id": "Lempung vulkanik dataran tinggi kaya nitrogen di perbukitan terasering curam"
+    },
+    "microclimate": {
+      "en": "Temperate highland mist moderated by Lake Kivu and abundant rainfall",
+      "id": "Kabut dataran tinggi sejuk yang dimoderasi Danau Kivu dengan curah hujan melimpah"
+    },
+    "keyVarietals": ["Red Bourbon"],
+    "sensoryProfile": { "acidity": 9, "sweetness": 9, "body": 7, "clarity": 9, "aromaticIntensity": 9, "fermentComplexity": 6 },
+    "explorerSummary": {
+      "en": "Silky Red Bourbon elegance—blood orange, black tea, dried fig, and sweet baking spices with remarkable washed-station cleanliness.",
+      "id": "Keanggunan Red Bourbon yang silky—jeruk darah, teh hitam, buah ara kering, dan rempah manis dengan kebersihan stasiun cuci luar biasa."
+    },
+    "labMicrobiotaNote": {
+      "en": "Rigorous cherry sorting and shaded mountain washing stations suppress Antestia-linked potato taste defect (IPMP) while controlled 18–24h dry ferments highlight clean citric-malic Red Bourbon sweetness.",
+      "id": "Sortir cherry ketat dan stasiun cuci pegunungan teduh menekan cacat rasa kentang terkait Antestia (IPMP) sementara fermentasi kering terkontrol 18–24 jam menonjolkan manis sitrat-malat Red Bourbon."
+    },
+    "signatureProcessIds": ["fully-washed", "natural", "anoxic-fermentation"]
+  },
+  {
+    "id": "bi-kayanza-ngozi",
+    "countryCode": "BI",
+    "countryName": { "en": "Burundi", "id": "Burundi" },
+    "regionName": { "en": "Kayanza & Ngozi", "id": "Kayanza & Ngozi" },
+    "macroRegion": "africa",
+    "editorialTier": "tier-2-summary",
+    "coordinates": { "lat": -2.92, "lng": 29.63 },
+    "elevationMasl": [1650, 2050],
+    "latitudeBand": "equatorial",
+    "latitudeElevationNote": {
+      "en": "At -2.9°S in Burundi's cool northern highlands, 1,650–2,050 masl hills sustain dense Red Bourbon cherries with layered red-tea aromatics.",
+      "id": "Pada -2,9°LS di dataran tinggi utara Burundi yang sejuk, perbukitan 1.650–2.050 mdpl menghasilkan cherry Red Bourbon padat beraroma teh merah berlapis."
+    },
+    "soilGeology": {
+      "en": "Organic-rich highland clay-loam with weathered metamorphic minerals",
+      "id": "Lempung dataran tinggi kaya bahan organik dan mineral metamorf lapuk"
+    },
+    "microclimate": {
+      "en": "Cool northern highland climate with steady rainfall and misty ridges",
+      "id": "Iklim dataran tinggi utara sejuk dengan hujan teratur dan punggungan berkabut"
+    },
+    "keyVarietals": ["Red Bourbon"],
+    "sensoryProfile": { "acidity": 8, "sweetness": 9, "body": 7, "clarity": 9, "aromaticIntensity": 8, "fermentComplexity": 6 },
+    "explorerSummary": {
+      "en": "Classic double-washed and honey Bourbon lots delivering brown sugar, apricot, red tea, and delicate florals.",
+      "id": "Lot Bourbon double-washed dan honey klasik yang menghadirkan brown sugar, aprikot, teh merah, dan floral lembut."
+    },
+    "signatureProcessIds": ["kenyan-double-washed", "natural", "honey-pulped-natural"]
+  },
+  {
+    "id": "cd-kivu",
+    "countryCode": "CD",
+    "countryName": { "en": "DR Congo", "id": "RD Kongo" },
+    "regionName": { "en": "North & South Kivu (Lake Kivu)", "id": "Kivu Utara & Selatan (Danau Kivu)" },
+    "macroRegion": "africa",
+    "editorialTier": "tier-1-deep",
+    "coordinates": { "lat": -2.05, "lng": 28.88 },
+    "elevationMasl": [1400, 2000],
+    "latitudeBand": "equatorial",
+    "latitudeElevationNote": {
+      "en": "At -2.1°S along the Great Rift Valley, 1,400–2,000 masl Virunga volcanic slopes combine with Lake Kivu's thermal moderation for vibrant equatorial Arabica.",
+      "id": "Pada -2,1°LS di Great Rift Valley, lereng vulkanik Virunga 1.400–2.000 mdpl berpadu dengan moderasi termal Danau Kivu menghasilkan Arabica ekuatorial yang hidup."
+    },
+    "soilGeology": {
+      "en": "Deep volcanic Andosols formed by the active Virunga volcanic chain",
+      "id": "Andosol vulkanik dalam yang terbentuk dari rangkaian gunung api aktif Virunga"
+    },
+    "microclimate": {
+      "en": "Lake-moderated Great Rift Valley humidity with cool volcanic mountain breezes",
+      "id": "Kelembapan Great Rift Valley yang dimoderasi danau dengan angin pegunungan vulkanik sejuk"
+    },
+    "keyVarietals": ["Red Bourbon", "Jackson", "BM139"],
+    "sensoryProfile": { "acidity": 9, "sweetness": 8, "body": 8, "clarity": 9, "aromaticIntensity": 9, "fermentComplexity": 6 },
+    "explorerSummary": {
+      "en": "Crisp green-apple malic and citrus acidity balanced by creamy caramel body and refined herbal-floral lift.",
+      "id": "Keasaman malat apel hijau dan sitrus yang renyah diseimbangkan body karamel creamy serta nuansa herbal-floral halus."
+    },
+    "labMicrobiotaNote": {
+      "en": "Mineral-dense Virunga Andosols yield thick, pectin-rich mucilage; clean washed fermentation (24–36h) with prompt freshwater rinsing preserves bright malic-citric clarity and prevents over-acidification.",
+      "id": "Andosol Virunga kaya mineral menghasilkan mucilage tebal kaya pektin; fermentasi washed bersih (24–36 jam) dengan pembilasan air segar segera menjaga kejernihan malat-sitrat cerah dan mencegah pengasaman berlebih."
+    },
+    "signatureProcessIds": ["fully-washed", "natural"]
+  },
+  {
+    "id": "mw-misuku-hills",
+    "countryCode": "MW",
+    "countryName": { "en": "Malawi", "id": "Malawi" },
+    "regionName": { "en": "Misuku Hills", "id": "Perbukitan Misuku" },
+    "macroRegion": "africa",
+    "editorialTier": "tier-2-summary",
+    "coordinates": { "lat": -9.67, "lng": 33.5 },
+    "elevationMasl": [1600, 2000],
+    "latitudeBand": "equatorial",
+    "latitudeElevationNote": {
+      "en": "At -9.7°S bordering Tanzania, 1,600–2,000 masl northern ridges create cool dry winters ideal for slow Geisha and Agaro maturation.",
+      "id": "Pada -9,7°LS di perbatasan Tanzania, punggungan utara 1.600–2.000 mdpl menciptakan musim dingin kering sejuk yang ideal untuk pematangan lambat Geisha dan Agaro."
+    },
+    "soilGeology": {
+      "en": "Well-drained red clay-loam mountain soils",
+      "id": "Tanah lempung merah pegunungan berdrainase baik"
+    },
+    "microclimate": {
+      "en": "Cool upland savanna transition with crisp dry harvest months",
+      "id": "Transisi sabana dataran tinggi sejuk dengan bulan panen kering yang segar"
+    },
+    "keyVarietals": ["Malawi Geisha", "Catimor", "Agaro"],
+    "sensoryProfile": { "acidity": 8, "sweetness": 8, "body": 6, "clarity": 9, "aromaticIntensity": 8, "fermentComplexity": 5 },
+    "explorerSummary": {
+      "en": "Clean, sweet stone-fruit and green-tea elegance with soft acidity from Malawi's premier northern hills.",
+      "id": "Keanggunan manis bersih stone fruit dan teh hijau dengan keasaman lembut dari perbukitan utara terbaik Malawi."
+    },
+    "signatureProcessIds": ["fully-washed", "honey-pulped-natural"]
+  },
+  {
+    "id": "us-california-santa-barbara",
+    "countryCode": "US",
+    "countryName": { "en": "United States (California)", "id": "Amerika Serikat (California)" },
+    "regionName": { "en": "Santa Barbara / Goleta (SoCal)", "id": "Santa Barbara / Goleta (California Selatan)" },
+    "macroRegion": "north-central-caribbean",
+    "editorialTier": "tier-1-deep",
+    "coordinates": { "lat": 34.4358, "lng": -119.8276 },
+    "elevationMasl": [150, 365],
+    "latitudeBand": "subtropical-edge",
+    "latitudeElevationNote": {
+      "en": "At 34.4°N—far outside the traditional tropics—cool coastal Pacific air and high latitude substitute for extreme altitude, enabling slow ripening at just 150–365 masl.",
+      "id": "Pada 34,4°LU—jauh di tepi utara sabuk tropis—udara pesisir Pasifik yang sejuk dan garis lintang tinggi menggantikan kebutuhan elevasi ekstrem, memungkinkan pematangan lambat di hanya 150–365 mdpl."
+    },
+    "soilGeology": {
+      "en": "Mediterranean coastal sandy/clay loam intercropped with avocados",
+      "id": "Lempung berpasir pesisir Mediterania dengan tumpang sari alpukat"
+    },
+    "microclimate": {
+      "en": "Dry Mediterranean coastal climate with marine layer fog and precision drip irrigation",
+      "id": "Iklim pesisir Mediterania kering dengan kabut laut (marine layer) dan irigasi tetes presisi"
+    },
+    "keyVarietals": ["Geisha", "Caturra", "Pacamara", "Bourbon"],
+    "sensoryProfile": { "acidity": 8, "sweetness": 9, "body": 7, "clarity": 9, "aromaticIntensity": 8, "fermentComplexity": 7 },
+    "explorerSummary": {
+      "en": "A landmark demonstration of the Latitude × Elevation principle: California coastal micro-farms achieve vibrant stone-fruit sweetness and floral clarity at low altitude.",
+      "id": "Pembuktian nyata prinsip Latitude × Elevation: farm mikro pesisir California menghasilkan kemanisan stone fruit dan kejernihan floral cerah pada ketinggian rendah."
+    },
+    "labMicrobiotaNote": {
+      "en": "Low ambient humidity and cool coastal nights slow native fermentation onset, giving producers tight thermal control for precision Washed and enclosed Anoxic protocols with minimal spoilage risk.",
+      "id": "Kelembapan rendah dan malam pesisir yang sejuk memperlambat onset fermentasi alami, memberi produsen kendali termal presisi untuk protokol Washed dan Anoxic tertutup dengan risiko pembusukan minimal."
+    },
+    "signatureProcessIds": ["fully-washed", "natural", "honey-pulped-natural", "anoxic-fermentation", "dark-room-fermentation"]
+  },
+  {
+    "id": "us-hawaii-kona-kau",
+    "countryCode": "US",
+    "countryName": { "en": "United States (Hawaii)", "id": "Amerika Serikat (Hawaii)" },
+    "regionName": { "en": "Kona & Kaʻū (Big Island)", "id": "Kona & Kaʻū (Big Island)" },
+    "macroRegion": "north-central-caribbean",
+    "editorialTier": "tier-1-deep",
+    "coordinates": { "lat": 19.5, "lng": -155.92 },
+    "elevationMasl": [150, 1060],
+    "latitudeBand": "tropical",
+    "latitudeElevationNote": {
+      "en": "At 19.5°N on Hawaii's Big Island, northern tropical latitude plus daily afternoon cloud cover allow 150–1,060 masl volcanic slopes to rival equatorial high-altitude density.",
+      "id": "Pada 19,5°LU di Big Island Hawaii, lintang tropis utara ditambah sabuk awan sore harian memungkinkan lereng vulkanik 150–1.060 mdpl menyaingi kepadatan dataran tinggi ekuator."
+    },
+    "soilGeology": {
+      "en": "Young porous volcanic Lithosols of Mauna Loa and Hualālai basalt ash",
+      "id": "Lithosol vulkanik muda berpori dari abu basalt Mauna Loa dan Hualālai"
+    },
+    "microclimate": {
+      "en": "Sunny volcanic mornings followed by predictable Kona cloud-belt afternoon shade and gentle rain",
+      "id": "Pagi vulkanik cerah diikuti naungan awan sore Kona cloud belt yang teratur dan hujan lembut"
+    },
+    "keyVarietals": ["Kona Typica", "Caturra", "SL34", "Maragogype"],
+    "sensoryProfile": { "acidity": 7, "sweetness": 9, "body": 8, "clarity": 9, "aromaticIntensity": 8, "fermentComplexity": 6 },
+    "explorerSummary": {
+      "en": "Kona's silky macadamia and brown-sugar poise paired with Kaʻū's brighter citrus and floral complexity on young Pacific volcanic slopes.",
+      "id": "Kehalusan macadamia dan brown sugar khas Kona berpadu dengan sitrus dan floral cerah khas Kaʻū di lereng vulkanik muda Pasifik."
+    },
+    "labMicrobiotaNote": {
+      "en": "Consistent afternoon cloud moderation stabilizes ambient wet-mill temperatures around 20–24°C, allowing ultra-clean washed fermentations and precision yeast-inoculated or anoxic micro-lots.",
+      "id": "Moderasi awan sore yang konsisten menstabilkan suhu wet-mill ambien di kisaran 20–24°C, mendukung fermentasi washed sangat bersih serta micro-lot inokulasi ragi dan anoksik presisi."
+    },
+    "signatureProcessIds": ["fully-washed", "natural", "honey-pulped-natural", "anoxic-fermentation"]
+  },
+  {
+    "id": "us-puerto-rico-yauco",
+    "countryCode": "US",
+    "countryName": { "en": "United States (Puerto Rico)", "id": "Amerika Serikat (Puerto Riko)" },
+    "regionName": { "en": "Yauco & Adjuntas", "id": "Yauco & Adjuntas" },
+    "macroRegion": "north-central-caribbean",
+    "editorialTier": "tier-2-summary",
+    "coordinates": { "lat": 18.16, "lng": -66.79 },
+    "elevationMasl": [600, 1100],
+    "latitudeBand": "tropical",
+    "latitudeElevationNote": {
+      "en": "At 18.2°N in the Cordillera Central, Caribbean trade winds cool 600–1,100 masl mountain estates for balanced island maturation.",
+      "id": "Pada 18,2°LU di Cordillera Central, angin dagang Karibia menyejukkan perkebunan pegunungan 600–1.100 mdpl untuk pematangan pulau yang seimbang."
+    },
+    "soilGeology": {
+      "en": "Deep volcanic clay soils of Puerto Rico's Cordillera Central",
+      "id": "Tanah lempung vulkanik dalam pegunungan Cordillera Central Puerto Riko"
+    },
+    "microclimate": {
+      "en": "Humid Caribbean mountain trade winds with steady afternoon showers",
+      "id": "Angin dagang pegunungan Karibia lembap dengan hujan sore yang teratur"
+    },
+    "keyVarietals": ["Bourbon", "Typica", "Limani"],
+    "sensoryProfile": { "acidity": 6, "sweetness": 8, "body": 7, "clarity": 8, "aromaticIntensity": 7, "fermentComplexity": 4 },
+    "explorerSummary": {
+      "en": "Historic Caribbean washed elegance—smooth sweet chocolate, butterscotch, and clean, gentle acidity.",
+      "id": "Keanggunan kopi washed Karibia historis—cokelat manis halus, butterscotch, dan keasaman ringan bersih."
+    },
+    "signatureProcessIds": ["fully-washed"]
+  },
+  {
+    "id": "jm-blue-mountains",
+    "countryCode": "JM",
+    "countryName": { "en": "Jamaica", "id": "Jamaika" },
+    "regionName": { "en": "Blue Mountains", "id": "Pegunungan Blue Mountains" },
+    "macroRegion": "north-central-caribbean",
+    "editorialTier": "tier-2-summary",
+    "coordinates": { "lat": 18.05, "lng": -76.62 },
+    "elevationMasl": [600, 1500],
+    "latitudeBand": "tropical",
+    "latitudeElevationNote": {
+      "en": "At 18.1°N, persistent cool mountain fog ('blue mist') slows cherry ripening to ~10 months across 600–1,500 masl slopes.",
+      "id": "Pada 18,1°LU, kabut gunung dingin abadi ('blue mist') memperlambat pematangan cherry hingga ~10 bulan di lereng 600–1.500 mdpl."
+    },
+    "soilGeology": {
+      "en": "Porous ancient volcanic rock interbedded with blue-grey limestone",
+      "id": "Batuan vulkanik tua berpori bercampur batu kapur biru-kelabu"
+    },
+    "microclimate": {
+      "en": "Near-continuous cool mountain mist with high rainfall and filtered sunlight",
+      "id": "Kabut pegunungan dingin nyaris sepanjang tahun dengan curah hujan tinggi dan sinar matahari tersaring"
+    },
+    "keyVarietals": ["Jamaica Blue Mountain (Typica)"],
+    "sensoryProfile": { "acidity": 7, "sweetness": 8, "body": 7, "clarity": 9, "aromaticIntensity": 7, "fermentComplexity": 4 },
+    "explorerSummary": {
+      "en": "Classic velvety balance—light cocoa, sweet garden herbs, and virtually zero harsh bitterness.",
+      "id": "Keseimbangan klasik nan lembut (velvety)—kakao ringan, herbal manis, dan nyaris tanpa rasa pahit."
+    },
+    "signatureProcessIds": ["fully-washed"]
+  },
+  {
+    "id": "mx-chiapas-oaxaca",
+    "countryCode": "MX",
+    "countryName": { "en": "Mexico", "id": "Meksiko" },
+    "regionName": { "en": "Chiapas, Oaxaca & Veracruz", "id": "Chiapas, Oaxaca & Veracruz" },
+    "macroRegion": "north-central-caribbean",
+    "editorialTier": "tier-2-summary",
+    "coordinates": { "lat": 15.8, "lng": -93.12 },
+    "elevationMasl": [1100, 1800],
+    "latitudeBand": "tropical",
+    "latitudeElevationNote": {
+      "en": "Between 15°N and 19°N along the Sierra Madre cloud forests, 1,100–1,800 masl elevations support delicate, shade-grown Arabica.",
+      "id": "Antara 15°LU dan 19°LU di hutan awan Sierra Madre, elevasi 1.100–1.800 mdpl mendukung Arabica shade-grown yang halus."
+    },
+    "soilGeology": {
+      "en": "Volcanic mountain loams rich in forest-floor humus across the Sierra Madre",
+      "id": "Lempung pegunungan vulkanik kaya humus lantai hutan di sepanjang Sierra Madre"
+    },
+    "microclimate": {
+      "en": "Biodiverse cloud-forest shade with Pacific and Gulf moisture currents",
+      "id": "Naungan hutan awan kaya biodiversitas dengan arus kelembapan Pasifik dan Teluk Meksiko"
+    },
+    "keyVarietals": ["Pluma Hidalgo", "Bourbon", "Typica", "Garnica"],
+    "sensoryProfile": { "acidity": 7, "sweetness": 8, "body": 6, "clarity": 8, "aromaticIntensity": 7, "fermentComplexity": 5 },
+    "explorerSummary": {
+      "en": "Approachable, refined cups of milk chocolate, toasted almond, sweet apple, and delicate citrus acidity.",
+      "id": "Profil bersih dan halus dengan cokelat susu, almond panggang, apel manis, dan asam sitrus lembut."
+    },
+    "signatureProcessIds": ["fully-washed", "natural", "honey-pulped-natural", "anoxic-fermentation"]
+  },
+  {
+    "id": "gt-antigua",
+    "countryCode": "GT",
+    "countryName": { "en": "Guatemala", "id": "Guatemala" },
+    "regionName": { "en": "Antigua Valley", "id": "Lembah Antigua" },
+    "macroRegion": "north-central-caribbean",
+    "editorialTier": "tier-1-deep",
+    "coordinates": { "lat": 14.56, "lng": -90.73 },
+    "elevationMasl": [1500, 1700],
+    "latitudeBand": "tropical",
+    "latitudeElevationNote": {
+      "en": "At 14.6°N inside a 1,500–1,700 masl volcanic basin ringed by three volcanoes (Agua, Fuego, Acatenango), dry sunny days and chilly nights forge dense, sweet Bourbon.",
+      "id": "Pada 14,6°LU di cekungan vulkanik 1.500–1.700 mdpl yang dikelilingi tiga gunung api (Agua, Fuego, Acatenango), siang cerah kering dan malam dingin membentuk Bourbon padat dan manis."
+    },
+    "soilGeology": {
+      "en": "Mineral-rich volcanic pumice ash that retains moisture through dry seasons",
+      "id": "Abu pumice vulkanik kaya mineral yang menyimpan kelembapan sepanjang musim kemarau"
+    },
+    "microclimate": {
+      "en": "Low-humidity highland valley with sunny mornings, cool nights, and dense Gravilea shade",
+      "id": "Lembah dataran tinggi berkelembapan rendah dengan pagi cerah, malam dingin, dan naungan Gravilea rapat"
+    },
+    "keyVarietals": ["Bourbon", "Caturra", "Catuai", "Geisha"],
+    "sensoryProfile": { "acidity": 8, "sweetness": 9, "body": 8, "clarity": 9, "aromaticIntensity": 8, "fermentComplexity": 5 },
+    "explorerSummary": {
+      "en": "The volcanic benchmark of Central America—deep dark chocolate, buttery toffee, warm spice, and velvety structure.",
+      "id": "Tolok ukur vulkanik Amerika Tengah—cokelat pekat, toffee mentega, rempah hangat, dan struktur lembut."
+    },
+    "labMicrobiotaNote": {
+      "en": "Dry Antigua valley air and cool nocturnal drops (~12°C) yield remarkably clean 24–36h washed fermentations and uniform patio drying curves with minimal fungal pressure.",
+      "id": "Udara lembah Antigua yang kering dan penurunan suhu malam (~12°C) menghasilkan fermentasi washed 24–36 jam sangat bersih serta kurva pengeringan patio seragam dengan tekanan jamur minimal."
+    },
+    "signatureProcessIds": ["fully-washed", "honey-pulped-natural", "natural"]
+  },
+  {
+    "id": "gt-huehuetenango",
+    "countryCode": "GT",
+    "countryName": { "en": "Guatemala", "id": "Guatemala" },
+    "regionName": { "en": "Huehuetenango", "id": "Huehuetenango" },
+    "macroRegion": "north-central-caribbean",
+    "editorialTier": "tier-2-summary",
+    "coordinates": { "lat": 15.52, "lng": -91.47 },
+    "elevationMasl": [1500, 2050],
+    "latitudeBand": "tropical",
+    "latitudeElevationNote": {
+      "en": "At 15.5°N, warm dry air currents sweeping from Mexico's Tehuantepec plain protect 2,000+ masl farms from frost—an iconic geological contrast to volcanic Antigua.",
+      "id": "Pada 15,5°LU, arus angin hangat kering dari dataran Tehuantepec Meksiko melindungi kebun 2.000+ mdpl dari embun beku—kontras geologis ikonik terhadap Antigua yang vulkanik."
+    },
+    "soilGeology": {
+      "en": "Non-volcanic limestone (karst) highlands of the Sierra de los Cuchumatanes",
+      "id": "Dataran tinggi batu kapur (karst) non-vulkanik di Sierra de los Cuchumatanes"
+    },
+    "microclimate": {
+      "en": "High-altitude frost-free mountain valleys warmed by dry Mexican winds",
+      "id": "Lembah pegunungan tinggi bebas embun beku yang dihangatkan angin kering Meksiko"
+    },
+    "keyVarietals": ["Bourbon", "Caturra", "Pacamara", "Maragogype"],
+    "sensoryProfile": { "acidity": 9, "sweetness": 9, "body": 7, "clarity": 9, "aromaticIntensity": 9, "fermentComplexity": 5 },
+    "explorerSummary": {
+      "en": "Limestone-driven winey brilliance—crisp green apple, white grape, and bright malic sweetness.",
+      "id": "Kilau winey khas tanah batu kapur—apel hijau renyah, anggur putih, dan manis asam malat cerah."
+    },
+    "signatureProcessIds": ["fully-washed", "natural", "honey-pulped-natural"]
+  },
+  {
+    "id": "hn-santa-barbara-marcala",
+    "countryCode": "HN",
+    "countryName": { "en": "Honduras", "id": "Honduras" },
+    "regionName": { "en": "Santa Bárbara & Marcala (DO)", "id": "Santa Bárbara & Marcala (DO)" },
+    "macroRegion": "north-central-caribbean",
+    "editorialTier": "tier-2-summary",
+    "coordinates": { "lat": 14.92, "lng": -88.24 },
+    "elevationMasl": [1300, 1900],
+    "latitudeBand": "tropical",
+    "latitudeElevationNote": {
+      "en": "At 14.9°N around Lake Yojoa and western highlands, 1,300–1,900 masl cloud-kissed ridges extend maturation for expressive Parainema and Pacas lots.",
+      "id": "Pada 14,9°LU di sekitar Danau Yojoa dan pegunungan barat, punggungan berkabut 1.300–1.900 mdpl memperpanjang pematangan untuk lot Parainema dan Pacas yang ekspresif."
+    },
+    "soilGeology": {
+      "en": "Mineral-rich volcanic mountain clays beneath humid forest canopy",
+      "id": "Lempung pegunungan vulkanik kaya mineral di bawah kanopi hutan lembap"
+    },
+    "microclimate": {
+      "en": "Humid cloud-forest slopes with cool nights and lake-influenced mist",
+      "id": "Lereng hutan awan lembap dengan malam sejuk dan kabut pengaruh danau"
+    },
+    "keyVarietals": ["Parainema", "Pacas", "Catuai", "Bourbon"],
+    "sensoryProfile": { "acidity": 8, "sweetness": 9, "body": 7, "clarity": 8, "aromaticIntensity": 8, "fermentComplexity": 6 },
+    "explorerSummary": {
+      "en": "Caramel and tropical sweetness—ripe peach and white grape notes shining especially in Santa Bárbara Parainema.",
+      "id": "Manis karamel dan tropis—persik matang dan anggur putih yang bersinar khususnya pada Parainema Santa Bárbara."
+    },
+    "signatureProcessIds": ["fully-washed", "honey-pulped-natural", "natural", "anoxic-fermentation"]
+  },
+  {
+    "id": "sv-santa-ana",
+    "countryCode": "SV",
+    "countryName": { "en": "El Salvador", "id": "El Salvador" },
+    "regionName": { "en": "Santa Ana (Apaneca-Ilamatepec)", "id": "Santa Ana (Apaneca-Ilamatepec)" },
+    "macroRegion": "north-central-caribbean",
+    "editorialTier": "tier-2-summary",
+    "coordinates": { "lat": 13.85, "lng": -89.63 },
+    "elevationMasl": [1300, 1850],
+    "latitudeBand": "tropical",
+    "latitudeElevationNote": {
+      "en": "At 13.9°N on the fertile slopes of Santa Ana Volcano, 1,300–1,850 masl altitude gives birth to El Salvador's prized Pacamara and Orange Bourbon.",
+      "id": "Pada 13,9°LU di lereng subur Gunung Api Santa Ana, elevasi 1.300–1.850 mdpl melahirkan varietas unggulan Pacamara dan Orange Bourbon."
+    },
+    "soilGeology": {
+      "en": "Deep mineral-rich volcanic ash soils along the Ilamatepec crater slopes",
+      "id": "Tanah abu vulkanik dalam kaya mineral di sepanjang lereng kawah Ilamatepec"
+    },
+    "microclimate": {
+      "en": "Steady Pacific volcanic winds with cool shaded mountain mornings",
+      "id": "Angin vulkanik Pasifik stabil dengan pagi pegunungan teduh yang sejuk"
+    },
+    "keyVarietals": ["Pacamara", "Red Bourbon", "Orange Bourbon"],
+    "sensoryProfile": { "acidity": 8, "sweetness": 9, "body": 8, "clarity": 8, "aromaticIntensity": 9, "fermentComplexity": 6 },
+    "explorerSummary": {
+      "en": "Creamy body, lush plum and tropical fruit, soft florals, and high sucrose sweetness from giant Pacamara cherries.",
+      "id": "Body creamy, plum dan buah tropis matang, floral lembut, serta kemanisan sukrosa tinggi dari cherry Pacamara berukuran besar."
+    },
+    "signatureProcessIds": ["fully-washed", "honey-pulped-natural", "natural"]
+  },
+  {
+    "id": "ni-jinotega-nueva-segovia",
+    "countryCode": "NI",
+    "countryName": { "en": "Nicaragua", "id": "Nikaragua" },
+    "regionName": { "en": "Jinotega & Nueva Segovia (Dipilto)", "id": "Jinotega & Nueva Segovia (Dipilto)" },
+    "macroRegion": "north-central-caribbean",
+    "editorialTier": "tier-2-summary",
+    "coordinates": { "lat": 13.45, "lng": -86.25 },
+    "elevationMasl": [1200, 1750],
+    "latitudeBand": "tropical",
+    "latitudeElevationNote": {
+      "en": "At 13.5°N in Nicaragua's northern mountain cordillera, 1,200–1,750 masl granite-volcanic slopes experience cool nighttime lows ideal for Javanica and Maracaturra.",
+      "id": "Pada 13,5°LU di pegunungan utara Nikaragua, lereng granit-vulkanik 1.200–1.750 mdpl mengalami suhu malam dingin yang ideal bagi Javanica dan Maracaturra."
+    },
+    "soilGeology": {
+      "en": "Granitic-volcanic mountain soils of the Dipilto-Jalapa range",
+      "id": "Tanah pegunungan granit-vulkanik di rangkaian Dipilto-Jalapa"
+    },
+    "microclimate": {
+      "en": "Cool pine-forested northern highlands with crisp nights and gentle cloud mist",
+      "id": "Dataran tinggi utara berhutan pinus sejuk dengan malam dingin dan kabut awan lembut"
+    },
+    "keyVarietals": ["Javanica", "Maracaturra", "Pacamara", "Caturra"],
+    "sensoryProfile": { "acidity": 8, "sweetness": 8, "body": 7, "clarity": 8, "aromaticIntensity": 8, "fermentComplexity": 6 },
+    "explorerSummary": {
+      "en": "Elegant stone fruit, soft florals, and clean caramel sweetness crafted by innovative northern Nicaraguan estates.",
+      "id": "Stone fruit elegan, floral halus, dan manis karamel bersih dari perkebunan inovatif Nikaragua utara."
+    },
+    "signatureProcessIds": ["fully-washed", "natural", "honey-pulped-natural", "anoxic-fermentation"]
+  },
+  {
+    "id": "cr-tarrazu-west-valley",
+    "countryCode": "CR",
+    "countryName": { "en": "Costa Rica", "id": "Kosta Rika" },
+    "regionName": { "en": "Tarrazú & West Valley", "id": "Tarrazú & West Valley" },
+    "macroRegion": "north-central-caribbean",
+    "editorialTier": "tier-1-deep",
+    "coordinates": { "lat": 9.66, "lng": -84.03 },
+    "elevationMasl": [1200, 1900],
+    "latitudeBand": "equatorial",
+    "latitudeElevationNote": {
+      "en": "At 9.7°N near the equatorial belt, steep 1,200–1,900 masl volcanic slopes paired with crisp Pacific dry-season harvests power Costa Rica's micro-mill revolution.",
+      "id": "Pada 9,7°LU dekat sabuk ekuator, lereng vulkanik curam 1.200–1.900 mdpl berpadu dengan panen musim kemarau Pasifik yang cerah menggerakkan revolusi micro-mill Kosta Rika."
+    },
+    "soilGeology": {
+      "en": "Young, highly porous volcanic soils with exceptional drainage",
+      "id": "Tanah vulkanik muda sangat berpori dengan drainase luar biasa"
+    },
+    "microclimate": {
+      "en": "Bright sunny mornings transitioning into regular afternoon cloud cover and rain",
+      "id": "Pagi cerah cemerlang yang bertransisi menjadi tutupan awan dan hujan sore teratur"
+    },
+    "keyVarietals": ["Caturra", "Catuai", "Villa Sarchí", "Geisha"],
+    "sensoryProfile": { "acidity": 9, "sweetness": 9, "body": 7, "clarity": 9, "aromaticIntensity": 9, "fermentComplexity": 7 },
+    "explorerSummary": {
+      "en": "The global pioneer of the Honey spectrum (White → Yellow → Red → Black) and ultra-clean micro-mill processing—crisp green apple, brown sugar, and bright citrus.",
+      "id": "Pelopor dunia spektrum Honey (White → Yellow → Red → Black) dan micro-mill super bersih—apel hijau renyah, brown sugar, dan sitrus cerah."
+    },
+    "labMicrobiotaNote": {
+      "en": "Dry harvest trade winds enable precision mucilage retention (25%–100% Honey) on raised beds without mold overgrowth; sealed anoxic and thermal protocols further lock in clean stone-fruit esters.",
+      "id": "Angin pasat musim panen kering memungkinkan retensi mucilage presisi (25%–100% Honey) di raised bed tanpa pertumbuhan kapang; protokol anoksik tertutup dan termal semakin mengunci ester stone fruit bersih."
+    },
+    "signatureProcessIds": ["honey-pulped-natural", "anoxic-fermentation", "thermal-shock", "fully-washed", "hydro-honey"]
+  },
+  {
+    "id": "pa-boquete-volcan",
+    "countryCode": "PA",
+    "countryName": { "en": "Panama", "id": "Panama" },
+    "regionName": { "en": "Boquete & Volcán (Volcán Barú)", "id": "Boquete & Volcán (Volcán Barú)" },
+    "macroRegion": "north-central-caribbean",
+    "editorialTier": "tier-1-deep",
+    "coordinates": { "lat": 8.78, "lng": -82.44 },
+    "elevationMasl": [1400, 2100],
+    "latitudeBand": "equatorial",
+    "latitudeElevationNote": {
+      "en": "At 8.8°N on the flanks of Volcán Barú, 1,400–2,100 masl elevation meets the Bajareque mist where Pacific and Atlantic winds collide.",
+      "id": "Pada 8,8°LU di lereng Volcán Barú, elevasi 1.400–2.100 mdpl bertemu kabut Bajareque tempat angin Pasifik dan Atlantik bertumbukan."
+    },
+    "soilGeology": {
+      "en": "Acidic, mineral-dense volcanic ash soils of Volcán Barú",
+      "id": "Tanah abu vulkanik asam kaya mineral dari Volcán Barú"
+    },
+    "microclimate": {
+      "en": "Signature Bajareque fine mist driven by colliding Pacific and Caribbean air masses",
+      "id": "Kabut halus khas Bajareque akibat pertemuan massa udara Pasifik dan Karibia"
+    },
+    "keyVarietals": ["Geisha", "Catuai", "Pacamara", "Caturra"],
+    "sensoryProfile": { "acidity": 10, "sweetness": 10, "body": 6, "clarity": 10, "aromaticIntensity": 10, "fermentComplexity": 8 },
+    "explorerSummary": {
+      "en": "The spiritual home of Panamanian Geisha—ethereal jasmine, bergamot, white peach, mango, and crystalline tea-like clarity.",
+      "id": "Rumah spiritual Geisha Panama—melati yang lembut, bergamot, persik putih, mangga, dan kejernihan bak teh."
+    },
+    "labMicrobiotaNote": {
+      "en": "Cool Bajareque temperatures (14–19°C) protect monoterpene precursors (linalool, geraniol) in Geisha cherries during slow washed, carbonic maceration, and enclosed anoxic fermentations.",
+      "id": "Suhu Bajareque yang sejuk (14–19°C) melindungi prekursor monoterpena (linalool, geraniol) pada cherry Geisha selama fermentasi washed lambat, carbonic maceration, dan anoksik tertutup."
+    },
+    "signatureProcessIds": ["fully-washed", "natural", "carbonic-maceration", "anoxic-fermentation", "nitro-flushed"]
+  },
+  {
+    "id": "co-quindio-cauca",
+    "countryCode": "CO",
+    "countryName": { "en": "Colombia", "id": "Kolombia" },
+    "regionName": { "en": "Quindío & Cauca (Andean Lab)", "id": "Quindío & Cauca (Lab Andes)" },
+    "macroRegion": "south-america",
+    "editorialTier": "tier-1-deep",
+    "coordinates": { "lat": 4.5339, "lng": -75.6811 },
+    "elevationMasl": [1500, 2150],
+    "latitudeBand": "equatorial",
+    "latitudeElevationNote": {
+      "en": "Straddling 4.5°N in the Colombian Andes, steep volcanic slopes at 1,500–2,150 masl yield dual annual harvests with high cherry Brix ideal for controlled fermentation.",
+      "id": "Berada di 4,5°LU di Pegunungan Andes Kolombia, lereng vulkanik curam 1.500–2.150 mdpl menghasilkan dua panen per tahun dengan Brix cherry tinggi yang ideal bagi fermentasi terkontrol."
+    },
+    "soilGeology": {
+      "en": "Deep mineral-rich Andean volcanic ash (Andosols)",
+      "id": "Abu vulkanik Andes kaya mineral (Andosol dalam)"
+    },
+    "microclimate": {
+      "en": "Andean mountain valleys with afternoon cloud cover and bi-modal rainfall",
+      "id": "Lembah pegunungan Andes berawan sore dengan pola hujan bi-modal"
+    },
+    "keyVarietals": ["Pink Bourbon", "Sidra", "Geisha", "Tabi", "Wush Wush"],
+    "sensoryProfile": { "acidity": 9, "sweetness": 10, "body": 8, "clarity": 9, "aromaticIntensity": 10, "fermentComplexity": 10 },
+    "explorerSummary": {
+      "en": "The world's experimental fermentation epicenter—home to precision micro-mills pioneering Thermal Shock, Mosto, Co-Ferment, Koji, Cryo, and Dark Room protocols.",
+      "id": "Episentrum fermentasi eksperimental dunia—rumah bagi micro-mill presisi yang mempelopori protokol Thermal Shock, Mosto, Co-Ferment, Koji, Cryo, dan Dark Room."
+    },
+    "labMicrobiotaNote": {
+      "en": "High cherry Brix (22–26°) combined with temperature-controlled bioreactors and dehumidified dark drying rooms enables repeatable LAB/yeast ester synthesis with <0.58 a_w stability.",
+      "id": "Brix cherry tinggi (22–26°) dipadukan dengan bioreaktor bersuhu stabil dan ruang pengeringan gelap ber-dehumidifier memungkinkan sintesis ester LAB/ragi yang presisi dengan stabilitas <0,58 a_w."
+    },
+    "signatureProcessIds": [
+      "thermal-shock",
+      "mosto-fermentation",
+      "co-fermentation",
+      "koji-fermentation",
+      "cryo-maceration",
+      "double-anoxic",
+      "dark-room-fermentation",
+      "fully-washed"
+    ]
+  },
+  {
+    "id": "co-huila",
+    "countryCode": "CO",
+    "countryName": { "en": "Colombia", "id": "Kolombia" },
+    "regionName": { "en": "Huila (Pitalito & Acevedo)", "id": "Huila (Pitalito & Acevedo)" },
+    "macroRegion": "south-america",
+    "editorialTier": "tier-2-summary",
+    "coordinates": { "lat": 1.85, "lng": -76.05 },
+    "elevationMasl": [1400, 2000],
+    "latitudeBand": "equatorial",
+    "latitudeElevationNote": {
+      "en": "At 1.9°N where the Central and Eastern Andean cordilleras converge, 1,400–2,000 masl valleys support two vibrant harvests per year.",
+      "id": "Pada 1,9°LU di pertemuan Pegunungan Andes Tengah dan Timur, lembah 1.400–2.000 mdpl mendukung dua musim panen cerah setiap tahun."
+    },
+    "soilGeology": {
+      "en": "Nutrient-dense Andean volcanic ash soils across steep river canyons",
+      "id": "Tanah abu vulkanik Andes kaya hara di sepanjang ngarai sungai curam"
+    },
+    "microclimate": {
+      "en": "Converging Andean mountain valleys with steady bimodal rainfall and cool evenings",
+      "id": "Pertemuan lembah pegunungan Andes dengan pola hujan bimodal stabil dan sore sejuk"
+    },
+    "keyVarietals": ["Pink Bourbon", "Caturra", "Castillo", "Geisha"],
+    "sensoryProfile": { "acidity": 9, "sweetness": 9, "body": 7, "clarity": 9, "aromaticIntensity": 9, "fermentComplexity": 7 },
+    "explorerSummary": {
+      "en": "Signature Colombian balance—panela sweetness, crisp red apple, ripe stone fruit, and vibrant lactic/anoxic micro-lots.",
+      "id": "Keseimbangan khas Kolombia—manis panela, apel merah renyah, stone fruit matang, serta micro-lot laktik dan anoksik yang hidup."
+    },
+    "signatureProcessIds": ["fully-washed", "natural", "anoxic-fermentation", "lactic-fermentation"]
+  },
+  {
+    "id": "co-narino",
+    "countryCode": "CO",
+    "countryName": { "en": "Colombia", "id": "Kolombia" },
+    "regionName": { "en": "Nariño", "id": "Nariño" },
+    "macroRegion": "south-america",
+    "editorialTier": "tier-2-summary",
+    "coordinates": { "lat": 1.29, "lng": -77.28 },
+    "elevationMasl": [1800, 2300],
+    "latitudeBand": "equatorial",
+    "latitudeElevationNote": {
+      "en": "Just 1.3°N of the equator, warm canyon updrafts prevent frost at an astonishing 1,800–2,300 masl—creating razor-sharp malic-citric density.",
+      "id": "Hanya 1,3°LU dari ekuator, arus udara hangat naik dari ngarai mencegah embun beku pada ketinggian 1.800–2.300 mdpl—menciptakan kepadatan asam malat-sitrat tajam."
+    },
+    "soilGeology": {
+      "en": "Deep volcanic Andosols around Galeras Volcano with high organic carbon",
+      "id": "Andosol vulkanik dalam di sekitar Gunung Api Galeras dengan karbon organik tinggi"
+    },
+    "microclimate": {
+      "en": "Extreme equatorial altitude buffered by warm canyon convection currents",
+      "id": "Elevasi ekuatorial ekstrem yang diredam arus konveksi hangat dari ngarai"
+    },
+    "keyVarietals": ["Caturra", "Typica", "Pink Bourbon"],
+    "sensoryProfile": { "acidity": 10, "sweetness": 9, "body": 6, "clarity": 10, "aromaticIntensity": 9, "fermentComplexity": 6 },
+    "explorerSummary": {
+      "en": "High-altitude Colombian brilliance—piercing malic-citric acidity, refined florals, and syrupy cane sweetness.",
+      "id": "Kilau dataran tinggi Kolombia—asam malat-sitrat tajam, floral elegan, dan kemanisan tebu pekat."
+    },
+    "signatureProcessIds": ["fully-washed", "extended-oxidized"]
+  },
+  {
+    "id": "br-cerrado-sul-de-minas",
+    "countryCode": "BR",
+    "countryName": { "en": "Brazil", "id": "Brasil" },
+    "regionName": { "en": "Cerrado Mineiro (DO) & Sul de Minas", "id": "Cerrado Mineiro (DO) & Sul de Minas" },
+    "macroRegion": "south-america",
+    "editorialTier": "tier-1-deep",
+    "coordinates": { "lat": -18.95, "lng": -46.99 },
+    "elevationMasl": [800, 1350],
+    "latitudeBand": "tropical",
+    "latitudeElevationNote": {
+      "en": "At -19.0°S across Minas Gerais plateaus, dry winter harvest skies and tropical-edge latitude compensate for moderate 800–1,350 masl altitudes.",
+      "id": "Pada -19,0°LS di dataran tinggi Minas Gerais, musim panen dingin yang kering cerah dan lintang tropis selatan mengompensasi elevasi moderat 800–1.350 mdpl."
+    },
+    "soilGeology": {
+      "en": "Deep weathered red Oxisols and Latosols across rolling highland savannas",
+      "id": "Oxisol dan Latosol merah lapuk dalam di dataran sabana bergelombang"
+    },
+    "microclimate": {
+      "en": "Predictable wet summers followed by dry, cloudless winter harvests ideal for patio naturals",
+      "id": "Musim panas basah teratur diikuti musim panen dingin kering dan cerah yang ideal untuk natural patio"
+    },
+    "keyVarietals": ["Bourbon", "Mundo Novo", "Catuaí", "Arara"],
+    "sensoryProfile": { "acidity": 5, "sweetness": 9, "body": 9, "clarity": 7, "aromaticIntensity": 7, "fermentComplexity": 5 },
+    "explorerSummary": {
+      "en": "The global foundation of creamy, low-acid comfort—milk chocolate, roasted hazelnut, and caramel across Natural and Pulped Natural lots.",
+      "id": "Fondasi dunia untuk profil creamy rendah asam—cokelat susu, hazelnut panggang, dan karamel melalui proses Natural dan Pulped Natural."
+    },
+    "labMicrobiotaNote": {
+      "en": "Dry winter harvest relative humidity (<50% RH) minimizes fungal defects during whole-cherry patio drying while enabling scalable yeast-inoculated bioreactor naturals.",
+      "id": "Kelembapan musim panen dingin rendah (<50% RH) menekan cacat jamur saat pengeringan natural di patio sekaligus mendukung natural bioreaktor berinokulasi ragi berskala presisi."
+    },
+    "signatureProcessIds": ["natural", "honey-pulped-natural", "yeast-inoculated", "precision-semi-washed"]
+  },
+  {
+    "id": "br-mantiqueira-de-minas",
+    "countryCode": "BR",
+    "countryName": { "en": "Brazil", "id": "Brasil" },
+    "regionName": { "en": "Mantiqueira de Minas", "id": "Mantiqueira de Minas" },
+    "macroRegion": "south-america",
+    "editorialTier": "tier-2-summary",
+    "coordinates": { "lat": -22.15, "lng": -45.36 },
+    "elevationMasl": [1100, 1500],
+    "latitudeBand": "tropical",
+    "latitudeElevationNote": {
+      "en": "At -22.2°S near the Tropic of Capricorn, cooler 1,100–1,500 masl mountain slopes produce brighter, more floral cups than lowland Brazil.",
+      "id": "Pada -22,2°LS dekat Garis Balik Selatan, lereng pegunungan 1.100–1.500 mdpl yang lebih sejuk menghasilkan cangkir lebih cerah dan floral dibanding Brasil dataran rendah."
+    },
+    "soilGeology": {
+      "en": "Steep mountain granite-clay soils with high mineral retention",
+      "id": "Tanah lempung-granit pegunungan curam dengan retensi mineral tinggi"
+    },
+    "microclimate": {
+      "en": "Cool high-mountain southern Minas climate with crisp dry winter ripening",
+      "id": "Iklim pegunungan tinggi Minas selatan yang sejuk dengan pematangan musim dingin kering"
+    },
+    "keyVarietals": ["Yellow Bourbon", "Catuaí", "Mundo Novo"],
+    "sensoryProfile": { "acidity": 7, "sweetness": 9, "body": 8, "clarity": 8, "aromaticIntensity": 8, "fermentComplexity": 6 },
+    "explorerSummary": {
+      "en": "Brazil's brighter mountain expression—yellow stone fruit, gentle florals, and honeyed sweetness.",
+      "id": "Ekspresi pegunungan Brasil yang lebih cerah—buah kuning matang, floral halus, dan manis madu."
+    },
+    "signatureProcessIds": ["natural", "honey-pulped-natural", "anoxic-fermentation"]
+  },
+  {
+    "id": "ec-pichincha-loja",
+    "countryCode": "EC",
+    "countryName": { "en": "Ecuador", "id": "Ekuador" },
+    "regionName": { "en": "Pichincha & Loja", "id": "Pichincha & Loja" },
+    "macroRegion": "south-america",
+    "editorialTier": "tier-1-deep",
+    "coordinates": { "lat": -0.18, "lng": -78.65 },
+    "elevationMasl": [1400, 2100],
+    "latitudeBand": "equatorial",
+    "latitudeElevationNote": {
+      "en": "Straddling 0° latitude on the equatorial Andes, 1,400–2,100 masl cloud forests deliver intense UV days and chilly mountain nights that elevate Sidra and Typica Mejorado.",
+      "id": "Berada tepat di lintang 0° Pegunungan Andes, hutan awan 1.400–2.100 mdpl menghadirkan siang ber-UV tinggi dan malam dingin yang mengangkat karakter Sidra dan Typica Mejorado."
+    },
+    "soilGeology": {
+      "en": "Deep equatorial Andean volcanic ash rich in organic cloud-forest humus",
+      "id": "Abu vulkanik Andes ekuatorial dalam kaya humus organik hutan awan"
+    },
+    "microclimate": {
+      "en": "Equatorial cloud-forest mist with dramatic diurnal temperature shifts",
+      "id": "Kabut hutan awan ekuatorial dengan fluktuasi suhu siang-malam yang tajam"
+    },
+    "keyVarietals": ["Sidra", "Typica Mejorado", "Geisha", "Bourbon"],
+    "sensoryProfile": { "acidity": 9, "sweetness": 9, "body": 7, "clarity": 10, "aromaticIntensity": 10, "fermentComplexity": 8 },
+    "explorerSummary": {
+      "en": "Competition-grade aromatic elegance—white blossoms, red berries, and crystalline structure led by Typica Mejorado and Sidra.",
+      "id": "Keanggunan aromatik kelas kompetisi—bunga putih, beri merah, dan struktur jernih yang dipimpin Typica Mejorado dan Sidra."
+    },
+    "labMicrobiotaNote": {
+      "en": "Cool cloud-forest fermentation temps (14–18°C) allow extended pre-oxidation followed by sealed anoxic rest, generating delicate floral and red-berry esters without heavy booziness.",
+      "id": "Suhu fermentasi hutan awan yang dingin (14–18°C) memungkinkan pra-oksidasi panjang diikuti istirahat anoksik tertutup, membentuk ester floral dan beri merah halus tanpa kesan boozy berat."
+    },
+    "signatureProcessIds": ["fully-washed", "anoxic-fermentation", "extended-oxidized", "double-anoxic"]
+  },
+  {
+    "id": "pe-cajamarca-cusco",
+    "countryCode": "PE",
+    "countryName": { "en": "Peru", "id": "Peru" },
+    "regionName": { "en": "Cajamarca & Cusco", "id": "Cajamarca & Cusco" },
+    "macroRegion": "south-america",
+    "editorialTier": "tier-2-summary",
+    "coordinates": { "lat": -7.16, "lng": -78.51 },
+    "elevationMasl": [1300, 2050],
+    "latitudeBand": "equatorial",
+    "latitudeElevationNote": {
+      "en": "From -7.2°S in Cajamarca to -13°S in Cusco, eastern Andean slopes (1,300–2,050 masl) meet Amazonian mist for clean, high-grown specialty lots.",
+      "id": "Dari -7,2°LS di Cajamarca hingga -13°LS di Cusco, lereng timur Andes (1.300–2.050 mdpl) bertemu kabut Amazon menghasilkan lot spesialti tinggi yang bersih."
+    },
+    "soilGeology": {
+      "en": "Organic-rich Andean mountain loam on eastern Amazonian escarpments",
+      "id": "Lempung pegunungan Andes kaya bahan organik di lereng timur Amazon"
+    },
+    "microclimate": {
+      "en": "Misty eastern Andean cloud slopes with cool mountain nights",
+      "id": "Lereng awan Andes timur berkabut dengan suhu malam pegunungan yang dingin"
+    },
+    "keyVarietals": ["Typica", "Bourbon", "Caturra", "Geisha"],
+    "sensoryProfile": { "acidity": 8, "sweetness": 9, "body": 7, "clarity": 9, "aromaticIntensity": 8, "fermentComplexity": 5 },
+    "explorerSummary": {
+      "en": "Clean panela sweetness, milk chocolate, crisp green apple, and subtle highland florals.",
+      "id": "Manis panela bersih, cokelat susu, apel hijau renyah, dan floral dataran tinggi yang halus."
+    },
+    "signatureProcessIds": ["fully-washed", "natural", "anoxic-fermentation"]
+  },
+  {
+    "id": "bo-caranavi-yungas",
+    "countryCode": "BO",
+    "countryName": { "en": "Bolivia", "id": "Bolivia" },
+    "regionName": { "en": "Caranavi (Yungas)", "id": "Caranavi (Yungas)" },
+    "macroRegion": "south-america",
+    "editorialTier": "tier-2-summary",
+    "coordinates": { "lat": -15.83, "lng": -67.56 },
+    "elevationMasl": [1400, 1950],
+    "latitudeBand": "tropical",
+    "latitudeElevationNote": {
+      "en": "At -15.8°S on steep Yungas cloud-forest ridges, 1,400–1,950 masl altitude yields ultra-delicate Java, Caturra, and Geisha.",
+      "id": "Pada -15,8°LS di lereng curam hutan awan Yungas, elevasi 1.400–1.950 mdpl menghasilkan Java, Caturra, dan Geisha yang sangat halus."
+    },
+    "soilGeology": {
+      "en": "Steep Andean organic cloud-forest loam with deep leaf-litter fertility",
+      "id": "Lempung organik hutan awan Andes curam dengan kesuburan serasah hutan dalam"
+    },
+    "microclimate": {
+      "en": "Humid Yungas cloud forest with cool nights and mist-draped slopes",
+      "id": "Hutan awan Yungas lembap dengan malam sejuk dan lereng berselimut kabut"
+    },
+    "keyVarietals": ["Caturra", "Java", "Geisha", "Typica"],
+    "sensoryProfile": { "acidity": 8, "sweetness": 9, "body": 6, "clarity": 9, "aromaticIntensity": 9, "fermentComplexity": 6 },
+    "explorerSummary": {
+      "en": "Silky, understated elegance—white peach, wildflower honey, and soft, polished acidity.",
+      "id": "Keanggunan halus dan manis elegan—persik putih, madu bunga liar, dan keasaman lembut terpoles."
+    },
+    "signatureProcessIds": ["fully-washed", "natural", "anoxic-fermentation"]
+  },
+  {
+    "id": "id-aceh-gayo",
+    "countryCode": "ID",
+    "countryName": { "en": "Indonesia", "id": "Indonesia" },
+    "regionName": { "en": "Gayo Highlands (Aceh)", "id": "Dataran Tinggi Gayo (Aceh)" },
+    "macroRegion": "asia-pacific",
+    "editorialTier": "tier-1-deep",
+    "coordinates": { "lat": 4.6275, "lng": 96.8442 },
+    "elevationMasl": [1200, 1700],
+    "latitudeBand": "equatorial",
+    "latitudeElevationNote": {
+      "en": "At 4.6°N near the equator, Gayo relies on 1,200–1,700 masl Bukit Barisan mountain elevation to maintain cool night temperatures for slow cherry maturation.",
+      "id": "Pada 4,6°LU dekat khatulistiwa, Gayo mengandalkan elevasi Pegunungan Bukit Barisan 1.200–1.700 mdpl untuk menjaga suhu malam sejuk demi pematangan buah lambat."
+    },
+    "soilGeology": {
+      "en": "Fertile volcanic Andosols enriched by Bukit Barisan ash",
+      "id": "Andosol vulkanik subur kaya abu Gunung Bukit Barisan"
+    },
+    "microclimate": {
+      "en": "High equatorial rainfall with Lake Lut Tawar thermal moderation",
+      "id": "Curah hujan ekuatorial tinggi dengan moderasi termal Danau Lut Tawar"
+    },
+    "keyVarietals": ["Abyssinia", "Timtim (Gayo 1)", "Ateng", "Bourbon"],
+    "sensoryProfile": { "acidity": 7, "sweetness": 8, "body": 9, "clarity": 7, "aromaticIntensity": 8, "fermentComplexity": 8 },
+    "explorerSummary": {
+      "en": "One of Nusantara's most versatile highland appellations—spanning classic Giling Basah spice to clean modern Dark Room, Carbonic Maceration, and Washed micro-lots.",
+      "id": "Salah satu appellation dataran tinggi paling fleksibel di Nusantara—dari rempah klasik Giling Basah hingga micro-lot Dark Room, Carbonic Maceration, dan Washed modern yang bersih."
+    },
+    "labMicrobiotaNote": {
+      "en": "High ambient humidity (~80%+ RH) accelerates wild yeast and LAB kinetics; enclosed Dark Room dehumidification dramatically reduces surface mold and erratic drying curves compared to open patios.",
+      "id": "Kelembapan ambien tinggi (~80%+ RH) mempercepat kinetika ragi liar dan LAB; dehumidifikasi Dark Room tertutup drastis menekan risiko kapang permukaan dan kurva pengeringan tak stabil dibanding patio terbuka."
+    },
+    "signatureProcessIds": [
+      "wet-hulled-giling-basah",
+      "fully-washed",
+      "natural",
+      "dark-room-fermentation",
+      "carbonic-maceration"
+    ]
+  },
+  {
+    "id": "id-bali-kintamani",
+    "countryCode": "ID",
+    "countryName": { "en": "Indonesia", "id": "Indonesia" },
+    "regionName": { "en": "Kintamani (Bali)", "id": "Kintamani (Bali)" },
+    "macroRegion": "asia-pacific",
+    "editorialTier": "tier-2-summary",
+    "coordinates": { "lat": -8.25, "lng": 115.33 },
+    "elevationMasl": [1200, 1600],
+    "latitudeBand": "equatorial",
+    "latitudeElevationNote": {
+      "en": "At -8.3°S on Mount Batur's volcanic caldera rim, 1,200–1,600 masl elevation and Subak Abian citrus intercropping shape bright, clean Balinese Arabica.",
+      "id": "Pada -8,3°LS di tepi kaldera vulkanik Gunung Batur, elevasi 1.200–1.600 mdpl dan sistem Subak Abian tumpang sari jeruk membentuk Arabica Bali yang cerah dan bersih."
+    },
+    "soilGeology": {
+      "en": "Porous volcanic ash soils of Mount Batur caldera",
+      "id": "Tanah abu vulkanik berpori kaldera Gunung Batur"
+    },
+    "microclimate": {
+      "en": "Cool volcanic plateau with distinct dry harvest season and citrus-shaded groves",
+      "id": "Dataran tinggi vulkanik sejuk dengan musim panen kering tegas dan naungan kebun jeruk"
+    },
+    "keyVarietals": ["Kopyol", "Kartika", "S795"],
+    "sensoryProfile": { "acidity": 8, "sweetness": 8, "body": 6, "clarity": 9, "aromaticIntensity": 8, "fermentComplexity": 5 },
+    "explorerSummary": {
+      "en": "Bright sweet orange citrus, clean sugarcane sweetness, and crisp washed clarity from Bali's Subak Abian highlands.",
+      "id": "Sitrus jeruk manis cerah, kemanisan tebu bersih, dan kejernihan washed renyah dari dataran tinggi Subak Abian Bali."
+    },
+    "signatureProcessIds": ["fully-washed", "natural", "honey-pulped-natural"]
+  },
+  {
+    "id": "id-flores-bajawa",
+    "countryCode": "ID",
+    "countryName": { "en": "Indonesia", "id": "Indonesia" },
+    "regionName": { "en": "Flores Bajawa (NTT)", "id": "Flores Bajawa (NTT)" },
+    "macroRegion": "asia-pacific",
+    "editorialTier": "tier-2-summary",
+    "coordinates": { "lat": -8.78, "lng": 120.97 },
+    "elevationMasl": [1300, 1700],
+    "latitudeBand": "equatorial",
+    "latitudeElevationNote": {
+      "en": "At -8.8°S beneath Mount Inerie, 1,300–1,700 masl elevation pairs with eastern Indonesia's drier climate for clean sun-dried washed and honey lots.",
+      "id": "Pada -8,8°LS di kaki Gunung Inerie, elevasi 1.300–1.700 mdpl berpadu dengan iklim timur Indonesia yang lebih kering untuk lot washed dan honey yang bersih."
+    },
+    "soilGeology": {
+      "en": "Rich volcanic ash and loam surrounding Mount Inerie volcano",
+      "id": "Abu vulkanik subur dan lempung di sekitar Gunung Api Inerie"
+    },
+    "microclimate": {
+      "en": "Drier eastern Nusantara highland climate with cool nights and abundant harvest sun",
+      "id": "Iklim dataran tinggi Nusantara timur yang lebih kering dengan malam sejuk dan matahari panen melimpah"
+    },
+    "keyVarietals": ["S795", "Kartika", "Yellow Caturra"],
+    "sensoryProfile": { "acidity": 7, "sweetness": 8, "body": 8, "clarity": 8, "aromaticIntensity": 7, "fermentComplexity": 5 },
+    "explorerSummary": {
+      "en": "Smooth milk chocolate, toasted hazelnut, gentle florals, and brown sugar from Mount Inerie's volcanic plateau.",
+      "id": "Cokelat susu halus, hazelnut panggang, floral lembut, dan brown sugar dari dataran vulkanik Gunung Inerie."
+    },
+    "signatureProcessIds": ["fully-washed", "honey-pulped-natural", "natural"]
+  },
+  {
+    "id": "id-sulawesi-toraja",
+    "countryCode": "ID",
+    "countryName": { "en": "Indonesia", "id": "Indonesia" },
+    "regionName": { "en": "Toraja & Enrekang (Sulawesi)", "id": "Toraja & Enrekang (Sulawesi)" },
+    "macroRegion": "asia-pacific",
+    "editorialTier": "tier-2-summary",
+    "coordinates": { "lat": -3.05, "lng": 119.85 },
+    "elevationMasl": [1400, 1900],
+    "latitudeBand": "equatorial",
+    "latitudeElevationNote": {
+      "en": "At -3.1°S in Sulawesi's central mountains, 1,400–1,900 masl ridges and chilly nocturnal mists develop dense S795 and Typica cherries.",
+      "id": "Pada -3,1°LS di pegunungan tengah Sulawesi, punggungan 1.400–1.900 mdpl dan kabut malam dingin menumbuhkan cherry S795 dan Typica yang padat."
+    },
+    "soilGeology": {
+      "en": "Ancient volcanic soils and mineral-rich mountain clays",
+      "id": "Tanah vulkanik tua dan lempung pegunungan kaya mineral"
+    },
+    "microclimate": {
+      "en": "Cool highland valleys with evening fog and high equatorial humidity",
+      "id": "Lembah dataran tinggi sejuk dengan kabut malam dan kelembapan ekuatorial tinggi"
+    },
+    "keyVarietals": ["S795", "Typica", "Lini S"],
+    "sensoryProfile": { "acidity": 7, "sweetness": 8, "body": 9, "clarity": 8, "aromaticIntensity": 8, "fermentComplexity": 7 },
+    "explorerSummary": {
+      "en": "Refined sweet spice, full syrupy body, dark stone fruit, and clean earthy depth across Semi-Washed and Giling Basah traditions.",
+      "id": "Rempah elegan, body penuh, buah gelap, dan nuansa earthy bersih dari tradisi Semi-Washed dan Giling Basah."
+    },
+    "signatureProcessIds": ["precision-semi-washed", "wet-hulled-giling-basah", "fully-washed", "natural"]
+  },
+  {
+    "id": "id-java-highlands",
+    "countryCode": "ID",
+    "countryName": { "en": "Indonesia", "id": "Indonesia" },
+    "regionName": { "en": "Java Highlands (Ijen, Preanger, Argopuro, Temanggung)", "id": "Dataran Tinggi Jawa (Ijen, Preanger, Argopuro, Temanggung)" },
+    "macroRegion": "asia-pacific",
+    "editorialTier": "tier-1-deep",
+    "coordinates": { "lat": -7.98, "lng": 114.18 },
+    "elevationMasl": [1300, 1850],
+    "latitudeBand": "equatorial",
+    "latitudeElevationNote": {
+      "en": "Along -7°S to -8°S across Java's active volcanic arc, 1,300–1,850 masl slopes combine cool night air with mineral-rich volcanic soils.",
+      "id": "Sepanjang -7°LS hingga -8°LS di busur vulkanik aktif Jawa, lereng 1.300–1.850 mdpl memadukan udara malam dingin dengan tanah vulkanik kaya mineral."
+    },
+    "soilGeology": {
+      "en": "Young volcanic ash soils enriched by sulfur and trace minerals (Ijen, Sunda arc)",
+      "id": "Tanah abu vulkanik muda kaya belerang dan mineral mikro (Ijen, busur Sunda)"
+    },
+    "microclimate": {
+      "en": "Crisp volcanic highland nights with predictable dry-monsoon harvest windows",
+      "id": "Malam dataran tinggi vulkanik dingin dengan jendela panen musim kemarau teratur"
+    },
+    "keyVarietals": ["Lini S", "Kartika", "Sigarar Utang", "Andungsari"],
+    "sensoryProfile": { "acidity": 8, "sweetness": 9, "body": 8, "clarity": 9, "aromaticIntensity": 9, "fermentComplexity": 9 },
+    "explorerSummary": {
+      "en": "Indonesia's premier experimental processing corridor—clean stone-fruit and floral sweetness elevated by Dark Room, Anoxic, Yeast, and Co-Ferment labs.",
+      "id": "Koridor pemrosesan eksperimental utama Indonesia—manis bersih stone fruit dan floral yang ditingkatkan oleh lab Dark Room, Anoxic, Yeast, dan Co-Ferment."
+    },
+    "labMicrobiotaNote": {
+      "en": "Cool dry-season highland nights (11–16°C) in Argopuro, Ijen, and Preanger allow multi-day enclosed anoxic, yeast-inoculated, and UV-zero Dark Room drying curves with exceptional clarity and low water activity.",
+      "id": "Malam musim kemarau dingin (11–16°C) di Argopuro, Ijen, dan Preanger mendukung fermentasi anoksik tertutup multi-hari, inokulasi ragi, dan pengeringan Dark Room bebas UV dengan kejernihan tinggi dan aktivitas air rendah."
+    },
+    "signatureProcessIds": [
+      "dark-room-fermentation",
+      "anoxic-fermentation",
+      "yeast-inoculated",
+      "co-fermentation",
+      "fully-washed",
+      "honey-pulped-natural"
+    ]
+  },
+  {
+    "id": "id-jambi-kerinci",
+    "countryCode": "ID",
+    "countryName": { "en": "Indonesia", "id": "Indonesia" },
+    "regionName": { "en": "Kerinci (Jambi)", "id": "Kerinci (Jambi)" },
+    "macroRegion": "asia-pacific",
+    "editorialTier": "tier-2-summary",
+    "coordinates": { "lat": -1.78, "lng": 101.26 },
+    "elevationMasl": [1400, 1750],
+    "latitudeBand": "equatorial",
+    "latitudeElevationNote": {
+      "en": "At -1.8°S on Sumatra's highest active volcano, 1,400–1,750 masl slopes yield bright equatorial acidity and lush tropical aromatics.",
+      "id": "Pada -1,8°LS di gunung api aktif tertinggi Sumatra, lereng 1.400–1.750 mdpl menghasilkan keasaman ekuatorial cerah dan aromatik tropis segar."
+    },
+    "soilGeology": {
+      "en": "Deep fertile volcanic ash of Mount Kerinci bordering tropical rainforest",
+      "id": "Abu vulkanik dalam subur Gunung Kerinci berbatasan hutan hujan tropis"
+    },
+    "microclimate": {
+      "en": "Humid equatorial rainforest highlands with cool mountain breeze",
+      "id": "Dataran tinggi hutan hujan ekuatorial lembap dengan angin gunung sejuk"
+    },
+    "keyVarietals": ["Sigarar Utang", "Andungsari", "P88"],
+    "sensoryProfile": { "acidity": 8, "sweetness": 9, "body": 8, "clarity": 8, "aromaticIntensity": 9, "fermentComplexity": 7 },
+    "explorerSummary": {
+      "en": "Juicy tropical fruit, fresh sweet spice, and bright acidity shining in Kerinci Honey, Natural, and Anoxic lots.",
+      "id": "Buah tropis juicy, rempah manis segar, dan keasaman cerah yang bersinar pada lot Honey, Natural, dan Anoxic Kerinci."
+    },
+    "signatureProcessIds": ["honey-pulped-natural", "natural", "fully-washed", "anoxic-fermentation"]
+  },
+  {
+    "id": "tw-alishan",
+    "countryCode": "TW",
+    "countryName": { "en": "Taiwan", "id": "Taiwan" },
+    "regionName": { "en": "Alishan (Chiayi)", "id": "Alishan (Chiayi)" },
+    "macroRegion": "asia-pacific",
+    "editorialTier": "tier-1-deep",
+    "coordinates": { "lat": 23.47, "lng": 120.72 },
+    "elevationMasl": [1000, 1350],
+    "latitudeBand": "subtropical-edge",
+    "latitudeElevationNote": {
+      "en": "Sitting right on the Tropic of Cancer (23.5°N), Alishan combines subtropical-edge latitude with dense mountain fog so 1,000–1,350 masl farms rival 2,000 masl equatorial terroirs.",
+      "id": "Tepat di Garis Balik Utara (23,5°LU), Alishan memadukan lintang tepi subtropis dengan kabut gunung pekat sehingga kebun 1.000–1.350 mdpl menyaingi terroir ekuator 2.000 mdpl."
+    },
+    "soilGeology": {
+      "en": "Acidic mountain forest loam over weathered sandstone",
+      "id": "Lempung hutan pegunungan asam di atas batu pasir lapuk"
+    },
+    "microclimate": {
+      "en": "Persistent high-mountain cloud mist borrowed from Taiwan's famed high-mountain oolong tea belt",
+      "id": "Kabut awan pegunungan pekat khas sabuk teh oolong dataran tinggi Taiwan"
+    },
+    "keyVarietals": ["SL34", "Geisha", "Typica"],
+    "sensoryProfile": { "acidity": 9, "sweetness": 10, "body": 7, "clarity": 10, "aromaticIntensity": 10, "fermentComplexity": 7 },
+    "explorerSummary": {
+      "en": "Ultra-precision island specialty—high-mountain oolong tea florals, sweet sugarcane, lychee, pineapple, and a lingering spotless finish.",
+      "id": "Kopi spesialti pulau ultra-presisi—aroma floral teh oolong pegunungan, tebu manis, leci, nanas, dan aftertaste panjang bersih."
+    },
+    "labMicrobiotaNote": {
+      "en": "Applying high-mountain tea craftsmanship to coffee, Alishan mills pair cool misty fermentation temps (15–19°C) with precision dehumidified drying to preserve delicate oolong-like terpene and lactone volatiles.",
+      "id": "Menerapkan ketelitian artisan teh pegunungan pada kopi, mill Alishan memadukan suhu fermentasi berkabut sejuk (15–19°C) dengan pengeringan dehumidifikasi presisi untuk menjaga volatil terpena dan lakton mirip oolong."
+    },
+    "signatureProcessIds": ["fully-washed", "honey-pulped-natural", "anoxic-fermentation", "dark-room-fermentation"]
+  },
+  {
+    "id": "cn-yunnan-puer-baoshan",
+    "countryCode": "CN",
+    "countryName": { "en": "China", "id": "Tiongkok" },
+    "regionName": { "en": "Yunnan (Pu'er & Baoshan)", "id": "Yunnan (Pu'er & Baoshan)" },
+    "macroRegion": "asia-pacific",
+    "editorialTier": "tier-1-deep",
+    "coordinates": { "lat": 22.8, "lng": 100.97 },
+    "elevationMasl": [1200, 1800],
+    "latitudeBand": "subtropical-edge",
+    "latitudeElevationNote": {
+      "en": "Straddling 22.8°N–25.1°N on the subtropical-edge Yunnan plateau, 1,200–1,800 masl misty valleys deliver cool winter harvests with extended cherry maturation.",
+      "id": "Membentang di 22,8°LU–25,1°LU pada tepi subtropis dataran tinggi Yunnan, lembah berkabut 1.200–1.800 mdpl menghadirkan panen musim dingin sejuk dengan pematangan cherry panjang."
+    },
+    "soilGeology": {
+      "en": "Red lateritic mountain clay-loam with rich forest organic matter",
+      "id": "Tanah lempung merah lateritik pegunungan kaya bahan organik hutan"
+    },
+    "microclimate": {
+      "en": "Subtropical mountain valleys with morning valley fog and dry winter harvest sun",
+      "id": "Lembah pegunungan subtropis dengan kabut lembah pagi dan matahari panen musim dingin kering"
+    },
+    "keyVarietals": ["Catimor", "Bourbon", "Typica", "Geisha"],
+    "sensoryProfile": { "acidity": 8, "sweetness": 9, "body": 8, "clarity": 8, "aromaticIntensity": 9, "fermentComplexity": 9 },
+    "explorerSummary": {
+      "en": "Asia's fastest-evolving experimental hub—spanning classic black tea and plum notes to vibrant Anoxic, Yeast-Inoculated, and Co-Fermented fruity-floral micro-lots.",
+      "id": "Pusat eksperimen paling pesat di Asia—dari karakter klasik teh hitam dan plum hingga micro-lot Anoxic, Yeast-Inoculated, dan Co-Ferment yang sangat fruity-floral."
+    },
+    "labMicrobiotaNote": {
+      "en": "Cool winter fermentation windows (12–18°C) let Yunnan specialty mills deploy targeted Saccharomyces/Torulaspora yeast inoculants and botanical co-fermentations to elevate Catimor's ester complexity dramatically.",
+      "id": "Jendela fermentasi musim dingin yang dingin (12–18°C) memungkinkan mill spesialti Yunnan menerapkan inokulan ragi Saccharomyces/Torulaspora terarah dan co-fermentasi botani untuk mengangkat kompleksitas ester Catimor secara drastis."
+    },
+    "signatureProcessIds": ["fully-washed", "anoxic-fermentation", "yeast-inoculated", "co-fermentation", "koji-fermentation"]
+  },
+  {
+    "id": "th-chiang-mai-chiang-rai",
+    "countryCode": "TH",
+    "countryName": { "en": "Thailand", "id": "Thailand" },
+    "regionName": { "en": "Chiang Mai & Chiang Rai (Doi Chang, Mae Jan Tai)", "id": "Chiang Mai & Chiang Rai (Doi Chang, Mae Jan Tai)" },
+    "macroRegion": "asia-pacific",
+    "editorialTier": "tier-2-summary",
+    "coordinates": { "lat": 19.83, "lng": 99.55 },
+    "elevationMasl": [1100, 1600],
+    "latitudeBand": "tropical",
+    "latitudeElevationNote": {
+      "en": "At 19.8°N in northern Thailand's cool dry winter mountains, 1,100–1,600 masl slopes yield crisp ripening and clean specialty processing.",
+      "id": "Pada 19,8°LU di pegunungan utara Thailand yang sejuk kering saat musim dingin, lereng 1.100–1.600 mdpl menghasilkan pematangan renyah dan pemrosesan spesialti bersih."
+    },
+    "soilGeology": {
+      "en": "Mountain forest red clay-loam enriched by highland bamboo and shade trees",
+      "id": "Lempung merah hutan pegunungan yang diperkaya bambu dataran tinggi dan pohon penaung"
+    },
+    "microclimate": {
+      "en": "Cool, dry northern winter harvest season with wide diurnal temperature drops",
+      "id": "Musim panen musim dingin utara yang sejuk dan kering dengan penurunan suhu malam lebar"
+    },
+    "keyVarietals": ["Catimor", "Catuai", "Bourbon", "Geisha"],
+    "sensoryProfile": { "acidity": 8, "sweetness": 9, "body": 7, "clarity": 8, "aromaticIntensity": 8, "fermentComplexity": 7 },
+    "explorerSummary": {
+      "en": "Ripe stone fruit, floral tea, wildflower honey, and delicate spice from Thailand's innovative northern mountain cooperatives.",
+      "id": "Stone fruit matang, teh bunga, madu bunga liar, dan rempah halus dari koperasi pegunungan utara Thailand yang inovatif."
+    },
+    "signatureProcessIds": ["fully-washed", "natural", "honey-pulped-natural", "yeast-inoculated", "anoxic-fermentation"]
+  },
+  {
+    "id": "vn-da-lat-lam-dong",
+    "countryCode": "VN",
+    "countryName": { "en": "Vietnam", "id": "Vietnam" },
+    "regionName": { "en": "Da Lat / Lâm Đồng", "id": "Da Lat / Lâm Đồng" },
+    "macroRegion": "asia-pacific",
+    "editorialTier": "tier-2-summary",
+    "coordinates": { "lat": 11.94, "lng": 108.44 },
+    "elevationMasl": [1400, 1650],
+    "latitudeBand": "tropical",
+    "latitudeElevationNote": {
+      "en": "At 11.9°N on the Lang Biang plateau, cool 1,400–1,650 masl volcanic highlands nurture Vietnam's premier Arabica alongside Dak Lak's fermented Fine Robusta movement.",
+      "id": "Pada 11,9°LU di dataran tinggi Lang Biang, pegunungan vulkanik sejuk 1.400–1.650 mdpl menumbuhkan Arabica terbaik Vietnam berdampingan dengan gerakan Fine Robusta fermentasi."
+    },
+    "soilGeology": {
+      "en": "Deep basaltic red volcanic plateau soils of the Central Highlands",
+      "id": "Tanah basalt vulkanik merah dalam Dataran Tinggi Tengah"
+    },
+    "microclimate": {
+      "en": "Perpetually spring-like highland plateau with misty mornings and dry winter harvests",
+      "id": "Dataran tinggi beriklim sejuk sepanjang tahun dengan pagi berkabut dan panen musim dingin kering"
+    },
+    "keyVarietals": ["Bourbon", "Catimor", "Typica", "Fine Robusta (Dak Lak)"],
+    "sensoryProfile": { "acidity": 7, "sweetness": 8, "body": 8, "clarity": 8, "aromaticIntensity": 8, "fermentComplexity": 7 },
+    "explorerSummary": {
+      "en": "Sweet caramel, cocoa, and gentle citrus acidity in Da Lat Arabica—plus pioneering fermented Fine Robusta innovation.",
+      "id": "Manis karamel, kakao, dan asam sitrus lembut pada Arabica Da Lat—ditambah inovasi pionir Fine Robusta fermentasi."
+    },
+    "signatureProcessIds": ["fully-washed", "honey-pulped-natural", "natural", "anoxic-fermentation"]
+  },
+  {
+    "id": "in-chikmagalur-malabar",
+    "countryCode": "IN",
+    "countryName": { "en": "India", "id": "India" },
+    "regionName": { "en": "Chikmagalur & Malabar", "id": "Chikmagalur & Malabar" },
+    "macroRegion": "asia-pacific",
+    "editorialTier": "tier-1-deep",
+    "coordinates": { "lat": 13.32, "lng": 75.77 },
+    "elevationMasl": [1000, 1500],
+    "latitudeBand": "tropical",
+    "latitudeElevationNote": {
+      "en": "At 13.3°N in the Western Ghats, 1,000–1,500 masl multi-tier spice-forest shade moderates daytime heat, while coastal Malabar warehouses harness southwest monsoon winds.",
+      "id": "Pada 13,3°LU di Western Ghats, naungan hutan rempah berlapis di 1.000–1.500 mdpl meredam panas siang, sementara gudang pesisir Malabar memanfaatkan angin muson barat daya."
+    },
+    "soilGeology": {
+      "en": "Deep humus-rich forest loam intercropped with cardamom, black pepper, and areca nut",
+      "id": "Lempung hutan kaya humus dengan tumpang sari kapulaga, lada hitam, dan pinang"
+    },
+    "microclimate": {
+      "en": "Two-tier forest canopy shade coupled with intense southwest monsoon coastal humidity",
+      "id": "Naungan kanopi hutan dua lapis berpadu dengan kelembapan angin muson barat daya pesisir"
+    },
+    "keyVarietals": ["Kent", "S795", "SLN 9"],
+    "sensoryProfile": { "acidity": 4, "sweetness": 7, "body": 10, "clarity": 6, "aromaticIntensity": 8, "fermentComplexity": 6 },
+    "explorerSummary": {
+      "en": "Home of Monsooned Malabar and shade-grown Western Ghats estates—ultra-low acidity, syrupy heavy body, warm spice, roasted nuts, and dark chocolate.",
+      "id": "Rumah bagi Monsooned Malabar dan kebun hutan lindung Western Ghats—asam sangat rendah, body kental berat, rempah hangat, kacang panggang, dan cokelat hitam."
+    },
+    "labMicrobiotaNote": {
+      "en": "During Monsooned Malabar curing, dried natural beans absorb coastal monsoon moisture (75–90% RH) over 12–16 weeks, swelling in volume while non-enzymatic oxidation and mild surface flora flatten sharp organic acids.",
+      "id": "Selama proses Monsooned Malabar, biji natural kering menyerap kelembapan muson pesisir (75–90% RH) selama 12–16 minggu, mengembang sembari oksidasi non-enzimatik dan flora permukaan halus melunakkan asam organik tajam."
+    },
+    "signatureProcessIds": ["monsooned", "fully-washed", "natural"]
+  },
+  {
+    "id": "tl-ermera-maubisse",
+    "countryCode": "TL",
+    "countryName": { "en": "Timor-Leste", "id": "Timor-Leste" },
+    "regionName": { "en": "Ermera & Maubisse", "id": "Ermera & Maubisse" },
+    "macroRegion": "asia-pacific",
+    "editorialTier": "tier-2-summary",
+    "coordinates": { "lat": -8.84, "lng": 125.55 },
+    "elevationMasl": [1300, 1800],
+    "latitudeBand": "equatorial",
+    "latitudeElevationNote": {
+      "en": "At -8.8°S in Timor-Leste's rugged central mountains, 1,300–1,800 masl organic forest groves birthed the historic Hybrido de Timor (HDT) lineage.",
+      "id": "Pada -8,8°LS di pegunungan tengah Timor-Leste yang terjal, kebun hutan organik 1.300–1.800 mdpl melahirkan garis genetik historis Hybrido de Timor (HDT)."
+    },
+    "soilGeology": {
+      "en": "Organic-rich mountain forest soils under native Albizia shade trees",
+      "id": "Tanah hutan pegunungan kaya bahan organik di bawah naungan pohon Albizia asli"
+    },
+    "microclimate": {
+      "en": "Cool rugged mountain slopes with dry mid-year harvest season",
+      "id": "Lereng pegunungan terjal sejuk dengan musim panen pertengahan tahun yang kering"
+    },
+    "keyVarietals": ["Hybrido de Timor (HDT)", "Typica"],
+    "sensoryProfile": { "acidity": 7, "sweetness": 8, "body": 8, "clarity": 8, "aromaticIntensity": 7, "fermentComplexity": 5 },
+    "explorerSummary": {
+      "en": "Birthplace of Hybrido de Timor—clean chocolate, sweet garden herbs, yellow stone fruit, and satisfying medium-full body.",
+      "id": "Tanah lahir Hybrido de Timor—cokelat bersih, herbal manis, buah kuning, dan body medium-penuh yang mantap."
+    },
+    "signatureProcessIds": ["fully-washed", "natural"]
+  },
+  {
+    "id": "pg-wahgi-eastern-highlands",
+    "countryCode": "PG",
+    "countryName": { "en": "Papua New Guinea", "id": "Papua Nugini" },
+    "regionName": { "en": "Wahgi Valley & Eastern Highlands", "id": "Lembah Wahgi & Eastern Highlands" },
+    "macroRegion": "asia-pacific",
+    "editorialTier": "tier-2-summary",
+    "coordinates": { "lat": -5.86, "lng": 144.62 },
+    "elevationMasl": [1400, 1900],
+    "latitudeBand": "equatorial",
+    "latitudeElevationNote": {
+      "en": "At -5.9°S in New Guinea's interior cordillera, 1,400–1,900 masl volcanic valleys sustain lush tropical fruit sweetness and bright washed acidity.",
+      "id": "Pada -5,9°LS di pegunungan pedalaman Nugini, lembah vulkanik 1.400–1.900 mdpl menopang manis buah tropis segar dan keasaman washed yang cerah."
+    },
+    "soilGeology": {
+      "en": "Deep organic-rich volcanic mountain loam across fertile highland valleys",
+      "id": "Lempung pegunungan vulkanik kaya bahan organik di lembah dataran tinggi subur"
+    },
+    "microclimate": {
+      "en": "High equatorial mountain rainfall with cool misty nights",
+      "id": "Curah hujan pegunungan ekuatorial tinggi dengan malam berkabut sejuk"
+    },
+    "keyVarietals": ["Arusha", "Bourbon", "Blue Mountain"],
+    "sensoryProfile": { "acidity": 8, "sweetness": 8, "body": 8, "clarity": 8, "aromaticIntensity": 8, "fermentComplexity": 5 },
+    "explorerSummary": {
+      "en": "Vibrant mango and papaya tropical fruit, golden caramel, and crisp highland acidity.",
+      "id": "Buah tropis mangga dan pepaya cerah, karamel keemasan, dan keasaman dataran tinggi yang segar."
+    },
+    "signatureProcessIds": ["fully-washed", "natural"]
+  },
+  {
+    "id": "au-atherton-byron-bay",
+    "countryCode": "AU",
+    "countryName": { "en": "Australia", "id": "Australia" },
+    "regionName": { "en": "Atherton Tablelands & Byron Bay", "id": "Atherton Tablelands & Byron Bay" },
+    "macroRegion": "asia-pacific",
+    "editorialTier": "tier-2-summary",
+    "coordinates": { "lat": -28.64, "lng": 153.5 },
+    "elevationMasl": [200, 850],
+    "latitudeBand": "subtropical-edge",
+    "latitudeElevationNote": {
+      "en": "Spanning 17°S (Atherton) to 28.6°S (Byron Bay/Northern Rivers), southern subtropical-edge latitude replaces extreme elevation, allowing slow ripening at 200–850 masl.",
+      "id": "Membentang dari 17°LS (Atherton) hingga 28,6°LS (Byron Bay/Northern Rivers), lintang tepi subtropis selatan menggantikan kebutuhan elevasi ekstrem, memungkinkan pematangan lambat di 200–850 mdpl."
+    },
+    "soilGeology": {
+      "en": "Deep red basaltic volcanic soils (Krasnozems) across frost-free subtropical hills",
+      "id": "Tanah vulkanik basalt merah dalam (Krasnozem) di perbukitan subtropis bebas embun beku"
+    },
+    "microclimate": {
+      "en": "Frost-free coastal subtropical climate with mild winters and clean ocean breezes",
+      "id": "Iklim subtropis pesisir bebas embun beku dengan musim dingin sejuk dan angin laut bersih"
+    },
+    "keyVarietals": ["K7", "Bourbon", "Catuai"],
+    "sensoryProfile": { "acidity": 6, "sweetness": 8, "body": 7, "clarity": 8, "aromaticIntensity": 7, "fermentComplexity": 5 },
+    "explorerSummary": {
+      "en": "Clean, naturally gentle cups of milk chocolate, toasted macadamia, and soft sweetness from Australia's subtropical-edge farms.",
+      "id": "Cangkir bersih dan lembut alami dengan cokelat susu, macadamia panggang, dan kemanisan halus dari perkebunan tepi subtropis Australia."
+    },
+    "signatureProcessIds": ["fully-washed", "natural", "honey-pulped-natural"]
+  },
+  {
+    "id": "ye-haraz-bani-mattar",
+    "countryCode": "YE",
+    "countryName": { "en": "Yemen", "id": "Yaman" },
+    "regionName": { "en": "Haraz & Bani Mattar", "id": "Haraz & Bani Mattar" },
+    "macroRegion": "middle-east",
+    "editorialTier": "tier-1-deep",
+    "coordinates": { "lat": 15.083, "lng": 43.733 },
+    "elevationMasl": [1800, 2500],
+    "latitudeBand": "tropical",
+    "latitudeElevationNote": {
+      "en": "At 15.1°N across arid terraced mountains up to 2,500 masl, extreme altitude and scarce water concentrate sugars inside small, dense heirloom cherries.",
+      "id": "Pada 15,1°LU di pegunungan terasering kering hingga 2.500 mdpl, elevasi ekstrem dan keterbatasan air memekatkan gula di dalam cherry heirloom berukuran kecil dan padat."
+    },
+    "soilGeology": {
+      "en": "Ancient arid volcanic-limestone stone terraces",
+      "id": "Terasering batu vulkanik-kapur semi-kering kuno"
+    },
+    "microclimate": {
+      "en": "Arid mountain dry-farming with intense daytime sun and cold desert nights",
+      "id": "Dry-farming pegunungan semi-kering dengan matahari terik siang hari dan malam gurun dingin"
+    },
+    "keyVarietals": ["Yemenia", "Udaini", "Dawairi", "Tuffahi"],
+    "sensoryProfile": { "acidity": 7, "sweetness": 9, "body": 9, "clarity": 7, "aromaticIntensity": 10, "fermentComplexity": 9 },
+    "explorerSummary": {
+      "en": "Ancient high-mountain dry-farming terroir celebrated for exotic date, fig, warm spice, and modern precision anoxic protocols.",
+      "id": "Terroir dry-farming pegunungan kuno yang tersohor dengan karakter kurma, ara (fig), rempah hangat, serta protokol anoksik presisi modern."
+    },
+    "labMicrobiotaNote": {
+      "en": "Ultra-low ambient humidity accelerates dehydration during drying; sealed anoxic conditioning before shaded/dark-room drying prevents premature crusting while preserving volatile winey aromatics.",
+      "id": "Kelembapan ambien super rendah mempercepat dehidrasi saat pengeringan; pengondisian anoksik tertutup sebelum pengeringan teduh/ruang gelap mencegah pengerasan dini sambil menjaga aromatik winey volatil."
+    },
+    "signatureProcessIds": ["natural", "anoxic-fermentation", "dark-room-fermentation"]
+  }
+]
