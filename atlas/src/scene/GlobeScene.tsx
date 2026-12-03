@@ -1,16 +1,33 @@
 "use client";
 
-import { useEffect, useMemo, useRef } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
+import { usePathname } from "next/navigation";
 import { useFrame } from "@react-three/fiber";
+import { Html } from "@react-three/drei";
 import * as THREE from "three";
 import { easing } from "maath";
+import type { GeometryCollection, Topology } from "topojson-specification";
 import { TERROIRS } from "@/data/catalog";
 import { filterTerroirsByRegion, latLngToVector3 } from "@/domain/geo";
-import type { MicroTerroir } from "@/domain/types";
+import type { Locale, MicroTerroir } from "@/domain/types";
+import {
+  buildCoffeeCountryBandMap,
+  createCountryBorderGeometry,
+  createGlobeAtlasTextures,
+  disposeGlobeAtlasTextures,
+  extractCountryPolygons,
+  type CountryPolygonFeature,
+  type GlobeAtlasTextures,
+} from "@/scene/geometry/globeCartography";
+import {
+  atmosphereFragmentShader,
+  atmosphereVertexShader,
+  createAtmosphereUniforms,
+} from "@/scene/shaders/atmosphereShader";
 import { useStageStore } from "@/store/stageStore";
 
 const GLOBE_RADIUS = 1.65;
-const PIN_RADIUS = 1.69;
+const PIN_RADIUS = 1.7;
 const DEG2RAD = Math.PI / 180;
 
 const MIN_ANGULAR_SEPARATION_DEG = 3.5;
@@ -81,7 +98,6 @@ function computeSpreadPinPlacements(terroirs: MicroTerroir[]): PinPlacement[] {
           }
 
           const overlap = MIN_ANGULAR_SEPARATION_DEG - dist;
-          // Anchor flagship tier-1 pins slightly closer to their true coordinates
           const weightA = a.isTier1 === b.isTier1 ? 0.5 : a.isTier1 ? 0.38 : 0.62;
           const weightB = 1 - weightA;
 
@@ -93,7 +109,6 @@ function computeSpreadPinPlacements(terroirs: MicroTerroir[]): PinPlacement[] {
       }
     }
 
-    // Clamp drift so clusters stay anchored to their real geographic region
     for (let i = 0; i < nodes.length; i++) {
       const n = nodes[i];
       const cosLat0 = Math.max(0.25, Math.cos(n.lat0 * DEG2RAD));
@@ -125,15 +140,81 @@ function computeSpreadPinPlacements(terroirs: MicroTerroir[]): PinPlacement[] {
   });
 }
 
+interface CartographyState {
+  countries: CountryPolygonFeature[];
+  textures: GlobeAtlasTextures | null;
+  worldBorderGeo: THREE.BufferGeometry;
+  coffeeBorderGeo: THREE.BufferGeometry;
+}
+
 export function GlobeScene() {
+  const pathname = usePathname();
+  const locale: Locale = pathname?.startsWith("/id") ? "id" : "en";
+
   const groupRef = useRef<THREE.Group>(null);
   const hoveredIdRef = useRef<string | null>(null);
   const pinGroupRefs = useRef<Record<string, THREE.Group | null>>({});
   const selectedHaloRef = useRef<THREE.Mesh | null>(null);
 
+  const activeScene = useStageStore((s) => s.scene);
   const regionFilter = useStageStore((s) => s.regionFilter);
   const terroirId = useStageStore((s) => s.terroirId);
   const setTerroirId = useStageStore((s) => s.setTerroirId);
+
+  // Discrete pointer hover state only (never updated inside useFrame)
+  const [hoveredTerroirId, setHoveredTerroirId] = useState<string | null>(null);
+  const [cartography, setCartography] = useState<CartographyState | null>(null);
+
+  const atmosphereUniforms = useMemo(() => createAtmosphereUniforms(), []);
+  const coffeeBands = useMemo(() => buildCoffeeCountryBandMap(TERROIRS), []);
+
+  // Dynamically load Natural Earth 110m countries TopoJSON so Hero/Process First Load JS stays lean
+  useEffect(() => {
+    let cancelled = false;
+    let built: CartographyState | null = null;
+
+    import("world-atlas/countries-110m.json")
+      .then((mod) => {
+        if (cancelled) return;
+        const topology = (mod.default ?? mod) as unknown as Topology<{
+          countries: GeometryCollection<{ name?: string }>;
+        }>;
+        const countries = extractCountryPolygons(topology);
+        const coffeeCountries = countries.filter(
+          (c) => Boolean(c.alpha2 && coffeeBands[c.alpha2]),
+        );
+
+        const textures = createGlobeAtlasTextures(countries, coffeeBands);
+        const worldBorderGeo = createCountryBorderGeometry(
+          countries,
+          GLOBE_RADIUS + 0.003,
+        );
+        const coffeeBorderGeo = createCountryBorderGeometry(
+          coffeeCountries,
+          GLOBE_RADIUS + 0.006,
+        );
+
+        built = {
+          countries,
+          textures,
+          worldBorderGeo,
+          coffeeBorderGeo,
+        };
+        setCartography(built);
+      })
+      .catch(() => {
+        // Fallback smoothly to base editorial sphere if chunk fails
+      });
+
+    return () => {
+      cancelled = true;
+      if (built) {
+        disposeGlobeAtlasTextures(built.textures);
+        built.worldBorderGeo.dispose();
+        built.coffeeBorderGeo.dispose();
+      }
+    };
+  }, [coffeeBands]);
 
   const visibleTerroirs = useMemo(
     () => filterTerroirsByRegion(TERROIRS, regionFilter),
@@ -159,35 +240,51 @@ export function GlobeScene() {
     [visibleTerroirs, allPlacementsById],
   );
 
-  // Shared geometries across 45+ pins to keep mobile draw/memory overhead low
+  // Highlighted 3D vector border of the currently focused or hovered country
+  const focusTerroirId = hoveredTerroirId ?? terroirId;
+  const focusedCountryCode = useMemo(() => {
+    if (!focusTerroirId) return null;
+    return allPlacementsById.get(focusTerroirId)?.terroir.countryCode ?? null;
+  }, [focusTerroirId, allPlacementsById]);
+
+  const selectedCountryBorderGeo = useMemo(() => {
+    if (!cartography || !focusedCountryCode) return null;
+    const matched = cartography.countries.filter(
+      (c) => c.alpha2 === focusedCountryCode,
+    );
+    if (matched.length === 0) return null;
+    return createCountryBorderGeometry(matched, GLOBE_RADIUS + 0.011);
+  }, [cartography, focusedCountryCode]);
+
+  useEffect(() => {
+    return () => {
+      selectedCountryBorderGeo?.dispose();
+    };
+  }, [selectedCountryBorderGeo]);
+
+  // Shared geometries across 46 pins to keep mobile draw/memory overhead low
   const sharedGeos = useMemo(() => {
     return {
-      tier1Sphere: new THREE.SphereGeometry(0.048, 16, 16),
-      tier2Sphere: new THREE.SphereGeometry(0.033, 14, 14),
-      tier1Ring: new THREE.RingGeometry(0.064, 0.078, 24),
+      tier1Head: new THREE.SphereGeometry(0.044, 18, 18),
+      tier2Head: new THREE.SphereGeometry(0.031, 14, 14),
+      pinStalk: new THREE.CylinderGeometry(0.007, 0.003, 0.056, 8),
+      tier1Ring: new THREE.RingGeometry(0.058, 0.072, 24),
       pulseHalo: new THREE.SphereGeometry(0.088, 16, 16),
-      hitTarget: new THREE.SphereGeometry(0.082, 8, 8),
+      hitTarget: new THREE.SphereGeometry(0.085, 8, 8),
     };
   }, []);
 
   useEffect(() => {
     return () => {
       document.body.style.cursor = "auto";
-      sharedGeos.tier1Sphere.dispose();
-      sharedGeos.tier2Sphere.dispose();
+      sharedGeos.tier1Head.dispose();
+      sharedGeos.tier2Head.dispose();
+      sharedGeos.pinStalk.dispose();
       sharedGeos.tier1Ring.dispose();
       sharedGeos.pulseHalo.dispose();
       sharedGeos.hitTarget.dispose();
     };
   }, [sharedGeos]);
-
-  // Equatorial Coffee Belt band (-23.5°..+23.5°) and Subtropical Edge bands (23.5°..35° N/S)
-  const coffeeBeltThetaStart = (90 - 23.5) * DEG2RAD;
-  const coffeeBeltThetaLen = 47 * DEG2RAD;
-  const northEdgeThetaStart = (90 - 35) * DEG2RAD;
-  const northEdgeThetaLen = 11.5 * DEG2RAD;
-  const southEdgeThetaStart = (90 + 23.5) * DEG2RAD;
-  const southEdgeThetaLen = 11.5 * DEG2RAD;
 
   useFrame((state, delta) => {
     const {
@@ -209,9 +306,9 @@ export function GlobeScene() {
       }
       groupRef.current.visible = groupRef.current.scale.x > 0.02;
 
-      // Subtle ambient rotation only when no specific terroir pin is focused
-      if (active && !activeTerroirId && !reducedMotion) {
-        groupRef.current.rotation.y += dt * 0.06;
+      // Subtle ambient rotation only when no specific terroir pin is focused or hovered
+      if (active && !activeTerroirId && !hoveredIdRef.current && !reducedMotion) {
+        groupRef.current.rotation.y += dt * 0.05;
       } else if (activeTerroirId) {
         // Align globe rotation back to 0 so camera fly-to coordinates match pin world position
         if (reducedMotion) {
@@ -231,7 +328,7 @@ export function GlobeScene() {
       const pinGroup = refs[id];
       if (!pinGroup) continue;
       const targetPinScale =
-        id === activeTerroirId ? 1.45 : id === hoveredId ? 1.24 : 1;
+        id === activeTerroirId ? 1.42 : id === hoveredId ? 1.24 : 1;
       if (reducedMotion) {
         pinGroup.scale.setScalar(targetPinScale);
       } else {
@@ -257,97 +354,78 @@ export function GlobeScene() {
 
   return (
     <group ref={groupRef} scale={[0.001, 0.001, 0.001]}>
-      {/* Editorial Botanical Matte Globe Sphere */}
-      <mesh>
-        <sphereGeometry args={[GLOBE_RADIUS, 48, 48]} />
+      {/* Editorial Cartographic Earth Sphere (177 Sovereign Countries, Oceans, Tropics & Typography) */}
+      <mesh receiveShadow>
+        <sphereGeometry args={[GLOBE_RADIUS, 64, 64]} />
         <meshStandardMaterial
-          color="#e5dccb"
-          roughness={0.82}
-          metalness={0.04}
+          key={cartography?.textures ? "cartographic-atlas" : "fallback-base"}
+          color={cartography?.textures ? "#ffffff" : "#e5dccb"}
+          map={cartography?.textures?.albedoMap ?? null}
+          bumpMap={cartography?.textures?.bumpMap ?? null}
+          bumpScale={0.022}
+          roughnessMap={cartography?.textures?.roughnessMap ?? null}
+          roughness={cartography?.textures ? 0.94 : 0.82}
+          metalness={0.05}
         />
       </mesh>
 
-      {/* Cartographic Graticule Wireframe */}
-      <mesh>
-        <sphereGeometry args={[GLOBE_RADIUS + 0.004, 24, 16]} />
-        <meshBasicMaterial
-          color="#9e8f7b"
-          wireframe
-          transparent
-          opacity={0.18}
-        />
-      </mesh>
+      {/* Vector-Sharp 3D World Country Borders (All 177 Nations) */}
+      {cartography && (
+        <lineSegments geometry={cartography.worldBorderGeo}>
+          <lineBasicMaterial
+            color="#8e8271"
+            transparent
+            opacity={0.34}
+            depthWrite={false}
+          />
+        </lineSegments>
+      )}
 
-      {/* Coffee Belt Equatorial Band (23.5°S – 23.5°N) */}
+      {/* Highlighted 3D Vector Borders for All 32 Coffee-Producing Nations */}
+      {cartography && (
+        <lineSegments geometry={cartography.coffeeBorderGeo}>
+          <lineBasicMaterial
+            color="#8a4024"
+            transparent
+            opacity={0.72}
+            depthWrite={false}
+          />
+        </lineSegments>
+      )}
+
+      {/* Active Glowing 3D Vector Outline for Hovered or Selected Country */}
+      {selectedCountryBorderGeo && (
+        <lineSegments geometry={selectedCountryBorderGeo}>
+          <lineBasicMaterial
+            color="#1c1815"
+            transparent
+            opacity={0.95}
+            depthWrite={false}
+          />
+        </lineSegments>
+      )}
+
+      {/* Soft Editorial Atmospheric Limb Glow */}
       <mesh>
-        <sphereGeometry
-          args={[
-            GLOBE_RADIUS + 0.008,
-            48,
-            24,
-            0,
-            Math.PI * 2,
-            coffeeBeltThetaStart,
-            coffeeBeltThetaLen,
-          ]}
-        />
-        <meshBasicMaterial
-          color={COLOR_TROPICAL}
+        <sphereGeometry args={[GLOBE_RADIUS * 1.042, 48, 48]} />
+        <shaderMaterial
+          uniforms={atmosphereUniforms}
+          vertexShader={atmosphereVertexShader}
+          fragmentShader={atmosphereFragmentShader}
           transparent
-          opacity={0.22}
-          side={THREE.DoubleSide}
           depthWrite={false}
+          side={THREE.FrontSide}
         />
       </mesh>
 
-      {/* Subtropical Edge Bands (23.5°–35° N/S: California, Hawaii, Taiwan, Australia) */}
-      <mesh>
-        <sphereGeometry
-          args={[
-            GLOBE_RADIUS + 0.01,
-            48,
-            16,
-            0,
-            Math.PI * 2,
-            northEdgeThetaStart,
-            northEdgeThetaLen,
-          ]}
-        />
-        <meshBasicMaterial
-          color={COLOR_EDGE}
-          transparent
-          opacity={0.2}
-          side={THREE.DoubleSide}
-          depthWrite={false}
-        />
-      </mesh>
-      <mesh>
-        <sphereGeometry
-          args={[
-            GLOBE_RADIUS + 0.01,
-            48,
-            16,
-            0,
-            Math.PI * 2,
-            southEdgeThetaStart,
-            southEdgeThetaLen,
-          ]}
-        />
-        <meshBasicMaterial
-          color={COLOR_EDGE}
-          transparent
-          opacity={0.16}
-          side={THREE.DoubleSide}
-          depthWrite={false}
-        />
-      </mesh>
-
-      {/* Interactive Micro-Terroir Pins (spread for cluster legibility) */}
+      {/* Interactive Micro-Terroir Map-Tack Pins (46 Global Terroirs across 32 Countries) */}
       {visiblePlacements.map(({ terroir, position, quaternion }) => {
         const isSelected = terroirId === terroir.id;
+        const isHovered = hoveredTerroirId === terroir.id;
         const isEdge = terroir.latitudeBand === "subtropical-edge";
         const isTier1 = terroir.editorialTier === "tier-1-deep";
         const beltColor = isEdge ? COLOR_EDGE : COLOR_TROPICAL;
+        const showTooltip = activeScene === "globe" && (isHovered || isSelected);
 
         return (
           <group
@@ -372,12 +450,14 @@ export function GlobeScene() {
               onPointerOver={(e) => {
                 e.stopPropagation();
                 hoveredIdRef.current = terroir.id;
+                setHoveredTerroirId(terroir.id);
                 document.body.style.cursor = "pointer";
               }}
               onPointerOut={(e) => {
                 e.stopPropagation();
                 if (hoveredIdRef.current === terroir.id) {
                   hoveredIdRef.current = null;
+                  setHoveredTerroirId(null);
                   document.body.style.cursor = "auto";
                 }
               }}
@@ -385,31 +465,46 @@ export function GlobeScene() {
               <meshBasicMaterial transparent opacity={0} depthWrite={false} />
             </mesh>
 
-            {/* Visible pin head: tier-1-deep flagship vs tier-2-summary compact */}
+            {/* Slender brass/espresso pin stalk anchored into the landmass */}
             <mesh
-              geometry={
-                isTier1 ? sharedGeos.tier1Sphere : sharedGeos.tier2Sphere
-              }
+              geometry={sharedGeos.pinStalk}
+              position={[0, 0, -0.028]}
+              rotation={[Math.PI / 2, 0, 0]}
             >
               <meshStandardMaterial
-                color={isSelected ? COLOR_SELECTED : beltColor}
-                emissive={isSelected ? beltColor : "#000000"}
-                emissiveIntensity={isSelected ? 0.45 : 0}
-                roughness={0.32}
-                metalness={0.05}
+                color={isSelected ? COLOR_SELECTED : "#5e4b3c"}
+                roughness={0.35}
+                metalness={0.65}
               />
             </mesh>
 
-            {/* Subtle tangent outer ring for tier-1-deep flagship terroirs */}
+            {/* Glossy jewel pin head: tier-1-deep flagship vs tier-2-summary compact */}
+            <mesh
+              geometry={
+                isTier1 ? sharedGeos.tier1Head : sharedGeos.tier2Head
+              }
+            >
+              <meshPhysicalMaterial
+                color={isSelected ? COLOR_SELECTED : beltColor}
+                emissive={isSelected ? beltColor : "#000000"}
+                emissiveIntensity={isSelected ? 0.45 : 0}
+                roughness={0.24}
+                metalness={0.08}
+                clearcoat={0.75}
+                clearcoatRoughness={0.18}
+              />
+            </mesh>
+
+            {/* Crisp tangent anchor ring on the surface for tier-1-deep flagship terroirs */}
             {isTier1 && (
               <mesh
                 geometry={sharedGeos.tier1Ring}
-                position={[0, 0, -0.012]}
+                position={[0, 0, -0.044]}
               >
                 <meshBasicMaterial
                   color={isSelected ? COLOR_SELECTED : beltColor}
                   transparent
-                  opacity={isSelected ? 0.78 : 0.52}
+                  opacity={isSelected ? 0.85 : 0.62}
                   side={THREE.DoubleSide}
                   depthWrite={false}
                 />
@@ -426,6 +521,35 @@ export function GlobeScene() {
                   depthWrite={false}
                 />
               </mesh>
+            )}
+
+            {/* Crisp Editorial 3D Floating Label on Hover or Selection */}
+            {showTooltip && (
+              <Html
+                position={[0, 0, 0.12]}
+                center
+                distanceFactor={5.2}
+                style={{ pointerEvents: "none" }}
+              >
+                <div className="whitespace-nowrap rounded-full border border-[#2c2520]/20 bg-[#faf6ee]/95 px-2.5 py-1 shadow-md backdrop-blur-sm">
+                  <div className="flex items-center gap-1.5 text-[11px] font-semibold tracking-tight text-[#1c1815]">
+                    <span
+                      className="inline-block h-2 w-2 rounded-full"
+                      style={{ backgroundColor: beltColor }}
+                    />
+                    <span>{terroir.regionName[locale]}</span>
+                    <span className="font-normal text-[#786a5c]">·</span>
+                    <span className="font-medium text-[#5e5144]">
+                      {terroir.countryName[locale]}
+                    </span>
+                  </div>
+                  <div className="mt-0.5 text-[9.5px] font-medium tracking-wide text-[#857566]">
+                    {terroir.elevationMasl[0].toLocaleString()}–
+                    {terroir.elevationMasl[1].toLocaleString()} masl ·{" "}
+                    {terroir.countryCode}
+                  </div>
+                </div>
+              </Html>
             )}
           </group>
         );
