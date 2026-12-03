@@ -1,85 +1,34 @@
 "use client";
 
-import { useMemo, useRef } from "react";
+import { useEffect, useMemo, useRef } from "react";
 import { useFrame } from "@react-three/fiber";
 import * as THREE from "three";
 import { easing } from "maath";
 import { getProcessById, PROCESSES } from "@/data/catalog";
 import { interpolateProcessStage } from "@/domain/stageInterpolation";
 import type { StageVisualConfig } from "@/domain/types";
+import {
+  createBarrelLatheGeometry,
+  createOrganicTextures,
+  disposeOrganicTextures,
+} from "@/scene/geometry/coffeeAnatomy";
 import { useStageStore } from "@/store/stageStore";
 
-const BUBBLE_COUNT = 28;
-
-interface VesselStyle {
-  color: string;
-  rimColor: string;
-  shellOpacity: number;
-  rimOpacity: number;
-  roughness: number;
-  metalness: number;
-  scale: [number, number, number];
-}
-
-const VESSEL_STYLES: Record<StageVisualConfig["vesselType"], VesselStyle> = {
-  "open-air": {
-    color: "#a9a295",
-    rimColor: "#a9a295",
-    shellOpacity: 0,
-    rimOpacity: 0,
-    roughness: 0.8,
-    metalness: 0.05,
-    scale: [1, 1, 1],
-  },
-  "concrete-tank": {
-    color: "#a9a295",
-    rimColor: "#c7bfb1",
-    shellOpacity: 0.16,
-    rimOpacity: 0.52,
-    roughness: 0.86,
-    metalness: 0.05,
-    scale: [1, 1, 1],
-  },
-  "sealed-steel": {
-    color: "#b4c1ca",
-    rimColor: "#dce5eb",
-    shellOpacity: 0.18,
-    rimOpacity: 0.65,
-    roughness: 0.28,
-    metalness: 0.78,
-    scale: [0.98, 1.04, 0.98],
-  },
-  barrel: {
-    color: "#8b5d3b",
-    rimColor: "#b58458",
-    shellOpacity: 0.22,
-    rimOpacity: 0.6,
-    roughness: 0.74,
-    metalness: 0.08,
-    scale: [1.06, 0.95, 1.06],
-  },
-  "dark-chamber": {
-    color: "#2b2d3b",
-    rimColor: "#6e9e86",
-    shellOpacity: 0.15,
-    rimOpacity: 0.48,
-    roughness: 0.65,
-    metalness: 0.25,
-    scale: [1.04, 1.06, 1.04],
-  },
-};
+const BUBBLE_COUNT = 56;
+const BOLT_COUNT = 12;
 
 interface GasStyle {
   color: string;
   opacity: number;
   speed: number;
+  spargeOpacity: number;
 }
 
 const GAS_STYLES: Record<StageVisualConfig["gasMode"], GasStyle> = {
-  "o2-ambient": { color: "#b6d0e2", opacity: 0, speed: 0.2 },
-  "anoxic-sealed": { color: "#8cb5a4", opacity: 0.42, speed: 0.26 },
-  "co2-flush": { color: "#dce8df", opacity: 0.58, speed: 0.54 },
-  "n2-flush": { color: "#b6d0e2", opacity: 0.48, speed: 0.4 },
+  "o2-ambient": { color: "#b6d0e2", opacity: 0, speed: 0.2, spargeOpacity: 0 },
+  "anoxic-sealed": { color: "#8cb5a4", opacity: 0.45, speed: 0.25, spargeOpacity: 0.35 },
+  "co2-flush": { color: "#e4f0e7", opacity: 0.65, speed: 0.56, spargeOpacity: 0.65 },
+  "n2-flush": { color: "#b6d8ee", opacity: 0.54, speed: 0.42, spargeOpacity: 0.52 },
 };
 
 interface BubbleSeed {
@@ -91,30 +40,66 @@ interface BubbleSeed {
 }
 
 export function VesselAndGasModule() {
-  const vesselGroupRef = useRef<THREE.Group>(null);
-  const shellMatRef = useRef<THREE.MeshStandardMaterial>(null);
-  const rimTopMatRef = useRef<THREE.MeshStandardMaterial>(null);
-  const rimBotMatRef = useRef<THREE.MeshStandardMaterial>(null);
+  // Architectural vessel groups
+  const steelGroupRef = useRef<THREE.Group>(null);
+  const barrelGroupRef = useRef<THREE.Group>(null);
+  const concreteGroupRef = useRef<THREE.Group>(null);
+  const darkChamberGroupRef = useRef<THREE.Group>(null);
+
+  // Gas bubbles & bottom diffuser ring
   const bubblesRef = useRef<THREE.InstancedMesh>(null);
-  const bubbleMatRef = useRef<THREE.MeshStandardMaterial>(null);
+  const bubbleMatRef = useRef<THREE.MeshPhysicalMaterial>(null);
+  const spargeMatRef = useRef<THREE.MeshStandardMaterial>(null);
+  const boltsRef = useRef<THREE.InstancedMesh>(null);
+
+  // Opacity smoothers stored in refs (zero React re-renders)
+  const vesselOpacities = useRef({
+    steel: 0,
+    barrel: 0,
+    concrete: 0,
+    dark: 0,
+  });
+
+  const barrelGeo = useMemo(() => createBarrelLatheGeometry(), []);
+  const textures = useMemo(() => createOrganicTextures(), []);
+
+  useEffect(() => {
+    return () => {
+      barrelGeo.dispose();
+      disposeOrganicTextures(textures);
+    };
+  }, [barrelGeo, textures]);
+
+  // Pre-position the 12 stainless flange bolts around the bioreactor lid
+  useEffect(() => {
+    if (!boltsRef.current) return;
+    const dummy = new THREE.Object3D();
+    for (let i = 0; i < BOLT_COUNT; i += 1) {
+      const theta = (i / BOLT_COUNT) * Math.PI * 2;
+      dummy.position.set(Math.cos(theta) * 1.54, 1.15, Math.sin(theta) * 1.54);
+      dummy.rotation.set(0, -theta, 0);
+      dummy.scale.setScalar(1);
+      dummy.updateMatrix();
+      boltsRef.current.setMatrixAt(i, dummy.matrix);
+    }
+    boltsRef.current.instanceMatrix.needsUpdate = true;
+  }, []);
 
   const bubbleSeeds = useMemo<BubbleSeed[]>(() => {
     const seeds: BubbleSeed[] = [];
     for (let i = 0; i < BUBBLE_COUNT; i += 1) {
       seeds.push({
-        angle: (i / BUBBLE_COUNT) * Math.PI * 2 * 2.35,
-        radius: 1.12 + (((i * 31) % 100) / 100) * 0.34,
+        angle: (i / BUBBLE_COUNT) * Math.PI * 2 * 3.15,
+        radius: 1.04 + (((i * 31) % 100) / 100) * 0.42,
         phase: ((i * 47) % 100) / 100,
-        scale: 0.024 + (((i * 19) % 100) / 100) * 0.028,
-        wobble: 0.03 + (((i * 13) % 100) / 100) * 0.04,
+        scale: 0.018 + (((i * 19) % 100) / 100) * 0.03,
+        wobble: 0.025 + (((i * 13) % 100) / 100) * 0.045,
       });
     }
     return seeds;
   }, []);
 
   const dummy = useMemo(() => new THREE.Object3D(), []);
-  const targetShellColor = useMemo(() => new THREE.Color(), []);
-  const targetRimColor = useMemo(() => new THREE.Color(), []);
   const targetGasColor = useMemo(() => new THREE.Color(), []);
 
   useFrame((state, delta) => {
@@ -127,40 +112,30 @@ export function VesselAndGasModule() {
     const dt = Math.min(delta, 0.05);
     const t = state.clock.elapsedTime;
     const isProcess = scene === "process";
+    const vesselType = isProcess ? activeStage.visual.vesselType : "open-air";
 
-    const vesselStyle = isProcess
-      ? VESSEL_STYLES[activeStage.visual.vesselType]
-      : VESSEL_STYLES["open-air"];
+    // Smoothly transition each architectural vessel's presence
+    easing.damp(vesselOpacities.current, "steel", vesselType === "sealed-steel" ? 1 : 0, 0.16, dt);
+    easing.damp(vesselOpacities.current, "barrel", vesselType === "barrel" ? 1 : 0, 0.16, dt);
+    easing.damp(vesselOpacities.current, "concrete", vesselType === "concrete-tank" ? 1 : 0, 0.16, dt);
+    easing.damp(vesselOpacities.current, "dark", vesselType === "dark-chamber" ? 1 : 0, 0.16, dt);
+
+    applyGroupPresence(steelGroupRef.current, vesselOpacities.current.steel);
+    applyGroupPresence(barrelGroupRef.current, vesselOpacities.current.barrel);
+    applyGroupPresence(concreteGroupRef.current, vesselOpacities.current.concrete);
+    applyGroupPresence(darkChamberGroupRef.current, vesselOpacities.current.dark);
+
+    // Rising CO2 / N2 / Anoxic gas bubbles & bottom diffuser sparge ring
     const gasStyle = isProcess
       ? GAS_STYLES[activeStage.visual.gasMode]
       : GAS_STYLES["o2-ambient"];
 
-    // Smoothly morph vessel shell & rim
-    if (vesselGroupRef.current) {
-      easing.damp3(vesselGroupRef.current.scale, vesselStyle.scale, 0.2, dt);
+    if (spargeMatRef.current) {
+      targetGasColor.set(gasStyle.color);
+      easing.dampC(spargeMatRef.current.color, targetGasColor, 0.2, dt);
+      easing.damp(spargeMatRef.current, "opacity", gasStyle.spargeOpacity, 0.18, dt);
     }
 
-    if (shellMatRef.current) {
-      targetShellColor.set(vesselStyle.color);
-      easing.dampC(shellMatRef.current.color, targetShellColor, 0.2, dt);
-      easing.damp(shellMatRef.current, "opacity", vesselStyle.shellOpacity, 0.18, dt);
-      easing.damp(shellMatRef.current, "roughness", vesselStyle.roughness, 0.2, dt);
-      easing.damp(shellMatRef.current, "metalness", vesselStyle.metalness, 0.2, dt);
-    }
-
-    if (rimTopMatRef.current && rimBotMatRef.current) {
-      targetRimColor.set(vesselStyle.rimColor);
-      easing.dampC(rimTopMatRef.current.color, targetRimColor, 0.2, dt);
-      easing.dampC(rimBotMatRef.current.color, targetRimColor, 0.2, dt);
-      easing.damp(rimTopMatRef.current, "opacity", vesselStyle.rimOpacity, 0.18, dt);
-      easing.damp(rimBotMatRef.current, "opacity", vesselStyle.rimOpacity, 0.18, dt);
-    }
-
-    if (vesselGroupRef.current && rimTopMatRef.current) {
-      vesselGroupRef.current.visible = rimTopMatRef.current.opacity > 0.01;
-    }
-
-    // Smoothly morph and animate rising gas bubbles
     if (bubbleMatRef.current && bubblesRef.current) {
       targetGasColor.set(gasStyle.color);
       easing.dampC(bubbleMatRef.current.color, targetGasColor, 0.2, dt);
@@ -174,18 +149,19 @@ export function VesselAndGasModule() {
         for (let i = 0; i < BUBBLE_COUNT; i += 1) {
           const seed = bubbleSeeds[i];
           const progress = (seed.phase + motionTime) % 1;
-          const y = -1.1 + progress * 2.2;
+          const y = -1.12 + progress * 2.24;
           const sway = reducedMotion
             ? 0
-            : Math.sin(t * 1.4 + seed.angle * 2) * seed.wobble;
+            : Math.sin(t * 1.6 + seed.angle * 2) * seed.wobble;
           const r = seed.radius + sway;
           const edgeFade = Math.sin(progress * Math.PI);
-          const s = seed.scale * (0.45 + 0.55 * edgeFade);
+          const s = seed.scale * (0.4 + 0.6 * edgeFade);
+          const spin = reducedMotion ? 0 : t * 0.16;
 
           dummy.position.set(
-            Math.cos(seed.angle + (reducedMotion ? 0 : t * 0.12)) * r,
+            Math.cos(seed.angle + spin) * r,
             y,
-            Math.sin(seed.angle + (reducedMotion ? 0 : t * 0.12)) * r,
+            Math.sin(seed.angle + spin) * r,
           );
           dummy.scale.setScalar(s);
           dummy.updateMatrix();
@@ -198,59 +174,223 @@ export function VesselAndGasModule() {
 
   return (
     <group>
-      {/* Translucent Vessel Shell & Rim */}
-      <group ref={vesselGroupRef} visible={false}>
+      {/* 1. Sealed Stainless Steel Bioreactor (Carbonic Maceration, Anaerobic, Anoxic, Thermal Shock) */}
+      <group ref={steelGroupRef} visible={false}>
         <mesh>
-          <cylinderGeometry args={[1.52, 1.52, 2.3, 36, 1, true]} />
+          <cylinderGeometry args={[1.5, 1.5, 2.3, 44, 1, true]} />
           <meshStandardMaterial
-            ref={shellMatRef}
-            color="#a9a295"
-            roughness={0.86}
-            metalness={0.05}
+            color="#b9c8d2"
+            bumpMap={textures.steelBump}
+            bumpScale={0.012}
+            roughness={0.26}
+            metalness={0.82}
             transparent
-            opacity={0}
+            opacity={0.22}
             depthWrite={false}
             side={THREE.DoubleSide}
           />
         </mesh>
-        <mesh position={[0, 1.15, 0]} rotation={[Math.PI / 2, 0, 0]}>
-          <torusGeometry args={[1.52, 0.026, 10, 48]} />
+        {/* Conical stainless bioreactor dome */}
+        <mesh position={[0, 1.33, 0]}>
+          <cylinderGeometry args={[0.38, 1.5, 0.36, 44, 1, true]} />
           <meshStandardMaterial
-            ref={rimTopMatRef}
-            color="#c7bfb1"
-            roughness={0.45}
-            metalness={0.35}
+            color="#cad6de"
+            roughness={0.24}
+            metalness={0.85}
             transparent
-            opacity={0}
+            opacity={0.34}
+            depthWrite={false}
+            side={THREE.DoubleSide}
+          />
+        </mesh>
+        {/* Clamped top & bottom flange rings + cooling jacket bands */}
+        {[1.15, 0.42, -0.42, -1.15].map((y, idx) => (
+          <mesh key={y} position={[0, y, 0]} rotation={[Math.PI / 2, 0, 0]}>
+            <torusGeometry args={[1.52, idx === 0 || idx === 3 ? 0.036 : 0.018, 10, 48]} />
+            <meshStandardMaterial
+              color="#dce6ed"
+              roughness={0.22}
+              metalness={0.88}
+              transparent
+              opacity={0.76}
+              depthWrite={false}
+            />
+          </mesh>
+        ))}
+        {/* 12 Instanced Flange Bolts */}
+        <instancedMesh ref={boltsRef} args={[undefined, undefined, BOLT_COUNT]}>
+          <cylinderGeometry args={[0.024, 0.024, 0.08, 6]} />
+          <meshStandardMaterial color="#e6eef4" roughness={0.25} metalness={0.9} />
+        </instancedMesh>
+        {/* One-way CO2 Airlock & Pressure Relief Valve on Dome */}
+        <group position={[0, 1.56, 0]}>
+          <mesh>
+            <cylinderGeometry args={[0.07, 0.09, 0.16, 16]} />
+            <meshStandardMaterial color="#d4e0e8" roughness={0.2} metalness={0.9} />
+          </mesh>
+          <mesh position={[0.24, 0.04, 0]} rotation={[0, 0, Math.PI / 2]}>
+            <cylinderGeometry args={[0.02, 0.02, 0.32, 10]} />
+            <meshStandardMaterial color="#c4d3dd" roughness={0.24} metalness={0.88} />
+          </mesh>
+          {/* Pressure Gauge Dial */}
+          <mesh position={[0.42, 0.04, 0]} rotation={[0, Math.PI / 2, 0]}>
+            <cylinderGeometry args={[0.11, 0.11, 0.05, 20]} />
+            <meshStandardMaterial color="#f0ece2" roughness={0.35} metalness={0.2} />
+          </mesh>
+        </group>
+      </group>
+
+      {/* 2. Curved Oak Aging Barrel (Barrel-Aged Whiskey / Rum Processes) */}
+      <group ref={barrelGroupRef} visible={false}>
+        <mesh geometry={barrelGeo}>
+          <meshStandardMaterial
+            color="#8a5a36"
+            bumpMap={textures.woodBump}
+            bumpScale={0.035}
+            roughness={0.78}
+            metalness={0.06}
+            transparent
+            opacity={0.28}
+            depthWrite={false}
+            side={THREE.DoubleSide}
+          />
+        </mesh>
+        {/* 4 Forged-Iron Barrel Hoops following barrel bulge */}
+        {[
+          { y: 1.02, r: 1.43 },
+          { y: 0.44, r: 1.58 },
+          { y: -0.44, r: 1.58 },
+          { y: -1.02, r: 1.43 },
+        ].map((hoop) => (
+          <mesh key={hoop.y} position={[0, hoop.y, 0]} rotation={[Math.PI / 2, 0, 0]}>
+            <torusGeometry args={[hoop.r, 0.032, 10, 44]} />
+            <meshStandardMaterial
+              color="#3a332d"
+              roughness={0.55}
+              metalness={0.72}
+              transparent
+              opacity={0.82}
+              depthWrite={false}
+            />
+          </mesh>
+        ))}
+      </group>
+
+      {/* 3. Octagonal Tiled Concrete Fermentation Basin (Washed, Kenyan Double-Washed, Wet-Hulled) */}
+      <group ref={concreteGroupRef} visible={false}>
+        <mesh>
+          <cylinderGeometry args={[1.56, 1.56, 2.15, 8, 1, true]} />
+          <meshStandardMaterial
+            color="#b4aca0"
+            roughness={0.88}
+            metalness={0.04}
+            transparent
+            opacity={0.2}
+            depthWrite={false}
+            side={THREE.DoubleSide}
+          />
+        </mesh>
+        <mesh position={[0, 1.08, 0]} rotation={[Math.PI / 2, 0, 0]}>
+          <torusGeometry args={[1.56, 0.045, 6, 8]} />
+          <meshStandardMaterial
+            color="#cfc8bc"
+            roughness={0.82}
+            metalness={0.05}
+            transparent
+            opacity={0.68}
             depthWrite={false}
           />
         </mesh>
-        <mesh position={[0, -1.15, 0]} rotation={[Math.PI / 2, 0, 0]}>
-          <torusGeometry args={[1.52, 0.026, 10, 48]} />
+        <mesh position={[0, -1.08, 0]} rotation={[Math.PI / 2, 0, 0]}>
+          <torusGeometry args={[1.56, 0.045, 6, 8]} />
           <meshStandardMaterial
-            ref={rimBotMatRef}
-            color="#c7bfb1"
-            roughness={0.45}
-            metalness={0.35}
+            color="#a9a194"
+            roughness={0.85}
+            metalness={0.05}
             transparent
-            opacity={0}
+            opacity={0.64}
             depthWrite={false}
           />
         </mesh>
       </group>
 
-      {/* Instanced Rising Gas Bubbles */}
+      {/* 4. Dark Room / UV-Zero Anoxic Chamber (Dark Room Fermentation) */}
+      <group ref={darkChamberGroupRef} visible={false}>
+        <mesh>
+          <cylinderGeometry args={[1.6, 1.6, 2.38, 36, 1, true]} />
+          <meshStandardMaterial
+            color="#242636"
+            roughness={0.6}
+            metalness={0.32}
+            transparent
+            opacity={0.22}
+            depthWrite={false}
+            side={THREE.DoubleSide}
+          />
+        </mesh>
+        {/* 4 Vertical Light-Baffle Telemetry Pillars */}
+        {[0, 1, 2, 3].map((idx) => {
+          const theta = (idx / 4) * Math.PI * 2 + Math.PI / 4;
+          return (
+            <mesh
+              key={idx}
+              position={[Math.cos(theta) * 1.61, 0, Math.sin(theta) * 1.61]}
+            >
+              <boxGeometry args={[0.055, 2.4, 0.055]} />
+              <meshStandardMaterial
+                color="#4d7a69"
+                roughness={0.42}
+                metalness={0.45}
+                transparent
+                opacity={0.65}
+                depthWrite={false}
+              />
+            </mesh>
+          );
+        })}
+        {[1.18, -1.18].map((y) => (
+          <mesh key={y} position={[0, y, 0]} rotation={[Math.PI / 2, 0, 0]}>
+            <torusGeometry args={[1.6, 0.028, 10, 48]} />
+            <meshStandardMaterial
+              color="#79b09a"
+              roughness={0.35}
+              metalness={0.4}
+              transparent
+              opacity={0.62}
+              depthWrite={false}
+            />
+          </mesh>
+        ))}
+      </group>
+
+      {/* Bottom Gas-Sparge Diffuser Ring */}
+      <mesh position={[0, -1.08, 0]} rotation={[Math.PI / 2, 0, 0]}>
+        <torusGeometry args={[1.22, 0.018, 8, 40]} />
+        <meshStandardMaterial
+          ref={spargeMatRef}
+          color="#dce8df"
+          roughness={0.25}
+          metalness={0.3}
+          transparent
+          opacity={0}
+          depthWrite={false}
+        />
+      </mesh>
+
+      {/* Instanced Rising Iridescent Gas Bubbles */}
       <instancedMesh
         ref={bubblesRef}
         args={[undefined, undefined, BUBBLE_COUNT]}
         visible={false}
       >
-        <sphereGeometry args={[1, 10, 10]} />
-        <meshStandardMaterial
+        <sphereGeometry args={[1, 12, 12]} />
+        <meshPhysicalMaterial
           ref={bubbleMatRef}
           color="#8cb5a4"
-          roughness={0.2}
-          metalness={0.1}
+          roughness={0.1}
+          metalness={0.05}
+          clearcoat={0.9}
+          clearcoatRoughness={0.08}
           transparent
           opacity={0}
           depthWrite={false}
@@ -258,4 +398,18 @@ export function VesselAndGasModule() {
       </instancedMesh>
     </group>
   );
+}
+
+/**
+ * Scales a vessel group smoothly between hidden and full architectural scale
+ * without allocating objects inside useFrame.
+ */
+function applyGroupPresence(group: THREE.Group | null, presence: number): void {
+  if (!group) return;
+  const visible = presence > 0.015;
+  group.visible = visible;
+  if (visible) {
+    const s = 0.88 + presence * 0.12;
+    group.scale.set(s, s, s);
+  }
 }

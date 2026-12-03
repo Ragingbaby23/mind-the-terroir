@@ -110,7 +110,12 @@ export function PersistentStageCanvas() {
       <Canvas
         dpr={[1, 2]}
         camera={{ position: [0, 0.3, 4.7], fov: 38 }}
-        gl={{ antialias: true, powerPreference: "high-performance" }}
+        gl={{
+          antialias: true,
+          powerPreference: "high-performance",
+          toneMapping: THREE.ACESFilmicToneMapping,
+          toneMappingExposure: 1.06,
+        }}
         onCreated={({ gl }) => {
           gl.domElement.addEventListener("webglcontextlost", (e) => {
             e.preventDefault();
@@ -121,9 +126,10 @@ export function PersistentStageCanvas() {
         <PerfMonitor />
         <SceneAtmosphere />
         <CameraDirector />
-        <ambientLight intensity={0.75} />
-        <directionalLight position={[4, 6, 5]} intensity={1.35} color="#fff7ec" />
-        <directionalLight position={[-4, -2, -3]} intensity={0.45} color="#9bc4b2" />
+        <hemisphereLight args={["#fff8ee", "#6d5d4e", 0.72]} />
+        <directionalLight position={[4.5, 6.5, 5.5]} intensity={1.55} color="#fff6e8" />
+        <directionalLight position={[-4.5, 1.5, -3.5]} intensity={0.62} color="#9bc9ba" />
+        <pointLight position={[0, -3.2, 2.2]} intensity={0.38} color="#e8c391" />
         <ProcessScene />
         <GlobeScene />
         <OrbitControls

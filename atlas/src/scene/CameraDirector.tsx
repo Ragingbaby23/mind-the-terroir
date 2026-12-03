@@ -47,7 +47,7 @@ export function CameraDirector() {
         desiredPos = [0.6, 0.9, 4.8];
       }
     } else if (scene === "process") {
-      desiredPos = [0, 0.2, 4.4];
+      desiredPos = [0, 0.28, 5.45];
     }
 
     const dt = Math.min(delta, 0.05);

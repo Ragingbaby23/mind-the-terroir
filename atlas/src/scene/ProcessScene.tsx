@@ -1,12 +1,20 @@
 "use client";
 
-import { useMemo, useRef } from "react";
+import { useEffect, useMemo, useRef } from "react";
 import { useFrame } from "@react-three/fiber";
 import * as THREE from "three";
 import { easing } from "maath";
 import { getProcessById, PROCESSES } from "@/data/catalog";
 import { interpolateProcessStage } from "@/domain/stageInterpolation";
 import { useStageStore } from "@/store/stageStore";
+import {
+  createCherryHalfGeometry,
+  createCherryStemGeometry,
+  createCoffeeBeanGeometry,
+  createOrganicTextures,
+  createParchmentHalfGeometry,
+  disposeOrganicTextures,
+} from "@/scene/geometry/coffeeAnatomy";
 import {
   createMucilageUniforms,
   mucilageFragmentShader,
@@ -21,18 +29,54 @@ import { VesselAndGasModule } from "@/scene/modules/VesselAndGasModule";
 import { MicrobialParticlesModule } from "@/scene/modules/MicrobialParticlesModule";
 import { ThermalFieldModule } from "@/scene/modules/ThermalFieldModule";
 
-const PARTICLE_COUNT = 64;
+const PARTICLE_COUNT = 72;
 
 export function ProcessScene() {
   const rootRef = useRef<THREE.Group>(null);
-  const skinLeftRef = useRef<THREE.Mesh>(null);
-  const skinRightRef = useRef<THREE.Mesh>(null);
+  const beanLeftRef = useRef<THREE.Mesh>(null);
+  const beanRightRef = useRef<THREE.Mesh>(null);
+  const parchmentLeftRef = useRef<THREE.Mesh>(null);
+  const parchmentRightRef = useRef<THREE.Mesh>(null);
+  const mucilageMeshRef = useRef<THREE.Mesh>(null);
+  const skinLeftGroupRef = useRef<THREE.Group>(null);
+  const skinRightGroupRef = useRef<THREE.Group>(null);
+  const stemGroupRef = useRef<THREE.Group>(null);
+
   const skinMatLeftRef = useRef<THREE.MeshPhysicalMaterial>(null);
   const skinMatRightRef = useRef<THREE.MeshPhysicalMaterial>(null);
-  const parchmentMatRef = useRef<THREE.MeshStandardMaterial>(null);
-  const beanMatLeftRef = useRef<THREE.MeshStandardMaterial>(null);
-  const beanMatRightRef = useRef<THREE.MeshStandardMaterial>(null);
+  const fleshMatLeftRef = useRef<THREE.MeshStandardMaterial>(null);
+  const fleshMatRightRef = useRef<THREE.MeshStandardMaterial>(null);
+  const stemMatRef = useRef<THREE.MeshStandardMaterial>(null);
+  const calyxMatRef = useRef<THREE.MeshStandardMaterial>(null);
+  const parchmentMatLeftRef = useRef<THREE.MeshStandardMaterial>(null);
+  const parchmentMatRightRef = useRef<THREE.MeshStandardMaterial>(null);
+  const beanMatLeftRef = useRef<THREE.MeshPhysicalMaterial>(null);
+  const beanMatRightRef = useRef<THREE.MeshPhysicalMaterial>(null);
   const particlesRef = useRef<THREE.Points>(null);
+
+  // Procedural anatomical geometries & organic bump textures (zero network requests)
+  const geometries = useMemo(
+    () => ({
+      bean: createCoffeeBeanGeometry(),
+      parchment: createParchmentHalfGeometry(),
+      cherryLeft: createCherryHalfGeometry("left"),
+      cherryRight: createCherryHalfGeometry("right"),
+      stem: createCherryStemGeometry(),
+    }),
+    [],
+  );
+  const textures = useMemo(() => createOrganicTextures(), []);
+
+  useEffect(() => {
+    return () => {
+      geometries.bean.dispose();
+      geometries.parchment.dispose();
+      geometries.cherryLeft.dispose();
+      geometries.cherryRight.dispose();
+      geometries.stem.dispose();
+      disposeOrganicTextures(textures);
+    };
+  }, [geometries, textures]);
 
   const mucilageUniforms = useMemo(() => createMucilageUniforms(), []);
   const darkRoomUniforms = useMemo(() => createDarkRoomUniforms(), []);
@@ -41,7 +85,7 @@ export function ProcessScene() {
     const arr = new Float32Array(PARTICLE_COUNT * 3);
     for (let i = 0; i < PARTICLE_COUNT; i += 1) {
       const angle = (i / PARTICLE_COUNT) * Math.PI * 2 * 3.1;
-      const radius = 1.15 + ((i * 37) % 100) / 100 * 1.15;
+      const radius = 1.15 + (((i * 37) % 100) / 100) * 1.15;
       const y = (((i * 53) % 100) / 100 - 0.5) * 2.4;
       arr[i * 3] = Math.cos(angle) * radius;
       arr[i * 3 + 1] = y;
@@ -69,7 +113,7 @@ export function ProcessScene() {
       const targetScale = showCherry ? (scene === "hero" ? 1.05 : 1.0) : 0.001;
       easing.damp3(
         rootRef.current.position,
-        [targetX, Math.sin(t * 0.9) * (reducedMotion ? 0 : 0.06), 0],
+        [targetX, Math.sin(t * 0.9) * (reducedMotion ? 0 : 0.055), 0],
         0.18,
         dt,
       );
@@ -82,39 +126,102 @@ export function ProcessScene() {
       }
     }
 
-    // Outer cherry skin peel & fade
-    const peelSpread = (1 - interp.skinOpacity) * 0.7;
-    if (skinLeftRef.current && skinRightRef.current) {
-      easing.damp(skinLeftRef.current.position, "x", -peelSpread, 0.16, dt);
-      easing.damp(skinRightRef.current.position, "x", peelSpread, 0.16, dt);
-      skinLeftRef.current.visible = interp.skinOpacity > 0.02;
-      skinRightRef.current.visible = interp.skinOpacity > 0.02;
+    // Outer cherry skin peel, botanical outward tilt & fade
+    const peelSpread = (1 - interp.skinOpacity) * 0.72;
+    const peelTilt = (1 - interp.skinOpacity) * 0.24;
+    const showSkin = interp.skinOpacity > 0.02;
+
+    if (skinLeftGroupRef.current && skinRightGroupRef.current) {
+      easing.damp(skinLeftGroupRef.current.position, "x", -peelSpread, 0.16, dt);
+      easing.damp(skinRightGroupRef.current.position, "x", peelSpread, 0.16, dt);
+      easing.damp(skinLeftGroupRef.current.rotation, "z", peelTilt, 0.16, dt);
+      easing.damp(skinRightGroupRef.current.rotation, "z", -peelTilt, 0.16, dt);
+      skinLeftGroupRef.current.visible = showSkin;
+      skinRightGroupRef.current.visible = showSkin;
     }
-    if (skinMatLeftRef.current && skinMatRightRef.current) {
+
+    if (
+      skinMatLeftRef.current &&
+      skinMatRightRef.current &&
+      fleshMatLeftRef.current &&
+      fleshMatRightRef.current
+    ) {
       easing.damp(skinMatLeftRef.current, "opacity", interp.skinOpacity, 0.14, dt);
       easing.damp(skinMatRightRef.current, "opacity", interp.skinOpacity, 0.14, dt);
+      easing.damp(fleshMatLeftRef.current, "opacity", interp.skinOpacity * 0.9, 0.14, dt);
+      easing.damp(fleshMatRightRef.current, "opacity", interp.skinOpacity * 0.9, 0.14, dt);
+    }
+
+    // Stem & calyx lift away gently as cherry skin peels
+    if (stemGroupRef.current && stemMatRef.current && calyxMatRef.current) {
+      easing.damp(stemGroupRef.current.position, "y", (1 - interp.skinOpacity) * 0.35, 0.16, dt);
+      easing.damp(stemMatRef.current, "opacity", interp.skinOpacity, 0.14, dt);
+      easing.damp(calyxMatRef.current, "opacity", interp.skinOpacity, 0.14, dt);
+      stemGroupRef.current.visible = showSkin;
     }
 
     // Mucilage shader uniforms
     mucilageUniforms.uTime.value = reducedMotion ? 0 : t;
     easing.damp(mucilageUniforms.uCoverage, "value", interp.mucilageCoverage, 0.15, dt);
-
-    // Parchment shell opacity
-    if (parchmentMatRef.current) {
-      easing.damp(parchmentMatRef.current, "opacity", interp.parchmentOpacity * 0.88, 0.15, dt);
+    if (mucilageMeshRef.current) {
+      mucilageMeshRef.current.visible = mucilageUniforms.uCoverage.value > 0.02;
     }
 
-    // Twin green beans color morph
+    // Snug fibrous parchment half-shells (part & fade during hulling)
+    const parchmentSpread = 0.21 + (1 - interp.parchmentOpacity) * 0.28;
+    const showParchment = interp.parchmentOpacity > 0.02;
+    if (
+      parchmentLeftRef.current &&
+      parchmentRightRef.current &&
+      parchmentMatLeftRef.current &&
+      parchmentMatRightRef.current
+    ) {
+      easing.damp(parchmentLeftRef.current.position, "x", -parchmentSpread, 0.16, dt);
+      easing.damp(parchmentRightRef.current.position, "x", parchmentSpread, 0.16, dt);
+      easing.damp(parchmentMatLeftRef.current, "opacity", interp.parchmentOpacity * 0.88, 0.15, dt);
+      easing.damp(parchmentMatRightRef.current, "opacity", interp.parchmentOpacity * 0.88, 0.15, dt);
+      parchmentLeftRef.current.visible = showParchment;
+      parchmentRightRef.current.visible = showParchment;
+    }
+
+    // Twin anatomical coffee beans: open outward like a botanical cutaway when hulled
+    // so both the convex dorsal back and the iconic S-curved center-cut crease are clearly visible
+    const beanExposed = 1 - interp.parchmentOpacity;
+    const beanOffset = 0.2 + beanExposed * 0.24;
+    const beanRevealYaw = beanExposed * 1.18;
+    if (beanLeftRef.current && beanRightRef.current) {
+      easing.damp(beanLeftRef.current.position, "x", -beanOffset, 0.18, dt);
+      easing.damp(beanRightRef.current.position, "x", beanOffset, 0.18, dt);
+      easing.damp(beanLeftRef.current.rotation, "y", -beanRevealYaw, 0.18, dt);
+      easing.damp(beanRightRef.current.rotation, "y", Math.PI + beanRevealYaw, 0.18, dt);
+    }
+
+    // Twin green/dried/fermented beans color & waxy-cuticle roughness morph
     targetColor.set(interp.beanColorHex);
+    const targetRoughness = 0.44 + (1 - interp.mucilageCoverage) * 0.18;
     if (beanMatLeftRef.current && beanMatRightRef.current) {
       easing.dampC(beanMatLeftRef.current.color, targetColor, 0.18, dt);
       easing.dampC(beanMatRightRef.current.color, targetColor, 0.18, dt);
+      easing.damp(beanMatLeftRef.current, "roughness", targetRoughness, 0.18, dt);
+      easing.damp(beanMatRightRef.current, "roughness", targetRoughness, 0.18, dt);
     }
 
     // Dark Room UV-zero & Anoxic chamber shader
     darkRoomUniforms.uTime.value = reducedMotion ? 0 : t;
-    easing.damp(darkRoomUniforms.uDarkFactor, "value", scene === "process" ? interp.darkRoomFactor : 0, 0.18, dt);
-    easing.damp(darkRoomUniforms.uAnoxicFactor, "value", scene === "process" ? interp.anoxicFactor : 0, 0.18, dt);
+    easing.damp(
+      darkRoomUniforms.uDarkFactor,
+      "value",
+      scene === "process" ? interp.darkRoomFactor : 0,
+      0.18,
+      dt,
+    );
+    easing.damp(
+      darkRoomUniforms.uAnoxicFactor,
+      "value",
+      scene === "process" ? interp.anoxicFactor : 0,
+      0.18,
+      dt,
+    );
 
     // Floating fermentation / aromatic micro-particles
     if (particlesRef.current) {
@@ -124,50 +231,96 @@ export function ProcessScene() {
       const pMat = particlesRef.current.material as THREE.PointsMaterial;
       const targetOpacity =
         scene === "hero"
-          ? 0.35
-          : 0.2 + interp.anoxicFactor * 0.45 + interp.mucilageCoverage * 0.2;
+          ? 0.38
+          : 0.22 + interp.anoxicFactor * 0.45 + interp.mucilageCoverage * 0.2;
       easing.damp(pMat, "opacity", targetOpacity, 0.2, dt);
     }
   });
 
   return (
     <group ref={rootRef}>
-      {/* Twin Coffee Seeds (Endosperm / Green Beans) */}
-      <mesh position={[-0.23, 0, 0]} scale={[0.42, 0.78, 0.52]} castShadow>
-        <sphereGeometry args={[0.92, 32, 32]} />
-        <meshStandardMaterial
+      {/* Twin Anatomically Sculpted Coffee Seeds (Convex Back + Flat Face + S-Curved Center Cut) */}
+      <mesh
+        ref={beanLeftRef}
+        geometry={geometries.bean}
+        position={[-0.19, 0, 0]}
+        castShadow
+        receiveShadow
+      >
+        <meshPhysicalMaterial
           ref={beanMatLeftRef}
           color="#7b9374"
-          roughness={0.55}
-          metalness={0.05}
+          vertexColors
+          bumpMap={textures.beanBump}
+          bumpScale={0.018}
+          roughness={0.5}
+          metalness={0.04}
+          clearcoat={0.22}
+          clearcoatRoughness={0.42}
         />
       </mesh>
-      <mesh position={[0.23, 0, 0]} scale={[0.42, 0.78, 0.52]} castShadow>
-        <sphereGeometry args={[0.92, 32, 32]} />
-        <meshStandardMaterial
+      <mesh
+        ref={beanRightRef}
+        geometry={geometries.bean}
+        position={[0.19, 0, 0]}
+        rotation={[0, Math.PI, 0]}
+        castShadow
+        receiveShadow
+      >
+        <meshPhysicalMaterial
           ref={beanMatRightRef}
           color="#7b9374"
-          roughness={0.55}
-          metalness={0.05}
+          vertexColors
+          bumpMap={textures.beanBump}
+          bumpScale={0.018}
+          roughness={0.5}
+          metalness={0.04}
+          clearcoat={0.22}
+          clearcoatRoughness={0.42}
         />
       </mesh>
 
-      {/* Parchment Endocarp Shell */}
-      <mesh scale={[0.76, 0.96, 0.72]}>
-        <sphereGeometry args={[0.98, 36, 36]} />
+      {/* Fibrous Papery Parchment (Endocarp) Twin Shells */}
+      <mesh
+        ref={parchmentLeftRef}
+        geometry={geometries.parchment}
+        position={[-0.21, 0, 0]}
+      >
         <meshStandardMaterial
-          ref={parchmentMatRef}
-          color="#e4d6b8"
-          roughness={0.72}
+          ref={parchmentMatLeftRef}
+          color="#e5d7b7"
+          bumpMap={textures.parchmentBump}
+          bumpScale={0.022}
+          roughness={0.78}
           metalness={0.02}
           transparent
           opacity={0.85}
           depthWrite={false}
+          side={THREE.DoubleSide}
+        />
+      </mesh>
+      <mesh
+        ref={parchmentRightRef}
+        geometry={geometries.parchment}
+        position={[0.21, 0, 0]}
+        rotation={[0, Math.PI, 0]}
+      >
+        <meshStandardMaterial
+          ref={parchmentMatRightRef}
+          color="#e5d7b7"
+          bumpMap={textures.parchmentBump}
+          bumpScale={0.022}
+          roughness={0.78}
+          metalness={0.02}
+          transparent
+          opacity={0.85}
+          depthWrite={false}
+          side={THREE.DoubleSide}
         />
       </mesh>
 
-      {/* Glossy Mucilage Layer (Custom GLSL Shader) */}
-      <mesh scale={[0.88, 1.06, 0.84]}>
+      {/* Glossy Pectin Mucilage Layer (Multi-Octave Custom GLSL Shader) */}
+      <mesh ref={mucilageMeshRef} scale={[0.88, 1.05, 0.84]}>
         <sphereGeometry args={[1.0, 48, 48]} />
         <shaderMaterial
           uniforms={mucilageUniforms}
@@ -178,33 +331,86 @@ export function ProcessScene() {
         />
       </mesh>
 
-      {/* Outer Crimson Cherry Skin (Two anatomical halves that peel open on depulping) */}
-      <mesh ref={skinLeftRef} scale={[0.96, 1.12, 0.94]} castShadow>
-        <sphereGeometry args={[1.02, 40, 40, Math.PI * 0.5, Math.PI]} />
-        <meshPhysicalMaterial
-          ref={skinMatLeftRef}
-          color="#9e232b"
-          roughness={0.28}
-          clearcoat={0.55}
-          clearcoatRoughness={0.22}
-          transparent
-          opacity={1}
-          side={THREE.DoubleSide}
-        />
-      </mesh>
-      <mesh ref={skinRightRef} scale={[0.96, 1.12, 0.94]} castShadow>
-        <sphereGeometry args={[1.02, 40, 40, -Math.PI * 0.5, Math.PI]} />
-        <meshPhysicalMaterial
-          ref={skinMatRightRef}
-          color="#8f1e26"
-          roughness={0.28}
-          clearcoat={0.55}
-          clearcoatRoughness={0.22}
-          transparent
-          opacity={1}
-          side={THREE.DoubleSide}
-        />
-      </mesh>
+      {/* Outer Crimson Cherry Exocarp + Inner Fleshy Mesocarp Pulp (Two Botanical Halves) */}
+      <group ref={skinLeftGroupRef}>
+        <mesh geometry={geometries.cherryLeft} castShadow>
+          <meshPhysicalMaterial
+            ref={skinMatLeftRef}
+            color="#9e202a"
+            bumpMap={textures.cherryBump}
+            bumpScale={0.012}
+            roughness={0.24}
+            clearcoat={0.72}
+            clearcoatRoughness={0.18}
+            transparent
+            opacity={1}
+            side={THREE.FrontSide}
+          />
+        </mesh>
+        <mesh geometry={geometries.cherryLeft} scale={[0.94, 0.95, 0.94]}>
+          <meshStandardMaterial
+            ref={fleshMatLeftRef}
+            color="#e7a874"
+            roughness={0.42}
+            metalness={0.02}
+            transparent
+            opacity={0.9}
+            side={THREE.BackSide}
+          />
+        </mesh>
+      </group>
+
+      <group ref={skinRightGroupRef}>
+        <mesh geometry={geometries.cherryRight} castShadow>
+          <meshPhysicalMaterial
+            ref={skinMatRightRef}
+            color="#8e1b24"
+            bumpMap={textures.cherryBump}
+            bumpScale={0.012}
+            roughness={0.24}
+            clearcoat={0.72}
+            clearcoatRoughness={0.18}
+            transparent
+            opacity={1}
+            side={THREE.FrontSide}
+          />
+        </mesh>
+        <mesh geometry={geometries.cherryRight} scale={[0.94, 0.95, 0.94]}>
+          <meshStandardMaterial
+            ref={fleshMatRightRef}
+            color="#e7a874"
+            roughness={0.42}
+            metalness={0.02}
+            transparent
+            opacity={0.9}
+            side={THREE.BackSide}
+          />
+        </mesh>
+      </group>
+
+      {/* Botanical Pedicel Stem & Bottom Calyx Crown */}
+      <group ref={stemGroupRef}>
+        <mesh geometry={geometries.stem} castShadow>
+          <meshStandardMaterial
+            ref={stemMatRef}
+            color="#5a6838"
+            roughness={0.78}
+            metalness={0.02}
+            transparent
+            opacity={1}
+          />
+        </mesh>
+        <mesh position={[0, -1.07, 0]} rotation={[Math.PI / 2, 0, 0]}>
+          <torusGeometry args={[0.095, 0.024, 8, 16]} />
+          <meshStandardMaterial
+            ref={calyxMatRef}
+            color="#5c3624"
+            roughness={0.85}
+            transparent
+            opacity={1}
+          />
+        </mesh>
+      </group>
 
       {/* Dark Room / Anoxic Protective Chamber Shell */}
       <mesh scale={[1.75, 1.95, 1.75]}>
@@ -219,7 +425,7 @@ export function ProcessScene() {
         />
       </mesh>
 
-      {/* Ambient Microbial & Volatile Ester Particles */}
+      {/* Ambient Volatile Ester & Aromatic Particles (Soft Circular Sprite) */}
       <points ref={particlesRef}>
         <bufferGeometry>
           <bufferAttribute
@@ -229,9 +435,11 @@ export function ProcessScene() {
         </bufferGeometry>
         <pointsMaterial
           color="#c88d55"
-          size={0.045}
+          map={textures.particleSprite}
+          alphaTest={0.02}
+          size={0.075}
           transparent
-          opacity={0.35}
+          opacity={0.38}
           sizeAttenuation
           depthWrite={false}
         />
