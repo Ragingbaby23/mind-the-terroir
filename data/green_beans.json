@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-03T07:32:50",
+  "updated_at": "2026-12-04T01:48:35",
   "note": "Green beans: beans mentah, untuk roaster. Shrub/C2C per lb USD; Ecofarm per pack CNY",
   "sources": [
    "sweetmarias.com (Coffee Shrub)",
@@ -6227,21 +6227,6 @@
    "url_verified": false
   },
   {
-   "lot": "2026巴拿马 圣特蕾莎庄园 卡杜拉&卡杜艾 水洗 SHB",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Panama",
-   "process": "Catuai · Washed",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥135 / pack",
-   "price_cny": 135.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/RzRPY3NCVWZnUFRCd0JwcXdOa0w4UT09.htm",
-   "url_verified": false
-  },
-  {
    "lot": "2026空运 巴拿马 飞豹庄园 捷豹/豹猫/小狮 瑰夏",
    "roaster": "Ecofarm 意可坊",
    "origin": "Panama",
@@ -6374,6 +6359,21 @@
    "price_cny": 125.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/QmNOWTFsazZLcXFkWU5WOCtuRUI4UT09.htm",
+   "url_verified": false
+  },
+  {
+   "lot": "2026空运尼加拉瓜布宜诺斯艾利斯庄园马拉卡杜拉水洗 SHG",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Nicaragua",
+   "process": "Caturra · Washed",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥245 / pack",
+   "price_cny": 245.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/NzlDWDZRKy9yNHliRTBheXhQSVFiUT09.htm",
    "url_verified": false
   },
   {
