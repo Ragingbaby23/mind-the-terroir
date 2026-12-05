@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-04T01:48:02",
+  "updated_at": "2026-12-05T08:49:59",
   "seller": "Nanjing Eco Farm Trading Co., Ltd. (南京意可坊进出口贸易有限公司)",
   "note": "Green beans per pack (bukan per lb) — harga Taobao apa adanya, CNY",
   "sources": [
@@ -126,6 +126,21 @@
    "price_cny": 101.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/TER0ejYzZk5xN0ZRR091aW9PTUlSZz09.htm",
+   "url_verified": false
+  },
+  {
+   "lot": "2025巴西 圣克拉拉庄园 AC1152/25 黄卡杜艾 日晒 16UP",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Brazil",
+   "process": "Catuai · Natural",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥120 / pack",
+   "price_cny": 120.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/TWFreUM0RmU5UFV6WmJyUkNuMjlzUT09.htm",
    "url_verified": false
   },
   {
@@ -516,21 +531,6 @@
    "price_cny": 430.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/T2pabXN6R1M1VzE4QVFUMndzSHVCQT09.htm",
-   "url_verified": false
-  },
-  {
-   "lot": "2026空运 哥斯达黎加 沃庄园 Lot 64 瑰夏 日晒 SHB",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Costa Rica",
-   "process": "Geisha · Natural",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥455 / pack",
-   "price_cny": 455.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/SEJDOXcva3M1UUNWOWhFeUNvU2lmUT09.htm",
    "url_verified": false
   },
   {
