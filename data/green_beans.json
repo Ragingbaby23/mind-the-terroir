@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-05T08:50:17",
+  "updated_at": "2026-12-06T08:36:07",
   "note": "Green beans: beans mentah, untuk roaster. Shrub/C2C per lb USD; Ecofarm per pack CNY",
   "sources": [
    "sweetmarias.com (Coffee Shrub)",
@@ -4646,21 +4646,6 @@
    "url_verified": false
   },
   {
-   "lot": "2026空运巴拿马 翡翠庄园-绿标 哈拉米约 瑰夏 日晒 SHB",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Panama",
-   "process": "Geisha · Natural",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥1080 / pack",
-   "price_cny": 1080.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/V2M1TWQrZWVyMkNtN1VyZExjY3Mydz09.htm",
-   "url_verified": false
-  },
-  {
    "lot": "2026空运 埃塞 西达摩 芭沙 果汁杯 埃塞原生种 日晒 G1",
    "roaster": "Ecofarm 意可坊",
    "origin": "Ethiopia",
@@ -4763,21 +4748,6 @@
    "price_cny": 1040.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/ZG4rU21IakFXNEdXSDB4bmZMSXc3dz09.htm",
-   "url_verified": false
-  },
-  {
-   "lot": "2026 洪都拉斯 甜橙庄园 红卡杜艾 日晒 SHG",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Honduras",
-   "process": "Catuai · Natural",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥130 / pack",
-   "price_cny": 130.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/Rml6bnEvNWN6c1lxYXF5WG4wY0hxQT09.htm",
    "url_verified": false
   },
   {
@@ -4931,6 +4901,21 @@
    "url_verified": false
   },
   {
+   "lot": "2026空运哥斯达黎加圣马丁庄园M-1056 瑰夏 双重水洗 SHB",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Costa Rica",
+   "process": "Geisha · Washed",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥480 / pack",
+   "price_cny": 480.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/TnNRNU96cElVblVwdi9xazIwNklMUT09.htm",
+   "url_verified": false
+  },
+  {
    "lot": "2026 巴拿马 哈特曼庄园 卡杜拉 水洗 SHB",
    "roaster": "Ecofarm 意可坊",
    "origin": "Panama",
@@ -4958,6 +4943,21 @@
    "price_cny": 580.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/OUZNTC9OcEdjbkpKRHJzQTRpQnpLZz09.htm",
+   "url_verified": false
+  },
+  {
+   "lot": "2026空运 巴拿马 翡翠庄园 红标 瑰夏",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Panama",
+   "process": "Geisha",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥2250 / pack",
+   "price_cny": 2250.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/ZnlSYWV0NW1Wdkwrb2o5TzViK0k0UT09.htm",
    "url_verified": false
   }
  ]
