@@ -87,9 +87,10 @@ export function HeroOverlay({ locale }: HeroOverlayProps) {
                   <div className="font-semibold text-[#1c1815]">
                     {t.regionName[locale]}
                   </div>
-                  <div className="mt-0.5 font-mono text-[11px] text-[#9e4b2b]">
+                  <div className="mt-0.5 font-mono text-[11px] text-[#9e4b2b] tabular-nums">
                     {t.elevationMasl[0]}–{t.elevationMasl[1]} masl &middot;{" "}
-                    {t.coordinates.lat.toFixed(1)}°N
+                    {Math.abs(t.coordinates.lat).toFixed(1)}°
+                    {t.coordinates.lat >= 0 ? "N" : "S"}
                   </div>
                   <p className="mt-1.5 leading-snug text-[#5a5046]">
                     {depthMode === "lab" && t.labMicrobiotaNote

@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useRef } from "react";
 import Link from "next/link";
 import { getProcessById } from "@/data/catalog";
 import type { Locale, MicroTerroir } from "@/domain/types";
@@ -14,22 +15,42 @@ interface TerroirDrawerProps {
 
 export function TerroirDrawer({ terroir, locale, onClose }: TerroirDrawerProps) {
   const depthMode = useStageStore((s) => s.depthMode);
+  const previousFocusRef = useRef<HTMLElement | null>(null);
   const isSubtropical = terroir.latitudeBand === "subtropical-edge";
   const latLabel = `${Math.abs(terroir.coordinates.lat).toFixed(1)}°${
     terroir.coordinates.lat >= 0 ? "N" : "S"
   }`;
 
+  useEffect(() => {
+    previousFocusRef.current = document.activeElement as HTMLElement | null;
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") {
+        onClose();
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => {
+      window.removeEventListener("keydown", onKeyDown);
+      previousFocusRef.current?.focus?.();
+    };
+  }, [onClose]);
+
   return (
     <aside
+      key={terroir.id}
       data-testid="terroir-drawer"
-      className="pointer-events-auto w-full max-w-md overflow-y-auto rounded-2xl border border-[#d9cfc0] bg-[#fbf9f5]/92 p-5 shadow-md backdrop-blur-md max-h-[calc(100vh-7.5rem)]"
+      aria-labelledby="terroir-drawer-title"
+      className="animate-panel-enter pointer-events-auto max-h-[calc(100vh-7.5rem)] w-full max-w-md overflow-y-auto rounded-2xl border border-[#d9cfc0] bg-[#fbf9f5]/92 p-5 shadow-md backdrop-blur-md"
     >
       <div className="flex items-start justify-between gap-3">
         <div>
           <p className="font-mono text-[11px] uppercase tracking-widest text-[#9e4b2b]">
             {terroir.countryName[locale]} &middot; {terroir.countryCode}
           </p>
-          <h2 className="mt-0.5 font-serif text-2xl font-medium leading-tight text-[#1c1815]">
+          <h2
+            id="terroir-drawer-title"
+            className="mt-0.5 font-serif text-2xl font-medium leading-tight text-[#1c1815]"
+          >
             {terroir.regionName[locale]}
           </h2>
         </div>
@@ -37,9 +58,9 @@ export function TerroirDrawer({ terroir, locale, onClose }: TerroirDrawerProps) 
           type="button"
           onClick={onClose}
           aria-label={locale === "id" ? "Tutup panel terroir" : "Close terroir drawer"}
-          className="inline-flex h-8 w-8 items-center justify-center rounded-full border border-[#d9cfc0] text-sm text-[#5a5046] hover:bg-[#ede6da]"
+          className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-[#d9cfc0] text-base text-[#5a5046] transition-[background-color,transform] duration-150 ease-out hover:bg-[#ede6da] active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9e4b2b]"
         >
-          &times;
+          <span aria-hidden="true">&times;</span>
         </button>
       </div>
 
@@ -51,7 +72,7 @@ export function TerroirDrawer({ terroir, locale, onClose }: TerroirDrawerProps) 
             : "border-[#e3cec2] bg-[#f2e2da]/75 text-[#1c1815]"
         }`}
       >
-        <div className="flex items-center justify-between gap-2 font-mono text-[11px] font-semibold">
+        <div className="flex items-center justify-between gap-2 font-mono text-[11px] font-semibold tabular-nums">
           <span>
             {terroir.elevationMasl[0].toLocaleString()}–
             {terroir.elevationMasl[1].toLocaleString()} masl

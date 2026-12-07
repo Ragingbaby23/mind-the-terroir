@@ -183,7 +183,7 @@ export function createCherryHalfGeometry(side: "left" | "right"): THREE.BufferGe
 }
 
 /**
- * Creates the curved woody pedicel stem emerging from the top of the coffee cherry.
+ * Creates a curved woody pedicel stem emerging from the top of the coffee cherry.
  */
 export function createCherryStemGeometry(): THREE.BufferGeometry {
   const curve = new THREE.CatmullRomCurve3([
@@ -193,6 +193,85 @@ export function createCherryStemGeometry(): THREE.BufferGeometry {
     new THREE.Vector3(0.18, 1.44, -0.05),
   ]);
   return new THREE.TubeGeometry(curve, 16, 0.036, 10, false);
+}
+
+/**
+ * Creates a sculpted glossy Coffea arabica botanical leaf emerging from the pedicel node:
+ * - Elliptical blade with acuminate (drip-tip) apex
+ * - Gentle longitudinal arch & cupped midrib valley
+ * - Subtle wavy botanical leaf margin
+ */
+export function createCoffeeLeafGeometry(): THREE.BufferGeometry {
+  const geo = new THREE.PlaneGeometry(0.46, 0.88, 18, 28);
+  const pos = geo.attributes.position as THREE.BufferAttribute;
+  const v = new THREE.Vector3();
+
+  for (let i = 0; i < pos.count; i += 1) {
+    v.fromBufferAttribute(pos, i);
+    // Normalize u in [-1, 1] across width, t in [0, 1] from petiole base to drip-tip
+    const u = v.x / 0.23;
+    const t = (v.y + 0.44) / 0.88;
+
+    // Classic Coffea arabica elliptical profile with elongated acuminate drip-tip
+    const profile =
+      Math.sin(Math.pow(t, 0.78) * Math.PI) *
+      (1 - 0.24 * Math.pow(Math.max(0, t - 0.65) / 0.35, 1.4));
+    const x = u * 0.26 * Math.max(0.015, profile);
+    const y = t * 0.84;
+
+    // Natural outward droop arch + concave V-cup along central midrib + undulating margin
+    const archZ = -Math.pow(t, 1.65) * 0.24 + Math.sin(t * Math.PI) * 0.05;
+    const midribCup = Math.abs(u) * 0.055 * profile;
+    const marginWave =
+      Math.sin(t * Math.PI * 5.0) * Math.pow(Math.abs(u), 1.6) * 0.018 * profile;
+
+    pos.setXYZ(i, x, y, archZ + midribCup + marginWave);
+  }
+
+  geo.computeVertexNormals();
+  return geo;
+}
+
+/**
+ * Creates a delicate translucent silverskin (spermoderm) half-veil nested between
+ * the parchment endocarp and green coffee seed.
+ */
+export function createSilverskinVeilGeometry(): THREE.BufferGeometry {
+  const geo = new THREE.SphereGeometry(1, 32, 26);
+  const pos = geo.attributes.position as THREE.BufferAttribute;
+  const v = new THREE.Vector3();
+
+  for (let i = 0; i < pos.count; i += 1) {
+    v.fromBufferAttribute(pos, i);
+    const nx = v.x;
+    const ny = v.y;
+    const nz = v.z;
+
+    let x = nx * 0.475;
+    const poleTaper = 1 - 0.11 * ny * ny;
+    const y = ny * 0.895;
+    const z = nz * 0.615 * poleTaper;
+
+    if (nx > 0) {
+      x = THREE.MathUtils.lerp(x, 0.11, smoothstep(0.08, 0.5, nx));
+    }
+
+    const flutter = organicNoise(nx * 2.1, ny * 2.1, nz * 2.1) * 0.008;
+    pos.setXYZ(i, x + nx * flutter, y + ny * flutter, z + nz * flutter);
+  }
+
+  geo.computeVertexNormals();
+  return geo;
+}
+
+/**
+ * Computes realistic botanical dehydration scale factor as coffee moisture drops
+ * from ~65% (ripe cherry) down to ~11% (export green bean).
+ */
+export function computeDehydrationScale(moisturePct: number): number {
+  const clamped = THREE.MathUtils.clamp(moisturePct, 10, 68);
+  const t = (clamped - 11) / (65 - 11);
+  return 0.88 + THREE.MathUtils.clamp(t, 0, 1) * 0.12;
 }
 
 /**
@@ -221,7 +300,9 @@ export interface OrganicTextures {
   beanBump: THREE.CanvasTexture | null;
   parchmentBump: THREE.CanvasTexture | null;
   cherryBump: THREE.CanvasTexture | null;
+  leafBump: THREE.CanvasTexture | null;
   woodBump: THREE.CanvasTexture | null;
+  wovenMeshBump: THREE.CanvasTexture | null;
   steelBump: THREE.CanvasTexture | null;
   particleSprite: THREE.CanvasTexture | null;
 }
@@ -335,6 +416,38 @@ export function createOrganicTextures(): OrganicTextures {
     2,
   );
 
+  // 3b. Coffea arabica pinnate leaf vein bump texture
+  const leafBump = makeCanvasTexture(
+    256,
+    (ctx, s) => {
+      ctx.fillStyle = "#808080";
+      ctx.fillRect(0, 0, s, s);
+      // Central midrib ridge
+      ctx.strokeStyle = "rgba(215,215,215,0.85)";
+      ctx.lineWidth = 4.5;
+      ctx.beginPath();
+      ctx.moveTo(s * 0.5, 0);
+      ctx.lineTo(s * 0.5, s);
+      ctx.stroke();
+      // Symmetrical pinnate lateral veins curving toward leaf apex
+      ctx.strokeStyle = "rgba(182,182,182,0.58)";
+      ctx.lineWidth = 2.0;
+      for (let i = 1; i <= 9; i += 1) {
+        const y = (i / 10) * s;
+        ctx.beginPath();
+        ctx.moveTo(s * 0.5, y);
+        ctx.quadraticCurveTo(s * 0.72, y - 10, s * 0.94, y - 24);
+        ctx.stroke();
+
+        ctx.beginPath();
+        ctx.moveTo(s * 0.5, y);
+        ctx.quadraticCurveTo(s * 0.28, y - 10, s * 0.06, y - 24);
+        ctx.stroke();
+      }
+    },
+    1,
+  );
+
   // 4. Oak barrel vertical stave grain bump texture
   const woodBump = makeCanvasTexture(
     256,
@@ -359,6 +472,26 @@ export function createOrganicTextures(): OrganicTextures {
       }
     },
     1,
+  );
+
+  // 4b. Woven African raised drying bed mesh bump texture
+  const wovenMeshBump = makeCanvasTexture(
+    256,
+    (ctx, s) => {
+      ctx.fillStyle = "#525252";
+      ctx.fillRect(0, 0, s, s);
+      const step = 16;
+      for (let y = 0; y < s; y += step) {
+        for (let x = 0; x < s; x += step) {
+          const odd = ((x / step + y / step) & 1) === 1;
+          ctx.fillStyle = odd ? "#bcbcbc" : "#969696";
+          ctx.fillRect(x + 2, y + 4, step - 4, 4);
+          ctx.fillStyle = odd ? "#969696" : "#bcbcbc";
+          ctx.fillRect(x + 4, y + 2, 4, step - 4);
+        }
+      }
+    },
+    6,
   );
 
   // 5. Brushed stainless steel horizontal grain bump texture
@@ -393,7 +526,9 @@ export function createOrganicTextures(): OrganicTextures {
     beanBump,
     parchmentBump,
     cherryBump,
+    leafBump,
     woodBump,
+    wovenMeshBump,
     steelBump,
     particleSprite,
   };

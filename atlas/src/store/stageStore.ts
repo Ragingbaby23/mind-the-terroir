@@ -11,8 +11,13 @@ export interface StageState {
   processId: string;
   stageProgress: number; // 0..1 continuous
   stageIndex: 0 | 1 | 2 | 3 | 4 | 5;
+  isPlayingProcess: boolean;
   terroirId: string | null;
+  previousTerroirId: string | null;
   regionFilter: MacroRegion | "all";
+  globeAutoRotate: boolean;
+  globeShowArcs: boolean;
+  globeShowClouds: boolean;
   depthMode: DepthMode;
   reducedMotion: boolean;
   renderTier: RenderTier;
@@ -20,8 +25,13 @@ export interface StageState {
   setProcessId: (processId: string) => void;
   setStageProgress: (progress: number) => void;
   jumpToStage: (stageIndex: 0 | 1 | 2 | 3 | 4 | 5) => void;
+  setIsPlayingProcess: (playing: boolean) => void;
+  toggleProcessPlayback: () => void;
   setTerroirId: (terroirId: string | null) => void;
   setRegionFilter: (region: MacroRegion | "all") => void;
+  setGlobeAutoRotate: (autoRotate: boolean) => void;
+  setGlobeShowArcs: (showArcs: boolean) => void;
+  setGlobeShowClouds: (showClouds: boolean) => void;
   setDepthMode: (mode: DepthMode) => void;
   toggleDepthMode: () => void;
   setReducedMotion: (reduced: boolean) => void;
@@ -43,14 +53,19 @@ export const useStageStore = create<StageState>((set) => ({
   processId: "fully-washed",
   stageProgress: 0,
   stageIndex: 0,
+  isPlayingProcess: false,
   terroirId: null,
+  previousTerroirId: null,
   regionFilter: "all",
+  globeAutoRotate: true,
+  globeShowArcs: true,
+  globeShowClouds: true,
   depthMode: "explorer",
   reducedMotion: false,
   renderTier: "3d-high",
 
-  setScene: (scene) => set({ scene }),
-  setProcessId: (processId) => set({ processId }),
+  setScene: (scene) => set({ scene, isPlayingProcess: false }),
+  setProcessId: (processId) => set({ processId, isPlayingProcess: false }),
   setStageProgress: (progress) => {
     const clamped = clamp01(progress);
     set({
@@ -62,15 +77,39 @@ export const useStageStore = create<StageState>((set) => ({
     set({
       stageIndex,
       stageProgress: stageIndex / 5,
+      isPlayingProcess: false,
     }),
-  setTerroirId: (terroirId) => set({ terroirId }),
+  setIsPlayingProcess: (isPlayingProcess) => set({ isPlayingProcess }),
+  toggleProcessPlayback: () =>
+    set((state) => {
+      if (state.reducedMotion) return { isPlayingProcess: false };
+      if (!state.isPlayingProcess && state.stageProgress >= 0.995) {
+        return { isPlayingProcess: true, stageProgress: 0, stageIndex: 0 };
+      }
+      return { isPlayingProcess: !state.isPlayingProcess };
+    }),
+  setTerroirId: (terroirId) =>
+    set((state) => ({
+      previousTerroirId:
+        terroirId && state.terroirId && terroirId !== state.terroirId
+          ? state.terroirId
+          : state.previousTerroirId,
+      terroirId,
+    })),
   setRegionFilter: (regionFilter) => set({ regionFilter }),
+  setGlobeAutoRotate: (globeAutoRotate) => set({ globeAutoRotate }),
+  setGlobeShowArcs: (globeShowArcs) => set({ globeShowArcs }),
+  setGlobeShowClouds: (globeShowClouds) => set({ globeShowClouds }),
   // Deliberately preserves stageProgress & stageIndex (US-3 invariant)
   setDepthMode: (depthMode) => set({ depthMode }),
   toggleDepthMode: () =>
     set((state) => ({
       depthMode: state.depthMode === "explorer" ? "lab" : "explorer",
     })),
-  setReducedMotion: (reducedMotion) => set({ reducedMotion }),
+  setReducedMotion: (reducedMotion) =>
+    set((state) => ({
+      reducedMotion,
+      isPlayingProcess: reducedMotion ? false : state.isPlayingProcess,
+    })),
   setRenderTier: (renderTier) => set({ renderTier }),
 }));

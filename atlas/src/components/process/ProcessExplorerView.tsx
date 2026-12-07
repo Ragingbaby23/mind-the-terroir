@@ -44,18 +44,54 @@ export function ProcessExplorerView({
 }: ProcessExplorerViewProps) {
   const stageProgress = useStageStore((s) => s.stageProgress);
   const stageIndex = useStageStore((s) => s.stageIndex);
+  const isPlayingProcess = useStageStore((s) => s.isPlayingProcess);
   const depthMode = useStageStore((s) => s.depthMode);
   const renderTier = useStageStore((s) => s.renderTier);
   const reducedMotion = useStageStore((s) => s.reducedMotion);
   const setScene = useStageStore((s) => s.setScene);
   const setProcessId = useStageStore((s) => s.setProcessId);
   const setStageProgress = useStageStore((s) => s.setStageProgress);
+  const setIsPlayingProcess = useStageStore((s) => s.setIsPlayingProcess);
+  const toggleProcessPlayback = useStageStore((s) => s.toggleProcessPlayback);
   const jumpToStage = useStageStore((s) => s.jumpToStage);
 
   useEffect(() => {
     setScene("process");
     setProcessId(process.id);
   }, [process.id, setProcessId, setScene]);
+
+  // Smooth interruptible auto-playback loop through all 6 stages (~24s full cycle)
+  useEffect(() => {
+    if (!isPlayingProcess || reducedMotion) return;
+    let rafId = 0;
+    let lastTime = performance.now();
+    const PLAY_DURATION_MS = 24000;
+
+    const tick = (now: number) => {
+      const dt = Math.min(now - lastTime, 64);
+      lastTime = now;
+      const current = useStageStore.getState().stageProgress;
+      const next = current + dt / PLAY_DURATION_MS;
+      if (next >= 1) {
+        setStageProgress(1);
+        setIsPlayingProcess(false);
+        return;
+      }
+      setStageProgress(next);
+      rafId = requestAnimationFrame(tick);
+    };
+
+    const stopOnUserWheel = () => setIsPlayingProcess(false);
+    window.addEventListener("wheel", stopOnUserWheel, { passive: true });
+    window.addEventListener("touchstart", stopOnUserWheel, { passive: true });
+    rafId = requestAnimationFrame(tick);
+
+    return () => {
+      cancelAnimationFrame(rafId);
+      window.removeEventListener("wheel", stopOnUserWheel);
+      window.removeEventListener("touchstart", stopOnUserWheel);
+    };
+  }, [isPlayingProcess, reducedMotion, setIsPlayingProcess, setStageProgress]);
 
   // Connect Lenis inertial scroll to continuous stageProgress (0..1)
   useEffect(() => {
@@ -66,6 +102,7 @@ export function ProcessExplorerView({
     });
 
     const onScroll = () => {
+      if (useStageStore.getState().isPlayingProcess) return;
       const maxScroll =
         document.documentElement.scrollHeight - window.innerHeight;
       if (maxScroll > 0) {
@@ -92,6 +129,7 @@ export function ProcessExplorerView({
   const darkSurface = interp.darkRoomFactor > 0.65;
 
   const handleScrub = (val: number) => {
+    setIsPlayingProcess(false);
     setStageProgress(val);
     const maxScroll =
       document.documentElement.scrollHeight - window.innerHeight;
@@ -101,6 +139,7 @@ export function ProcessExplorerView({
   };
 
   const handleStageJump = (idx: 0 | 1 | 2 | 3 | 4 | 5) => {
+    setIsPlayingProcess(false);
     jumpToStage(idx);
     const maxScroll =
       document.documentElement.scrollHeight - window.innerHeight;
@@ -218,6 +257,9 @@ export function ProcessExplorerView({
             stageIndex={stageIndex}
             moisturePct={interp.moisturePct}
             darkSurface={darkSurface}
+            isPlaying={isPlayingProcess}
+            reducedMotion={reducedMotion}
+            onTogglePlay={toggleProcessPlayback}
             onProgressChange={handleScrub}
             onStageSelect={handleStageJump}
           />

@@ -23,6 +23,13 @@ export function TerroirGlobeView({
   const setTerroirId = useStageStore((s) => s.setTerroirId);
   const regionFilter = useStageStore((s) => s.regionFilter);
   const renderTier = useStageStore((s) => s.renderTier);
+  const globeAutoRotate = useStageStore((s) => s.globeAutoRotate);
+  const setGlobeAutoRotate = useStageStore((s) => s.setGlobeAutoRotate);
+  const globeShowArcs = useStageStore((s) => s.globeShowArcs);
+  const setGlobeShowArcs = useStageStore((s) => s.setGlobeShowArcs);
+  const globeShowClouds = useStageStore((s) => s.globeShowClouds);
+  const setGlobeShowClouds = useStageStore((s) => s.setGlobeShowClouds);
+  const reducedMotion = useStageStore((s) => s.reducedMotion);
   const [query, setQuery] = useState("");
 
   useEffect(() => {
@@ -54,7 +61,7 @@ export function TerroirGlobeView({
   const activeTerroir = terroirId ? getTerroirById(terroirId) : undefined;
 
   return (
-    <div className="pointer-events-none flex min-h-screen flex-col justify-between px-4 pt-20 pb-6 sm:px-6">
+    <div className="pointer-events-none flex min-h-screen flex-col justify-between px-4 pt-20 pb-20 sm:px-6">
       <div className="mx-auto flex w-full max-w-7xl flex-col justify-between gap-4 lg:flex-row lg:items-start">
         {/* Left Title + Region Filter + Searchable Pin Index */}
         <section className="pointer-events-auto w-full max-w-md rounded-2xl border border-[#d9cfc0] bg-[#fbf9f5]/88 p-5 backdrop-blur-md">
@@ -62,7 +69,7 @@ export function TerroirGlobeView({
             <p className="font-mono text-[11px] uppercase tracking-widest text-[#9e4b2b]">
               3D Terroir Globe
             </p>
-            <span className="rounded-full bg-[#ede6da] px-2.5 py-0.5 font-mono text-[10px] font-medium text-[#5a5046]">
+            <span className="rounded-full bg-[#ede6da] px-2.5 py-0.5 font-mono text-[10px] font-medium text-[#5a5046] tabular-nums">
               {locale === "id"
                 ? `${totalCountries} Negara · ${TERROIRS.length} Terroir`
                 : `${totalCountries} Countries · ${TERROIRS.length} Terroirs`}
@@ -183,6 +190,80 @@ export function TerroirGlobeView({
           />
         )}
       </div>
+
+      {/* Bottom 3D Globe Layer & Orbit Toolbar (slim single-row floating dock across desktop & mobile) */}
+      {renderTier !== "lite-2d" && (
+        <div className="pointer-events-auto fixed bottom-3 left-1/2 z-20 flex max-w-[calc(100vw-1rem)] -translate-x-1/2 flex-nowrap items-center gap-1 overflow-x-auto whitespace-nowrap rounded-full border border-[#d9cfc0] bg-[#fbf9f5]/94 p-1 shadow-md backdrop-blur-md sm:bottom-4 sm:gap-1.5 sm:p-1.5">
+          <button
+            type="button"
+            onClick={() => setGlobeAutoRotate(!globeAutoRotate)}
+            disabled={reducedMotion}
+            aria-pressed={globeAutoRotate && !reducedMotion}
+            data-testid="globe-toggle-orbit"
+            className={`inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-full px-2.5 text-[11px] font-medium transition-[background-color,color,transform] duration-150 ease-out active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9e4b2b] disabled:cursor-not-allowed disabled:opacity-45 sm:px-3.5 sm:text-xs ${
+              globeAutoRotate && !reducedMotion
+                ? "bg-[#1c1815] text-[#fbf9f5]"
+                : "text-[#5a5046] hover:bg-[#ede6da]"
+            }`}
+          >
+            <span
+              className={`h-1.5 w-1.5 rounded-full ${
+                globeAutoRotate && !reducedMotion ? "bg-[#e2a35b]" : "bg-[#9e9183]"
+              }`}
+              aria-hidden="true"
+            />
+            <span>{locale === "id" ? "Orbit" : "Auto-Orbit"}</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => setGlobeShowArcs(!globeShowArcs)}
+            aria-pressed={globeShowArcs}
+            data-testid="globe-toggle-arcs"
+            className={`inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-full px-2.5 text-[11px] font-medium transition-[background-color,color,transform] duration-150 ease-out active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9e4b2b] sm:px-3.5 sm:text-xs ${
+              globeShowArcs
+                ? "bg-[#9e4b2b] text-[#fbf9f5]"
+                : "text-[#5a5046] hover:bg-[#ede6da]"
+            }`}
+          >
+            <span>{locale === "id" ? "Busur" : "Origin Arcs"}</span>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => setGlobeShowClouds(!globeShowClouds)}
+            aria-pressed={globeShowClouds}
+            data-testid="globe-toggle-clouds"
+            className={`inline-flex min-h-10 shrink-0 items-center gap-1.5 rounded-full px-2.5 text-[11px] font-medium transition-[background-color,color,transform] duration-150 ease-out active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9e4b2b] sm:px-3.5 sm:text-xs ${
+              globeShowClouds
+                ? "bg-[#2c5b46] text-[#fbf9f5]"
+                : "text-[#5a5046] hover:bg-[#ede6da]"
+            }`}
+          >
+            <span>{locale === "id" ? "Angin" : "Trade Winds"}</span>
+          </button>
+
+          {activeTerroir && (
+            <button
+              type="button"
+              onClick={() => setTerroirId(null)}
+              data-testid="globe-reset-overview"
+              className="inline-flex min-h-10 shrink-0 items-center gap-1 rounded-full border border-[#d9cfc0] bg-[#f5f0e6] px-2.5 text-[11px] font-medium text-[#1c1815] transition-[background-color,transform] duration-150 ease-out hover:bg-[#ede6da] active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9e4b2b] sm:px-3.5 sm:text-xs"
+            >
+              <span>{locale === "id" ? "Reset" : "Reset View"}</span>
+            </button>
+          )}
+        </div>
+      )}
+
+      {/* Polite screen-reader announcement on terroir focus */}
+      <span className="sr-only" role="status" aria-live="polite" aria-atomic="true">
+        {activeTerroir
+          ? locale === "id"
+            ? `Terroir dipilih: ${activeTerroir.regionName.id}, ${activeTerroir.countryName.id}`
+            : `Selected terroir: ${activeTerroir.regionName.en}, ${activeTerroir.countryName.en}`
+          : ""}
+      </span>
     </div>
   );
 }

@@ -1,14 +1,20 @@
 "use client";
 
-import { useMemo, useRef } from "react";
+import { useEffect, useMemo, useRef } from "react";
 import { useFrame } from "@react-three/fiber";
 import * as THREE from "three";
 import { easing } from "maath";
 import { getProcessById, PROCESSES } from "@/data/catalog";
 import { interpolateProcessStage } from "@/domain/stageInterpolation";
+import {
+  createOrganicTextures,
+  disposeOrganicTextures,
+} from "@/scene/geometry/coffeeAnatomy";
 import { useStageStore } from "@/store/stageStore";
 
 const CRYSTAL_COUNT = 22;
+const COLD_MIST_COUNT = 20;
+const VAPOR_WISP_COUNT = 24;
 
 const thermalShimmerVertexShader = /* glsl */ `
   varying vec2 vUv;
@@ -53,15 +59,39 @@ export function ThermalFieldModule() {
   const coldRingOuterMatRef = useRef<THREE.MeshStandardMaterial>(null);
   const crystalsRef = useRef<THREE.InstancedMesh>(null);
   const crystalMatRef = useRef<THREE.MeshPhysicalMaterial>(null);
+  const coldMistRef = useRef<THREE.InstancedMesh>(null);
+  const coldMistMatRef = useRef<THREE.MeshBasicMaterial>(null);
 
   const warmGroupRef = useRef<THREE.Group>(null);
   const warmRingInnerMatRef = useRef<THREE.MeshStandardMaterial>(null);
   const warmRingOuterMatRef = useRef<THREE.MeshStandardMaterial>(null);
 
-  // Raised African Drying Bed (shown during open-air drying stages 4-5)
+  // Raised African Drying Bed + Solar Beams + Rising Moisture Vapor Wisps (Stages 4-5)
   const dryingBedGroupRef = useRef<THREE.Group>(null);
   const dryingFrameMatRef = useRef<THREE.MeshStandardMaterial>(null);
+  const dryingTimberMat = useMemo(
+    () =>
+      new THREE.MeshStandardMaterial({
+        color: "#785733",
+        roughness: 0.86,
+        transparent: true,
+        opacity: 0,
+        depthWrite: false,
+      }),
+    [],
+  );
   const dryingMeshMatRef = useRef<THREE.MeshStandardMaterial>(null);
+  const sunBeamMatRef = useRef<THREE.MeshBasicMaterial>(null);
+  const vaporWispsRef = useRef<THREE.InstancedMesh>(null);
+  const vaporWispMatRef = useRef<THREE.MeshBasicMaterial>(null);
+
+  const textures = useMemo(() => createOrganicTextures(), []);
+  useEffect(() => {
+    return () => {
+      dryingTimberMat.dispose();
+      disposeOrganicTextures(textures);
+    };
+  }, [dryingTimberMat, textures]);
 
   const shimmerUniforms = useMemo(
     () => ({
@@ -147,6 +177,24 @@ export function ThermalFieldModule() {
           crystalsRef.current.setMatrixAt(i, dummy.matrix);
         }
         crystalsRef.current.instanceMatrix.needsUpdate = true;
+
+        // Sinking dense cold-air mist droplets (cryogenic convection)
+        if (coldMistRef.current && coldMistMatRef.current) {
+          easing.damp(coldMistMatRef.current, "opacity", targetColdOpacity * 0.42, 0.18, dt);
+          for (let i = 0; i < COLD_MIST_COUNT; i += 1) {
+            const p = ((i / COLD_MIST_COUNT) + (reducedMotion ? 0 : t * 0.24)) % 1;
+            const theta = i * 2.1 + (reducedMotion ? 0 : t * 0.12);
+            const r = 1.25 + ((i * 29) % 100) * 0.004;
+            const y = 0.9 - p * 1.95; // sinks downward physically
+            const s = (0.028 + ((i * 13) % 100) * 0.0004) * Math.sin(p * Math.PI);
+            dummy.position.set(Math.cos(theta) * r, y, Math.sin(theta) * r);
+            dummy.rotation.set(0, 0, 0);
+            dummy.scale.setScalar(Math.max(0.001, s));
+            dummy.updateMatrix();
+            coldMistRef.current.setMatrixAt(i, dummy.matrix);
+          }
+          coldMistRef.current.instanceMatrix.needsUpdate = true;
+        }
       }
     }
 
@@ -179,15 +227,62 @@ export function ThermalFieldModule() {
         warmRingInnerMatRef.current.opacity > 0.01;
     }
 
-    // 3. Raised Bamboo/Mesh Drying Bed (Open-Air Solar Drying Stages 4-5)
+    // 3. Raised Bamboo/Mesh Drying Bed, Solar Rays & Rising Moisture Evaporation Wisps (Stages 4-5)
     if (
       dryingBedGroupRef.current &&
       dryingFrameMatRef.current &&
       dryingMeshMatRef.current
     ) {
-      easing.damp(dryingFrameMatRef.current, "opacity", isOpenAirDrying ? 0.78 : 0, 0.18, dt);
-      easing.damp(dryingMeshMatRef.current, "opacity", isOpenAirDrying ? 0.38 : 0, 0.18, dt);
-      dryingBedGroupRef.current.visible = dryingFrameMatRef.current.opacity > 0.015;
+      easing.damp(dryingFrameMatRef.current, "opacity", isOpenAirDrying ? 0.86 : 0, 0.18, dt);
+      easing.damp(dryingTimberMat, "opacity", isOpenAirDrying ? 0.78 : 0, 0.18, dt);
+      easing.damp(dryingMeshMatRef.current, "opacity", isOpenAirDrying ? 0.68 : 0, 0.18, dt);
+      const bedVisible = dryingFrameMatRef.current.opacity > 0.015;
+      dryingBedGroupRef.current.visible = bedVisible;
+
+      const isActiveSolarDry = isOpenAirDrying && activeStage.index === 4;
+      if (sunBeamMatRef.current) {
+        const beamPulse = reducedMotion ? 1 : 0.88 + Math.sin(t * 0.9) * 0.12;
+        easing.damp(
+          sunBeamMatRef.current,
+          "opacity",
+          isActiveSolarDry ? 0.11 * beamPulse : isOpenAirDrying ? 0.04 : 0,
+          0.22,
+          dt,
+        );
+      }
+
+      if (vaporWispsRef.current && vaporWispMatRef.current) {
+        const evaporationStrength = isActiveSolarDry
+          ? THREE.MathUtils.clamp((interp.moisturePct - 10) / 38, 0.2, 0.55)
+          : 0;
+        easing.damp(vaporWispMatRef.current, "opacity", evaporationStrength, 0.2, dt);
+        const showVapor = vaporWispMatRef.current.opacity > 0.015;
+        vaporWispsRef.current.visible = showVapor;
+        if (showVapor) {
+          for (let i = 0; i < VAPOR_WISP_COUNT; i += 1) {
+            const p = ((i / VAPOR_WISP_COUNT) + (reducedMotion ? 0 : t * 0.26)) % 1;
+            const angle = i * 2.3999 + (reducedMotion ? 0 : t * 0.18);
+            const r = 0.22 + ((i * 37) % 100) * 0.0082;
+            const sway = reducedMotion ? 0 : Math.sin(t * 1.9 + i) * 0.06;
+            const y = 0.25 + p * 2.15;
+            const envelope = Math.sin(p * Math.PI);
+            dummy.position.set(
+              Math.cos(angle) * r + sway,
+              y,
+              Math.sin(angle) * r,
+            );
+            dummy.rotation.set(0, angle, sway * 1.8);
+            dummy.scale.set(
+              0.014 * envelope,
+              (0.16 + p * 0.14) * envelope,
+              0.014 * envelope,
+            );
+            dummy.updateMatrix();
+            vaporWispsRef.current.setMatrixAt(i, dummy.matrix);
+          }
+          vaporWispsRef.current.instanceMatrix.needsUpdate = true;
+        }
+      }
     }
   });
 
@@ -236,6 +331,20 @@ export function ThermalFieldModule() {
             depthWrite={false}
           />
         </instancedMesh>
+        {/* Sinking Dense Cold-Air Condensation Mist */}
+        <instancedMesh
+          ref={coldMistRef}
+          args={[undefined, undefined, COLD_MIST_COUNT]}
+        >
+          <sphereGeometry args={[1, 8, 8]} />
+          <meshBasicMaterial
+            ref={coldMistMatRef}
+            color="#dff3fc"
+            transparent
+            opacity={0}
+            depthWrite={false}
+          />
+        </instancedMesh>
       </group>
 
       {/* Warm Thermal Shimmer Field (Warm Fermentation) */}
@@ -279,11 +388,14 @@ export function ThermalFieldModule() {
 
       {/* Raised African Solar Drying Bed (Natural, Honey & Parchment Drying Stages 4-5) */}
       <group ref={dryingBedGroupRef} position={[0, -1.16, 0]} visible={false}>
+        {/* Bamboo / Timber Rim Frame */}
         <mesh rotation={[Math.PI / 2, 0, 0]}>
-          <torusGeometry args={[1.48, 0.042, 10, 44]} />
+          <torusGeometry args={[1.5, 0.048, 12, 48]} />
           <meshStandardMaterial
             ref={dryingFrameMatRef}
-            color="#9e7a4f"
+            color="#8e6a41"
+            bumpMap={textures.woodBump}
+            bumpScale={0.02}
             roughness={0.82}
             metalness={0.04}
             transparent
@@ -291,18 +403,72 @@ export function ThermalFieldModule() {
             depthWrite={false}
           />
         </mesh>
+        {/* Woven Shade-Mesh Drying Screen */}
         <mesh rotation={[-Math.PI / 2, 0, 0]}>
-          <circleGeometry args={[1.46, 24]} />
+          <circleGeometry args={[1.47, 40]} />
           <meshStandardMaterial
             ref={dryingMeshMatRef}
-            color="#c2a475"
+            color="#c4a678"
+            bumpMap={textures.wovenMeshBump}
+            bumpScale={0.032}
             roughness={0.88}
-            wireframe
+            transparent
+            opacity={0}
+            depthWrite={false}
+            side={THREE.DoubleSide}
+          />
+        </mesh>
+        {/* Cross-Support Timber Slats Underneath the Mesh */}
+        {[0, Math.PI / 2].map((rotY) => (
+          <mesh
+            key={rotY}
+            position={[0, -0.045, 0]}
+            rotation={[0, rotY, 0]}
+            material={dryingTimberMat}
+          >
+            <boxGeometry args={[2.86, 0.04, 0.06]} />
+          </mesh>
+        ))}
+        {/* 4 Angled Timber Table Legs */}
+        {[0, 1, 2, 3].map((idx) => {
+          const theta = (idx / 4) * Math.PI * 2 + Math.PI / 4;
+          return (
+            <mesh
+              key={`leg-${idx}`}
+              position={[Math.cos(theta) * 1.24, -0.44, Math.sin(theta) * 1.24]}
+              material={dryingTimberMat}
+            >
+              <cylinderGeometry args={[0.036, 0.028, 0.84, 8]} />
+            </mesh>
+          );
+        })}
+        {/* Soft Angled Golden Volumetric Sunbeam Shaft */}
+        <mesh position={[0.35, 1.85, 0.18]} rotation={[0.08, 0, -0.22]}>
+          <cylinderGeometry args={[0.68, 1.48, 3.3, 24, 1, true]} />
+          <meshBasicMaterial
+            ref={sunBeamMatRef}
+            color="#f6d896"
+            transparent
+            opacity={0}
+            depthWrite={false}
+            side={THREE.DoubleSide}
+          />
+        </mesh>
+        {/* Rising Moisture Evaporation Wisps */}
+        <instancedMesh
+          ref={vaporWispsRef}
+          args={[undefined, undefined, VAPOR_WISP_COUNT]}
+          visible={false}
+        >
+          <cylinderGeometry args={[0.4, 1.0, 1, 6]} />
+          <meshBasicMaterial
+            ref={vaporWispMatRef}
+            color="#f8f2e4"
             transparent
             opacity={0}
             depthWrite={false}
           />
-        </mesh>
+        </instancedMesh>
       </group>
     </group>
   );
