@@ -1,5 +1,10 @@
 import { z } from "zod";
-import type { CoffeeProcess, GlossaryEntry, MicroTerroir } from "./types";
+import type {
+  CoffeeProcess,
+  GlossaryEntry,
+  MicroTerroir,
+  VarietiesAtlasData,
+} from "./types";
 
 const nonEmptyText = z.string().trim().min(1, "Text must not be empty");
 
@@ -188,6 +193,162 @@ export const GlossaryEntrySchema = z.object({
   labNote: BilingualTextSchema,
 });
 
+const CoffeeSpeciesIdSchema = z.enum([
+  "coffea-arabica",
+  "coffea-canephora",
+  "coffea-eugenioides",
+  "coffea-racemosa",
+]);
+
+const ResilienceLevelSchema = z.enum(["low", "moderate", "high", "very-high"]);
+
+const positiveVec3Tuple = z.tuple([
+  z.number().positive(),
+  z.number().positive(),
+  z.number().positive(),
+]);
+
+const hexColorSchema = z
+  .string()
+  .regex(/^#[0-9a-fA-F]{6}$/, "Valid 6-digit hex color required");
+
+export const PeerReviewedCitationSchema = z
+  .object({
+    id: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, "Invalid citation slug"),
+    sourceType: z.enum(["peer-reviewed-journal", "dna-field-monograph"]),
+    authors: nonEmptyText,
+    year: z.number().int().min(1950).max(2030),
+    title: nonEmptyText,
+    journal: nonEmptyText,
+    doi: z
+      .string()
+      .regex(/^10\.\d{4,9}\/[-._;()/:A-Za-z0-9]+$/, "Valid DOI required")
+      .optional(),
+    url: z.string().url().startsWith("https://"),
+    keyFinding: BilingualTextSchema,
+  })
+  .refine(
+    (c) =>
+      c.sourceType !== "peer-reviewed-journal" ||
+      (Boolean(c.doi) && c.url === `https://doi.org/${c.doi}`),
+    {
+      message:
+        "peer-reviewed-journal citations must provide a valid DOI matching https://doi.org/<doi>",
+      path: ["doi"],
+    },
+  );
+
+export const SpeciesMorphology3DSchema = z.object({
+  beanScale: positiveVec3Tuple,
+  cherryScale: positiveVec3Tuple,
+  leafScale: positiveVec3Tuple,
+  beanColorHex: hexColorSchema,
+  cherryColorHex: hexColorSchema,
+  leafColorHex: hexColorSchema,
+  beanLengthMm: rangeTuple,
+  leafLengthCm: rangeTuple,
+});
+
+export const CoffeeSpeciesProfileSchema = z.object({
+  id: CoffeeSpeciesIdSchema,
+  scientificName: nonEmptyText,
+  commonName: BilingualTextSchema,
+  clade: BilingualTextSchema,
+  ploidy: nonEmptyText,
+  chromosomes: nonEmptyText,
+  reproductiveSystem: BilingualTextSchema,
+  nativeRange: BilingualTextSchema,
+  elevationMasl: rangeTuple,
+  caffeinePctDmb: rangeTuple,
+  caffeineLiteratureNote: BilingualTextSchema,
+  floweringToHarvestWeeks: rangeTuple,
+  explorerSummary: BilingualTextSchema,
+  labGenomicsNote: BilingualTextSchema,
+  cupProfile: BilingualTextSchema,
+  climateResilienceNote: BilingualTextSchema,
+  sensoryProfile: SensoryVectorSchema,
+  morphology3D: SpeciesMorphology3DSchema,
+  accentHex: hexColorSchema,
+  parentSpeciesIds: z.tuple([CoffeeSpeciesIdSchema, CoffeeSpeciesIdSchema]).optional(),
+  maternalParentId: CoffeeSpeciesIdSchema.optional(),
+  hybridizationAgeKya: rangeTuple.optional(),
+  relatedTerroirIds: z.array(nonEmptyText),
+  citationIds: z.array(nonEmptyText).min(1),
+});
+
+export const VarietyNodeSchema = z
+  .object({
+    id: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/, "Invalid node slug"),
+    speciesId: CoffeeSpeciesIdSchema,
+    parentId: z.string().nullable(),
+    secondaryParentId: z.string().nullable().optional(),
+    kind: z.enum([
+      "species",
+      "genetic-group",
+      "lineage",
+      "cultivar",
+      "interspecific-hybrid",
+    ]),
+    isControversial: z.boolean().optional(),
+    controversyNote: BilingualTextSchema.optional(),
+    name: BilingualTextSchema,
+    scientificLabel: nonEmptyText,
+    originRegion: BilingualTextSchema,
+    notableTraits: BilingualTextSchema,
+    labGeneticNote: BilingualTextSchema,
+    rustResistance: ResilienceLevelSchema,
+    droughtTolerance: ResilienceLevelSchema,
+    relatedTerroirIds: z.array(nonEmptyText),
+    citationIds: z.array(nonEmptyText).min(1),
+  })
+  .refine((n) => !n.isControversial || Boolean(n.controversyNote), {
+    message: "Controversial nodes must explain the dispute in controversyNote",
+    path: ["controversyNote"],
+  });
+
+export const VarietiesAtlasSchema = z
+  .object({
+    citations: z.array(PeerReviewedCitationSchema).min(4),
+    species: z.array(CoffeeSpeciesProfileSchema).length(4),
+    nodes: z.array(VarietyNodeSchema).min(4),
+  })
+  .superRefine((data, ctx) => {
+    const citationIds = new Set(data.citations.map((c) => c.id));
+    const nodeIds = new Set(data.nodes.map((n) => n.id));
+    for (const sp of data.species) {
+      for (const cid of sp.citationIds) {
+        if (!citationIds.has(cid)) {
+          ctx.addIssue({
+            code: z.ZodIssueCode.custom,
+            message: `Unknown citationId "${cid}" on species "${sp.id}"`,
+          });
+        }
+      }
+    }
+    for (const node of data.nodes) {
+      if (node.parentId !== null && !nodeIds.has(node.parentId)) {
+        ctx.addIssue({
+          code: z.ZodIssueCode.custom,
+          message: `Unknown parentId "${node.parentId}" on node "${node.id}"`,
+        });
+      }
+      if (node.secondaryParentId && !nodeIds.has(node.secondaryParentId)) {
+        ctx.addIssue({
+          code: z.ZodIssueCode.custom,
+          message: `Unknown secondaryParentId "${node.secondaryParentId}" on node "${node.id}"`,
+        });
+      }
+      for (const cid of node.citationIds) {
+        if (!citationIds.has(cid)) {
+          ctx.addIssue({
+            code: z.ZodIssueCode.custom,
+            message: `Unknown citationId "${cid}" on node "${node.id}"`,
+          });
+        }
+      }
+    }
+  });
+
 export const ProcessCatalogSchema = z.array(CoffeeProcessSchema).min(1);
 export const TerroirCatalogSchema = z.array(MicroTerroirSchema).min(1);
 export const GlossaryCatalogSchema = z.array(GlossaryEntrySchema).min(1);
@@ -202,4 +363,8 @@ export function parseTerroirCatalog(raw: unknown): MicroTerroir[] {
 
 export function parseGlossary(raw: unknown): GlossaryEntry[] {
   return GlossaryCatalogSchema.parse(raw) as GlossaryEntry[];
+}
+
+export function parseVarietiesAtlas(raw: unknown): VarietiesAtlasData {
+  return VarietiesAtlasSchema.parse(raw) as VarietiesAtlasData;
 }

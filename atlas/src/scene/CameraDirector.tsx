@@ -73,14 +73,22 @@ export function CameraDirector() {
   }, []);
 
   useFrame((_, delta) => {
-    const { scene, terroirId, stageIndex, reducedMotion } =
-      useStageStore.getState();
+    const {
+      scene,
+      terroirId,
+      stageIndex,
+      varietiesViewMode,
+      selectedSpeciesId,
+      reducedMotion,
+    } = useStageStore.getState();
     const targetKey =
       scene === "globe"
         ? `globe:${terroirId ?? "overview"}`
         : scene === "process"
           ? `process:${stageIndex}`
-          : "hero";
+          : scene === "varieties"
+            ? `varieties:${varietiesViewMode}:${varietiesViewMode === "focus" ? selectedSpeciesId : "all"}`
+            : "hero";
 
     // User always owns the camera during active pointer drag
     if (isInteractingRef.current) {
@@ -102,6 +110,9 @@ export function CameraDirector() {
       }
     } else if (scene === "process") {
       desiredPos = cameraPositionForProcessStage(stageIndex);
+    } else if (scene === "varieties") {
+      desiredPos =
+        varietiesViewMode === "compare-4" ? [0, 0.65, 7.2] : [0, 0.42, 4.65];
     }
 
     const dt = Math.min(delta, 0.05);

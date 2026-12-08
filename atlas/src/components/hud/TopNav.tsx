@@ -70,6 +70,13 @@ export function TopNav({ locale }: TopNavProps) {
               {locale === "id" ? "Proses 3D" : "3D Processes"}
             </Link>
             <Link
+              href={`/${locale}/varieties`}
+              data-testid="nav-varieties"
+              className="transition-colors hover:text-[#1c1815]"
+            >
+              {locale === "id" ? "Pohon Varietas" : "Variety Tree"}
+            </Link>
+            <Link
               href={`/${locale}/compare`}
               data-testid="nav-compare-processes"
               className="font-medium text-[#9e4b2b] transition-colors hover:text-[#1c1815]"

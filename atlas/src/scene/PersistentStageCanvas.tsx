@@ -12,6 +12,7 @@ import { CameraDirector } from "@/scene/CameraDirector";
 import { GlobeScene } from "@/scene/GlobeScene";
 import { PerfMonitor } from "@/scene/PerfMonitor";
 import { ProcessScene } from "@/scene/ProcessScene";
+import { SpeciesSpecimenScene } from "@/scene/SpeciesSpecimenScene";
 
 export function isWebGLAvailable(): boolean {
   if (typeof window === "undefined" || typeof document === "undefined") {
@@ -190,11 +191,12 @@ export function PersistentStageCanvas() {
         <SceneLighting />
         <ProcessScene />
         <GlobeScene />
+        <SpeciesSpecimenScene />
         <OrbitControls
           enablePan={false}
           enableZoom
           minDistance={2.8}
-          maxDistance={7.5}
+          maxDistance={8.4}
           enableDamping
           dampingFactor={0.08}
         />

@@ -1,6 +1,7 @@
 import { create } from "zustand";
 import type {
   ActiveScene,
+  CoffeeSpeciesId,
   DepthMode,
   MacroRegion,
   RenderTier,
@@ -18,6 +19,9 @@ export interface StageState {
   globeAutoRotate: boolean;
   globeShowArcs: boolean;
   globeShowClouds: boolean;
+  selectedSpeciesId: CoffeeSpeciesId;
+  selectedVarietyNodeId: string;
+  varietiesViewMode: "focus" | "compare-4";
   depthMode: DepthMode;
   reducedMotion: boolean;
   renderTier: RenderTier;
@@ -32,6 +36,9 @@ export interface StageState {
   setGlobeAutoRotate: (autoRotate: boolean) => void;
   setGlobeShowArcs: (showArcs: boolean) => void;
   setGlobeShowClouds: (showClouds: boolean) => void;
+  setSelectedSpeciesId: (speciesId: CoffeeSpeciesId) => void;
+  setSelectedVarietyNodeId: (nodeId: string, speciesId?: CoffeeSpeciesId) => void;
+  setVarietiesViewMode: (mode: "focus" | "compare-4") => void;
   setDepthMode: (mode: DepthMode) => void;
   toggleDepthMode: () => void;
   setReducedMotion: (reduced: boolean) => void;
@@ -60,6 +67,9 @@ export const useStageStore = create<StageState>((set) => ({
   globeAutoRotate: true,
   globeShowArcs: true,
   globeShowClouds: true,
+  selectedSpeciesId: "coffea-arabica",
+  selectedVarietyNodeId: "sp-arabica",
+  varietiesViewMode: "compare-4",
   depthMode: "explorer",
   reducedMotion: false,
   renderTier: "3d-high",
@@ -100,6 +110,13 @@ export const useStageStore = create<StageState>((set) => ({
   setGlobeAutoRotate: (globeAutoRotate) => set({ globeAutoRotate }),
   setGlobeShowArcs: (globeShowArcs) => set({ globeShowArcs }),
   setGlobeShowClouds: (globeShowClouds) => set({ globeShowClouds }),
+  setSelectedSpeciesId: (selectedSpeciesId) => set({ selectedSpeciesId }),
+  setSelectedVarietyNodeId: (selectedVarietyNodeId, speciesId) =>
+    set((state) => ({
+      selectedVarietyNodeId,
+      selectedSpeciesId: speciesId ?? state.selectedSpeciesId,
+    })),
+  setVarietiesViewMode: (varietiesViewMode) => set({ varietiesViewMode }),
   // Deliberately preserves stageProgress & stageIndex (US-3 invariant)
   setDepthMode: (depthMode) => set({ depthMode }),
   toggleDepthMode: () =>

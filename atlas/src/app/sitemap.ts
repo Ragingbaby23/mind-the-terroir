@@ -26,6 +26,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
         priority: 0.9,
       },
       {
+        url: `${BASE_URL}/${locale}/varieties`,
+        lastModified: now,
+        changeFrequency: "weekly",
+        priority: 0.9,
+      },
+      {
         url: `${BASE_URL}/${locale}/compare`,
         lastModified: now,
         changeFrequency: "weekly",
