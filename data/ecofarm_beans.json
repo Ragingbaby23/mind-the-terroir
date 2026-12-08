@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-07T09:30:13",
+  "updated_at": "2026-12-08T11:41:52",
   "seller": "Nanjing Eco Farm Trading Co., Ltd. (南京意可坊进出口贸易有限公司)",
   "note": "Green beans per pack (bukan per lb) — harga Taobao apa adanya, CNY",
   "sources": [
@@ -129,6 +129,21 @@
    "url_verified": false
   },
   {
+   "lot": "2025巴西 圣克拉拉庄园 AC1152/25 黄卡杜艾 日晒 16UP",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Brazil",
+   "process": "Catuai · Natural",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥120 / pack",
+   "price_cny": 120.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/TWFreUM0RmU5UFV6WmJyUkNuMjlzUT09.htm",
+   "url_verified": false
+  },
+  {
    "lot": "2026空运 埃塞 古伎 无极 74110&74112 水洗 G1",
    "roaster": "Ecofarm 意可坊",
    "origin": "Ethiopia",
@@ -219,6 +234,21 @@
    "url_verified": false
   },
   {
+   "lot": "2025巴西Cocarive竞拍公平贸易组第一名丘麓庄园黄卡杜艾日晒",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Brazil",
+   "process": "Catuai · Natural",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥370 / pack",
+   "price_cny": 370.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/cDZ3RXNvREkxSlRNQmNBQXpFREZQQT09.htm",
+   "url_verified": false
+  },
+  {
    "lot": "2026空运埃塞西达摩星彩甄选74110&74158控温厌氧发酵日晒 G1",
    "roaster": "Ecofarm 意可坊",
    "origin": "Ethiopia",
@@ -294,21 +324,6 @@
    "url_verified": false
   },
   {
-   "lot": "2026中国 云南 花酿 卡蒂姆 日晒 2026",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "China",
-   "process": "Catimor · Natural",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥100 / pack",
-   "price_cny": 100.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/eTRYZU56VHY2RWV3UGpmY2JBVmlKdz09.htm",
-   "url_verified": false
-  },
-  {
    "lot": "2026肯尼亚 马赛 SL28&SL34&鲁伊鲁 11&巴蒂安 水洗 ABC",
    "roaster": "Ecofarm 意可坊",
    "origin": "Kenya",
@@ -351,6 +366,21 @@
    "price_cny": 150.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/cU5qc0VIc1o4MFdTcDFJSjNXSUFnQT09.htm",
+   "url_verified": false
+  },
+  {
+   "lot": "2026空运 埃塞俄比亚 西达摩 埃托 伯纳 74158 蜜处理 G1",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Ethiopia",
+   "process": "74158 · Honey",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥250 / pack",
+   "price_cny": 250.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/RXBkVU5tMnFpL0dVWjk3dGNjUGZYQT09.htm",
    "url_verified": false
   },
   {
@@ -684,21 +714,6 @@
    "url_verified": false
   },
   {
-   "lot": "2026 洪都拉斯 甜橙庄园 黄卡杜艾 日晒 SHG",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Honduras",
-   "process": "Catuai · Natural",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥175 / pack",
-   "price_cny": 175.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/bHF3QnQ5RDljaDB2WlZESStQWnh3UT09.htm",
-   "url_verified": false
-  },
-  {
    "lot": "2026 洪都拉斯 花园庄园 Ihcafe 90 日晒 SHG",
    "roaster": "Ecofarm 意可坊",
    "origin": "Honduras",
@@ -729,21 +744,6 @@
    "url_verified": false
   },
   {
-   "lot": "2026空运尼加拉瓜布宜诺斯艾利斯庄园马拉卡杜拉水洗 SHG",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Nicaragua",
-   "process": "Caturra · Washed",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥245 / pack",
-   "price_cny": 245.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/NzlDWDZRKy9yNHliRTBheXhQSVFiUT09.htm",
-   "url_verified": false
-  },
-  {
    "lot": "2026空运哥伦比亚希望庄园 单一甄选 MC4597尖身波旁日晒",
    "roaster": "Ecofarm 意可坊",
    "origin": "Colombia",
@@ -759,7 +759,7 @@
    "url_verified": false
   },
   {
-   "lot": "2026空运\u0000哥伦比亚希望庄园单一系列 晴天 MC4600瑰夏水洗",
+   "lot": "2026空运哥伦比亚希望庄园\u0000\u0000单一系列 晴天 MC4600瑰夏水洗",
    "roaster": "Ecofarm 意可坊",
    "origin": "Colombia",
    "process": "Geisha · Washed",
