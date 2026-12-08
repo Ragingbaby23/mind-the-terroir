@@ -64,6 +64,13 @@ export function HeroOverlay({ locale }: HeroOverlayProps) {
                 : "Explore 3D Coffee Processes"}
             </Link>
             <Link
+              href={`/${locale}/varieties`}
+              data-testid="cta-variety-tree"
+              className="inline-flex min-h-11 items-center rounded-xl border border-[#2c5b46]/40 bg-[#e6f1eb]/85 px-5 text-sm font-medium text-[#2c5b46] transition-colors hover:bg-[#2c5b46] hover:text-[#fbf9f5]"
+            >
+              {locale === "id" ? "Pohon Varietas" : "Variety Tree"}
+            </Link>
+            <Link
               href={`/${locale}/compare`}
               data-testid="cta-compare-processes"
               className="inline-flex min-h-11 items-center rounded-xl border border-[#9e4b2b]/40 bg-[#f9ece7]/85 px-5 text-sm font-medium text-[#9e4b2b] transition-colors hover:bg-[#9e4b2b] hover:text-[#fbf9f5]"
@@ -87,9 +94,10 @@ export function HeroOverlay({ locale }: HeroOverlayProps) {
                   <div className="font-semibold text-[#1c1815]">
                     {t.regionName[locale]}
                   </div>
-                  <div className="mt-0.5 font-mono text-[11px] text-[#9e4b2b]">
+                  <div className="mt-0.5 font-mono text-[11px] text-[#9e4b2b] tabular-nums">
                     {t.elevationMasl[0]}–{t.elevationMasl[1]} masl &middot;{" "}
-                    {t.coordinates.lat.toFixed(1)}°N
+                    {Math.abs(t.coordinates.lat).toFixed(1)}°
+                    {t.coordinates.lat >= 0 ? "N" : "S"}
                   </div>
                   <p className="mt-1.5 leading-snug text-[#5a5046]">
                     {depthMode === "lab" && t.labMicrobiotaNote

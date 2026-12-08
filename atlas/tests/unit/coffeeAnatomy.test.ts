@@ -1,10 +1,13 @@
 import { describe, expect, it } from "vitest";
 import {
+  computeDehydrationScale,
   createBarrelLatheGeometry,
   createCherryHalfGeometry,
   createCherryStemGeometry,
   createCoffeeBeanGeometry,
+  createCoffeeLeafGeometry,
   createParchmentHalfGeometry,
+  createSilverskinVeilGeometry,
 } from "@/scene/geometry/coffeeAnatomy";
 
 describe("coffeeAnatomy procedural geometries", () => {
@@ -46,12 +49,14 @@ describe("coffeeAnatomy procedural geometries", () => {
     geo.dispose();
   });
 
-  it("builds valid parchment, cherry halves, stem, and curved oak barrel geometries", () => {
+  it("builds valid parchment, silverskin veil, cherry halves, stem, Arabica leaf, and oak barrel geometries", () => {
     const geos = [
       createParchmentHalfGeometry(),
+      createSilverskinVeilGeometry(),
       createCherryHalfGeometry("left"),
       createCherryHalfGeometry("right"),
       createCherryStemGeometry(),
+      createCoffeeLeafGeometry(),
       createBarrelLatheGeometry(),
     ];
 
@@ -65,5 +70,18 @@ describe("coffeeAnatomy procedural geometries", () => {
       }
       g.dispose();
     }
+  });
+
+  it("computes monotonic botanical dehydration shrinkage from fresh cherry to dry export green bean", () => {
+    const fresh = computeDehydrationScale(65);
+    const washedMid = computeDehydrationScale(38);
+    const dried = computeDehydrationScale(11);
+    const extremeLow = computeDehydrationScale(5);
+
+    expect(fresh).toBeCloseTo(1.0, 4);
+    expect(dried).toBeCloseTo(0.88, 4);
+    expect(fresh).toBeGreaterThan(washedMid);
+    expect(washedMid).toBeGreaterThan(dried);
+    expect(extremeLow).toBeCloseTo(0.88, 4);
   });
 });

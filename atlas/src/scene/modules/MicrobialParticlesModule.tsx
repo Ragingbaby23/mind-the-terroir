@@ -11,11 +11,17 @@ import {
   createOrganicTextures,
   disposeOrganicTextures,
 } from "@/scene/geometry/coffeeAnatomy";
+import {
+  createLiquidSurfaceUniforms,
+  liquidSurfaceFragmentShader,
+  liquidSurfaceVertexShader,
+} from "@/scene/shaders/liquidSurfaceShader";
 import { useStageStore } from "@/store/stageStore";
 
 const MICROBE_COUNT = 108;
 const CELL_COUNT = 32;
-const HYPHAE_COUNT = 10;
+const HYPHAE_COUNT = 12;
+const ESTER_COUNT = 26;
 
 interface MicrobeStyle {
   color: string;
@@ -125,7 +131,11 @@ export function MicrobialParticlesModule() {
   const lacticRodsRef = useRef<THREE.InstancedMesh>(null);
   const lacticMatRef = useRef<THREE.MeshStandardMaterial>(null);
   const yeastCellsRef = useRef<THREE.InstancedMesh>(null);
+  const yeastBudsRef = useRef<THREE.InstancedMesh>(null);
   const yeastMatRef = useRef<THREE.MeshPhysicalMaterial>(null);
+  const yeastBudMatRef = useRef<THREE.MeshPhysicalMaterial>(null);
+  const wildEstersRef = useRef<THREE.InstancedMesh>(null);
+  const wildEsterMatRef = useRef<THREE.MeshPhysicalMaterial>(null);
   const hyphaeGroupRef = useRef<THREE.Group>(null);
   const hyphaeMaterial = useMemo(
     () =>
@@ -138,42 +148,57 @@ export function MicrobialParticlesModule() {
       }),
     [],
   );
+  const sporeMaterial = useMemo(
+    () =>
+      new THREE.MeshStandardMaterial({
+        color: "#f2e7c9",
+        roughness: 0.48,
+        transparent: true,
+        opacity: 0,
+        depthWrite: false,
+      }),
+    [],
+  );
 
-  // Liquid medium bath + translucent surface meniscus disc
+  // Liquid medium bath + animated GLSL capillary-ripple meniscus surface
   const liquidGroupRef = useRef<THREE.Group>(null);
   const liquidMatRef = useRef<THREE.MeshStandardMaterial>(null);
   const meniscusMatRef = useRef<THREE.MeshStandardMaterial>(null);
-  const surfaceMatRef = useRef<THREE.MeshPhysicalMaterial>(null);
+  const liquidSurfaceUniforms = useMemo(() => createLiquidSurfaceUniforms(), []);
 
   const textures = useMemo(() => createOrganicTextures(), []);
 
-  // Procedural filamentous Koji mycelium hyphae strands hugging the bean/parchment
-  const hyphaeGeometries = useMemo(() => {
+  // Procedural filamentous Koji mycelium hyphae strands & apical conidia spore tips
+  const { hyphaeGeometries, sporePositions } = useMemo(() => {
     const geos: THREE.TubeGeometry[] = [];
+    const tips: Array<[number, number, number]> = [];
     for (let i = 0; i < HYPHAE_COUNT; i += 1) {
       const baseAngle = (i / HYPHAE_COUNT) * Math.PI * 2;
       const pts: THREE.Vector3[] = [];
       for (let s = 0; s <= 7; s += 1) {
         const u = s / 7;
-        const y = -0.82 + u * 1.64;
-        const twist = baseAngle + u * 1.7 + Math.sin(u * Math.PI * 2 + i) * 0.35;
+        const y = -0.84 + u * 1.68;
+        const twist = baseAngle + u * 1.85 + Math.sin(u * Math.PI * 2 + i) * 0.36;
         const radialProfile = Math.sin(u * Math.PI * 0.85 + 0.22);
-        const r = 0.72 + radialProfile * 0.34;
+        const r = 0.72 + radialProfile * 0.35;
         pts.push(new THREE.Vector3(Math.cos(twist) * r, y, Math.sin(twist) * r));
       }
       const curve = new THREE.CatmullRomCurve3(pts);
-      geos.push(new THREE.TubeGeometry(curve, 24, 0.014, 6, false));
+      geos.push(new THREE.TubeGeometry(curve, 24, 0.013, 6, false));
+      const tip = pts[pts.length - 1];
+      tips.push([tip.x, tip.y, tip.z]);
     }
-    return geos;
+    return { hyphaeGeometries: geos, sporePositions: tips };
   }, []);
 
   useEffect(() => {
     return () => {
       hyphaeGeometries.forEach((g) => g.dispose());
       hyphaeMaterial.dispose();
+      sporeMaterial.dispose();
       disposeOrganicTextures(textures);
     };
-  }, [hyphaeGeometries, hyphaeMaterial, textures]);
+  }, [hyphaeGeometries, hyphaeMaterial, sporeMaterial, textures]);
 
   const particlePositions = useMemo(() => {
     const arr = new Float32Array(MICROBE_COUNT * 3);
@@ -264,51 +289,117 @@ export function MicrobialParticlesModule() {
       }
     }
 
-    // 3. Budding Elliptical Yeast Cells
-    if (yeastCellsRef.current && yeastMatRef.current) {
-      easing.damp(yeastMatRef.current, "opacity", overlay === "yeast" ? 0.82 : 0, 0.18, dt);
+    // 3. Budding Elliptical Yeast Cells (Mother + Asymmetric Daughter Bud Pairs)
+    if (
+      yeastCellsRef.current &&
+      yeastBudsRef.current &&
+      yeastMatRef.current &&
+      yeastBudMatRef.current
+    ) {
+      easing.damp(yeastMatRef.current, "opacity", overlay === "yeast" ? 0.84 : 0, 0.18, dt);
+      easing.damp(yeastBudMatRef.current, "opacity", overlay === "yeast" ? 0.78 : 0, 0.18, dt);
       const visible = yeastMatRef.current.opacity > 0.015;
       yeastCellsRef.current.visible = visible;
+      yeastBudsRef.current.visible = visible;
       if (visible) {
         for (let i = 0; i < CELL_COUNT; i += 1) {
           const seed = cellSeeds[i];
           const a = seed.theta - (reducedMotion ? 0 : t * seed.speed * 1.15);
           const y = seed.phi + (reducedMotion ? 0 : Math.cos(t * 1.1 + i) * 0.09);
-          const pulse = reducedMotion ? 1 : 0.9 + Math.sin(t * 2.2 + i) * 0.14;
-          dummy.position.set(Math.cos(a) * seed.radius, y, Math.sin(a) * seed.radius);
+          const pulse = reducedMotion ? 1 : 0.92 + Math.sin(t * 2.2 + i) * 0.12;
+          const mx = Math.cos(a) * seed.radius;
+          const mz = Math.sin(a) * seed.radius;
+
+          dummy.position.set(mx, y, mz);
           dummy.rotation.set(i * 0.4, a, i * 0.3);
-          dummy.scale.set(seed.scale * 0.9 * pulse, seed.scale * 1.35 * pulse, seed.scale * 0.9 * pulse);
+          dummy.scale.set(
+            seed.scale * 0.88 * pulse,
+            seed.scale * 1.32 * pulse,
+            seed.scale * 0.88 * pulse,
+          );
           dummy.updateMatrix();
           yeastCellsRef.current.setMatrixAt(i, dummy.matrix);
+
+          // Asymmetric daughter bud emerging at upper-lateral pole
+          const budGrowth = reducedMotion ? 0.65 : 0.45 + 0.32 * (0.5 + 0.5 * Math.sin(t * 1.6 + i * 1.3));
+          const budOffset = 0.044 * seed.scale;
+          dummy.position.set(
+            mx + Math.cos(a + 0.4) * budOffset,
+            y + budOffset * 0.85,
+            mz + Math.sin(a + 0.4) * budOffset,
+          );
+          dummy.scale.setScalar(seed.scale * budGrowth);
+          dummy.updateMatrix();
+          yeastBudsRef.current.setMatrixAt(i, dummy.matrix);
         }
         yeastCellsRef.current.instanceMatrix.needsUpdate = true;
+        yeastBudsRef.current.instanceMatrix.needsUpdate = true;
       }
     }
 
-    // 4. Filamentous Koji Mycelium Hyphae Strands
+    // 3b. Wild / Co-Fermentation Volatile Fruit-Ester Droplets
+    if (wildEstersRef.current && wildEsterMatRef.current) {
+      easing.damp(wildEsterMatRef.current, "opacity", overlay === "wild" ? 0.72 : 0, 0.18, dt);
+      const visible = wildEsterMatRef.current.opacity > 0.015;
+      wildEstersRef.current.visible = visible;
+      if (visible) {
+        for (let i = 0; i < ESTER_COUNT; i += 1) {
+          const seed = cellSeeds[i];
+          const phase = ((i / ESTER_COUNT) + (reducedMotion ? 0 : t * 0.14)) % 1;
+          const a = seed.theta + (reducedMotion ? 0 : t * (seed.speed * 0.8));
+          const y = -0.92 + phase * 1.92;
+          const r = seed.radius * (0.94 + Math.sin(phase * Math.PI) * 0.14);
+          const s = seed.scale * 0.68 * Math.sin(phase * Math.PI);
+          dummy.position.set(Math.cos(a) * r, y, Math.sin(a) * r);
+          dummy.rotation.set(a, phase * 2, i);
+          dummy.scale.setScalar(Math.max(0.001, s));
+          dummy.updateMatrix();
+          wildEstersRef.current.setMatrixAt(i, dummy.matrix);
+        }
+        wildEstersRef.current.instanceMatrix.needsUpdate = true;
+      }
+    }
+
+    // 4. Filamentous Koji Mycelium Hyphae Strands & Spore Conidia
     if (hyphaeGroupRef.current) {
-      easing.damp(hyphaeMaterial, "opacity", overlay === "koji-mycelium" ? 0.78 : 0, 0.18, dt);
+      const targetKoji = overlay === "koji-mycelium" ? 0.8 : 0;
+      easing.damp(hyphaeMaterial, "opacity", targetKoji, 0.18, dt);
+      easing.damp(sporeMaterial, "opacity", targetKoji * 0.92, 0.18, dt);
       hyphaeGroupRef.current.visible = hyphaeMaterial.opacity > 0.015;
-      if (hyphaeGroupRef.current.visible && !reducedMotion) {
-        hyphaeGroupRef.current.rotation.y += dt * 0.1;
+      if (hyphaeGroupRef.current.visible) {
+        const growthScale = 0.88 + (hyphaeMaterial.opacity / 0.8) * 0.12;
+        hyphaeGroupRef.current.scale.setScalar(growthScale);
+        if (!reducedMotion) {
+          hyphaeGroupRef.current.rotation.y += dt * 0.1;
+        }
       }
     }
 
-    // 5. Liquid Substrate Bath & Shimmering Meniscus Surface
-    if (
-      liquidGroupRef.current &&
-      liquidMatRef.current &&
-      meniscusMatRef.current &&
-      surfaceMatRef.current
-    ) {
+    // 5. Liquid Substrate Bath & Animated GLSL Capillary-Ripple Surface
+    if (liquidGroupRef.current && liquidMatRef.current && meniscusMatRef.current) {
       targetLiquidColor.set(liquidStyle.color);
       easing.dampC(liquidMatRef.current.color, targetLiquidColor, 0.2, dt);
       easing.dampC(meniscusMatRef.current.color, targetLiquidColor, 0.2, dt);
-      easing.dampC(surfaceMatRef.current.color, targetLiquidColor, 0.2, dt);
+      easing.dampC(liquidSurfaceUniforms.uColor.value, targetLiquidColor, 0.2, dt);
 
       easing.damp(liquidMatRef.current, "opacity", liquidStyle.opacity, 0.18, dt);
       easing.damp(meniscusMatRef.current, "opacity", liquidStyle.meniscusOpacity, 0.18, dt);
-      easing.damp(surfaceMatRef.current, "opacity", liquidStyle.surfaceOpacity, 0.18, dt);
+      easing.damp(
+        liquidSurfaceUniforms.uOpacity,
+        "value",
+        liquidStyle.surfaceOpacity * 1.45,
+        0.18,
+        dt,
+      );
+
+      const agitationTarget =
+        activeStage.visual.liquidMedium === "osmotic-syrup"
+          ? 0.25
+          : activeStage.visual.gasMode !== "o2-ambient"
+            ? 0.92
+            : 0.52;
+      easing.damp(liquidSurfaceUniforms.uAgitation, "value", agitationTarget, 0.2, dt);
+      liquidSurfaceUniforms.uTime.value = reducedMotion ? 0 : t;
 
       const wave = reducedMotion ? 0 : Math.sin(t * 1.35) * 0.022;
       easing.damp(
@@ -363,7 +454,7 @@ export function MicrobialParticlesModule() {
         />
       </instancedMesh>
 
-      {/* Budding Elliptical Wine/Coffee Yeast Cells */}
+      {/* Budding Elliptical Wine/Coffee Yeast Cells (Mother + Daughter Buds) */}
       <instancedMesh
         ref={yeastCellsRef}
         args={[undefined, undefined, CELL_COUNT]}
@@ -380,15 +471,54 @@ export function MicrobialParticlesModule() {
           depthWrite={false}
         />
       </instancedMesh>
+      <instancedMesh
+        ref={yeastBudsRef}
+        args={[undefined, undefined, CELL_COUNT]}
+        visible={false}
+      >
+        <sphereGeometry args={[0.022, 10, 10]} />
+        <meshPhysicalMaterial
+          ref={yeastBudMatRef}
+          color="#f2a96b"
+          roughness={0.22}
+          clearcoat={0.68}
+          transparent
+          opacity={0}
+          depthWrite={false}
+        />
+      </instancedMesh>
 
-      {/* Filamentous Koji Mycelium Hyphae Web */}
+      {/* Wild / Co-Fermentation Volatile Botanical Ester Droplets */}
+      <instancedMesh
+        ref={wildEstersRef}
+        args={[undefined, undefined, ESTER_COUNT]}
+        visible={false}
+      >
+        <icosahedronGeometry args={[0.032, 1]} />
+        <meshPhysicalMaterial
+          ref={wildEsterMatRef}
+          color="#df9e54"
+          roughness={0.18}
+          clearcoat={0.8}
+          transparent
+          opacity={0}
+          depthWrite={false}
+        />
+      </instancedMesh>
+
+      {/* Filamentous Koji Mycelium Hyphae Web & Apical Conidia Spore Tips */}
       <group ref={hyphaeGroupRef} visible={false}>
         {hyphaeGeometries.map((geo, idx) => (
           <mesh key={idx} geometry={geo} material={hyphaeMaterial} />
         ))}
+        {sporePositions.map((pos, idx) => (
+          <mesh key={`spore-${idx}`} position={pos} material={sporeMaterial}>
+            <sphereGeometry args={[0.028, 8, 8]} />
+          </mesh>
+        ))}
       </group>
 
-      {/* Translucent Liquid Medium Bath, Surface Disc & Meniscus */}
+      {/* Translucent Liquid Medium Bath, Animated Capillary-Ripple Surface & Meniscus */}
       <group ref={liquidGroupRef} position={[0, -0.32, 0]} visible={false}>
         <mesh>
           <cylinderGeometry args={[1.4, 1.4, 1.32, 36, 1, true]} />
@@ -403,17 +533,14 @@ export function MicrobialParticlesModule() {
             side={THREE.DoubleSide}
           />
         </mesh>
-        {/* Translucent glossy liquid surface meniscus disc */}
+        {/* Custom GLSL animated capillary-ripple meniscus surface */}
         <mesh position={[0, 0.66, 0]} rotation={[-Math.PI / 2, 0, 0]}>
-          <circleGeometry args={[1.39, 40]} />
-          <meshPhysicalMaterial
-            ref={surfaceMatRef}
-            color="#9cc8d4"
-            roughness={0.12}
-            clearcoat={0.85}
-            clearcoatRoughness={0.1}
+          <planeGeometry args={[2.78, 2.78, 32, 32]} />
+          <shaderMaterial
+            uniforms={liquidSurfaceUniforms}
+            vertexShader={liquidSurfaceVertexShader}
+            fragmentShader={liquidSurfaceFragmentShader}
             transparent
-            opacity={0}
             depthWrite={false}
             side={THREE.DoubleSide}
           />

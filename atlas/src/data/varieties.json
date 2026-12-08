@@ -1,0 +1,1259 @@
+{
+  "citations": [
+    {
+      "id": "salojarvi-2024",
+      "sourceType": "peer-reviewed-journal",
+      "authors": "Salojärvi, J., Rambani, A., Yu, Z., Guyot, R., Strickler, S., Lepelley, M., Wang, C., Rajaraman, S., Rastas, P., Zheng, C., Muñoz, D. S., Meidanis, J., Paschoal, A. R., Bawin, Y., Krabbenhoft, T. J., Wang, Z. Q., Fleck, S. J., Aussel, R., Bellanger, L., Charpagne, A., Fournier, C., Kassam, M., Lefebvre, G., Métairon, S., Moine, D., Rigoreau, M., Stolte, J., Hamon, P., Couturon, E., Tranchant-Dubreuil, C., Mukherjee, M., Lan, T., Engelhardt, J., Stadler, P., Correia De Lemos, S. M., Suzuki, S. I., Sumirat, U., Man, C. W., Dauchot, N., Orozco-Arias, S., Garavito, A., Kiwuka, C., Musoli, P., Nalukenge, A., Guichoux, E., Reinout, H., Smit, M., Carretero-Paulet, L., Filho, O. G., Braghini, M. T., Padilha, L., Sera, G. H., Ruttink, T., Henry, R., Marraccini, P., Van de Peer, Y., Andrade, A., Domingues, D., Giuliano, G., Mueller, L., Pereira, L. F., Plaisance, S., Poncet, V., Rombauts, S., Sankoff, D., Albert, V. A., Crouzillat, D., de Kochko, A., & Descombes, P.",
+      "year": 2024,
+      "title": "The genome and population genomics of allopolyploid Coffea arabica reveal the diversification history of modern coffee cultivars",
+      "journal": "Nature Genetics, 56, 721–731",
+      "doi": "10.1038/s41588-024-01695-w",
+      "url": "https://doi.org/10.1038/s41588-024-01695-w",
+      "keyFinding": {
+        "en": "Chromosome-level genomes date the natural allopolyploid hybridization of C. eugenioides × C. canephora forming C. arabica to 350,000–610,000 years ago, with preserved subgenomes and a wild-vs-cultivar split ~30,500 years ago.",
+        "id": "Genom tingkat kromosom menanggalkan peristiwa alopoliploidisasi alami C. eugenioides × C. canephora pembentuk C. arabica sekitar 350.000–610.000 tahun lalu, dengan subgenom terkonservasi dan pemisahan populasi liar vs kultivar ~30.500 tahun lalu."
+      }
+    },
+    {
+      "id": "denoeud-2014",
+      "sourceType": "peer-reviewed-journal",
+      "authors": "Denoeud, F., Carretero-Paulet, L., Dereeper, A., Droc, G., Guyot, R., Pietrella, M., Zheng, C., Alberti, A., Anthony, F., Aprea, G., Aury, J.-M., Bento, P., Bernard, M., Bocs, S., Campa, C., Cenci, A., Combes, M.-C., Crouzillat, D., Da Silva, C., Daddiego, L., De Bellis, F., Dussert, S., Garsmeur, O., Gayraud, T., Guignon, V., Jahn, K., Jamilloux, V., Joët, T., Labadie, K., Lan, T., Leclercq, J., Lepelley, M., Leroy, T., Li, L.-T., Librado, P., Lopez, L., Muñoz, A., Noel, B., Pallavicini, A., Perrotta, G., Poncet, V., Pot, D., Priyono, Rigoreau, M., Rouard, M., Rozas, J., Tranchant-Dubreuil, C., VanBuren, R., Zhang, Q., Andrade, A. C., Argout, X., Bertrand, B., de Kochko, A., Graziosi, G., Henry, R. J., Jayarama, Ming, R., Nagai, C., Rounsley, S., Sankoff, D., Giuliano, G., Albert, V. A., Wincker, P., & Lashermes, P.",
+      "year": 2014,
+      "title": "The coffee genome provides insight into the convergent evolution of caffeine biosynthesis",
+      "journal": "Science, 345(6201), 1181–1184",
+      "doi": "10.1126/science.1255274",
+      "url": "https://doi.org/10.1126/science.1255274",
+      "keyFinding": {
+        "en": "Published the first high-quality reference genome of diploid C. canephora (2n=22), demonstrating that coffee caffeine N-methyltransferase genes evolved independently (convergent evolution) from tea and cacao.",
+        "id": "Mempublikasikan genom referensi berkualitas tinggi pertama untuk C. canephora diploid (2n=22), membuktikan gen N-metiltransferase kafein kopi berevolusi independen (evolusi konvergen) dari teh dan kakao."
+      }
+    },
+    {
+      "id": "scalabrin-2020",
+      "sourceType": "peer-reviewed-journal",
+      "authors": "Scalabrin, S., Toniutti, L., Di Gaspero, G., Scaglione, D., Magris, G., Vidotto, M., Pinosio, S., Cattonaro, F., Magni, F., Jurman, I., Cerutti, M., Suggi Liverani, F., Navarini, L., Del Terra, L., Pellegrino, G., Ruosi, M. R., Vitulo, N., Valle, G., Pallavicini, A., Graziosi, G., Klein, P. E., Bentley, N., Murray, S., Solano, W., Al Hakimi, A., Schilling, T., Montagnon, C., Morgante, M., & Bertrand, B.",
+      "year": 2020,
+      "title": "A single polyploidization event at the origin of the tetraploid genome of Coffea arabica is responsible for the extremely low genetic variation in wild and cultivated germplasm",
+      "journal": "Scientific Reports, 10, 4642",
+      "doi": "10.1038/s41598-020-61216-7",
+      "url": "https://doi.org/10.1038/s41598-020-61216-7",
+      "keyFinding": {
+        "en": "Genome-wide SNP profiling confirmed a single founding polyploidization event caused an extreme genetic bottleneck across C. arabica, making Typica and Bourbon cultivars far narrower genetically than wild Ethiopian germplasm.",
+        "id": "Pemetaan SNP seluruh genom mengonfirmasi satu peristiwa poliploidisasi tunggal memicu bottleneck genetik ekstrem pada C. arabica, sehingga kultivar Typica dan Bourbon jauh lebih sempit keragamannya dibanding plasma nutfah liar Ethiopia."
+      }
+    },
+    {
+      "id": "lashermes-1999",
+      "sourceType": "peer-reviewed-journal",
+      "authors": "Lashermes, P., Combes, M.-C., Robert, J., Trouslot, P., D'Hont, A., Anthony, F., & Charrier, A.",
+      "year": 1999,
+      "title": "Molecular characterisation and origin of the Coffea arabica L. genome",
+      "journal": "Molecular and General Genetics (MGG), 261(2), 259–266",
+      "doi": "10.1007/s004380050965",
+      "url": "https://doi.org/10.1007/s004380050965",
+      "keyFinding": {
+        "en": "RFLP and genomic in situ hybridization (GISH) proved C. arabica is an amphidiploid combining C. eugenioides (maternal/cytoplasmic donor) and C. canephora (paternal donor).",
+        "id": "Analisis RFLP dan GISH membuktikan C. arabica adalah amfidiploid hasil gabungan genom C. eugenioides (tetua maternal/sitoplasma) dan C. canephora (tetua paternal)."
+      }
+    },
+    {
+      "id": "maurin-2007",
+      "sourceType": "peer-reviewed-journal",
+      "authors": "Maurin, O., Davis, A. P., Chester, M., Mvungi, E. F., Jaufeerally-Fakim, Y., & Fay, M. F.",
+      "year": 2007,
+      "title": "Towards a phylogeny for Coffea (Rubiaceae): identifying well-supported lineages based on nuclear and plastid DNA sequences",
+      "journal": "Annals of Botany, 100(7), 1565–1583",
+      "doi": "10.1093/aob/mcm257",
+      "url": "https://doi.org/10.1093/aob/mcm257",
+      "keyFinding": {
+        "en": "Established the major biogeographic clades of Coffea across Africa using plastid and nuclear ITS DNA: Lower Guinea/Congolian (C. canephora), East-Central Africa (C. eugenioides), and East Africa/Indian Ocean (C. racemosa).",
+        "id": "Memetakan clade biogeografis utama genus Coffea di Afrika berbasis DNA plastida dan ITS inti: Lower Guinea/Congolian (C. canephora), East-Central Africa (C. eugenioides), dan East Africa/Indian Ocean (C. racemosa)."
+      }
+    },
+    {
+      "id": "hamon-2017",
+      "sourceType": "peer-reviewed-journal",
+      "authors": "Hamon, P., Grover, C. E., Davis, A. P., Rakotomalala, J.-J., Raharimalala, N. E., Albert, V. A., Sreenath, H. L., Stoffelen, P., Mitchell, S. E., Couturon, E., Hamon, S., de Kochko, A., Crouzillat, D., Rigoreau, M., Sumirat, U., Akaffou, S., & Guyot, R.",
+      "year": 2017,
+      "title": "Genotyping-by-sequencing provides the first well-resolved phylogeny for coffee (Coffea) and insights into the evolution of caffeine content in its species",
+      "journal": "Molecular Phylogenetics and Evolution, 109, 351–361",
+      "doi": "10.1016/j.ympev.2017.02.009",
+      "url": "https://doi.org/10.1016/j.ympev.2017.02.009",
+      "keyFinding": {
+        "en": "Genotyping-by-sequencing (GBS) resolved deep African Coffea phylogeny and traced how caffeine accumulation shifted across regional evolutionary radiations.",
+        "id": "Genotyping-by-sequencing (GBS) memetakan filogeni mendalam spesies Coffea Afrika serta menelusuri evolusi akumulasi kadar kafein lintas radiasi geografis."
+      }
+    },
+    {
+      "id": "davis-2021",
+      "sourceType": "peer-reviewed-journal",
+      "authors": "Davis, A. P., Gargiulo, R., Almeida, I. N. das M., Caravela, M. I., Denison, C., & Moat, J.",
+      "year": 2021,
+      "title": "Hot coffee: the identity, climate profiles, agronomy, and beverage characteristics of Coffea racemosa and C. zanguebariae",
+      "journal": "Frontiers in Sustainable Food Systems, 5, 740137",
+      "doi": "10.3389/fsufs.2021.740137",
+      "url": "https://doi.org/10.3389/fsufs.2021.740137",
+      "keyFinding": {
+        "en": "Documented C. racemosa's extreme coastal heat/drought adaptation in Mozambique, rapid ~3–4 month (10–12 week) flowering-to-ripening cycle, lower-caffeine potential, and climate-breeding value.",
+        "id": "Mendokumentasikan adaptasi panas dan kekeringan ekstrem C. racemosa di pesisir Mozambik, siklus bunga-ke-panen sangat cepat (~10–12 minggu / 3–4 bulan), potensi rendah kafein, dan nilai pemuliaan iklim."
+      }
+    },
+    {
+      "id": "campa-2005",
+      "sourceType": "peer-reviewed-journal",
+      "authors": "Campa, C., Doulbeau, S., Dussert, S., Hamon, S., & Noirot, M.",
+      "year": 2005,
+      "title": "Diversity in bean caffeine content among wild Coffea species: evidence of a discontinuous distribution",
+      "journal": "Food Chemistry, 91(4), 633–637",
+      "doi": "10.1016/j.foodchem.2004.06.044",
+      "url": "https://doi.org/10.1016/j.foodchem.2004.06.044",
+      "keyFinding": {
+        "en": "Quantified dry-matter caffeine across wild Coffea beans: C. eugenioides (~0.2–0.7% dmb), C. racemosa (mean 1.06% dmb, range 0.86–1.25% dmb, CAF3), C. arabica (~0.9–1.5%), and high-caffeine C. canephora.",
+        "id": "Mengukur kafein berat kering biji spesies Coffea liar: C. eugenioides (~0,2–0,7% dmb), C. racemosa (rata-rata 1,06% dmb, rentang 0,86–1,25% dmb, kelas CAF3), C. arabica (~0,9–1,5%), dan C. canephora berkafein tinggi."
+      }
+    },
+    {
+      "id": "merot-2019",
+      "sourceType": "peer-reviewed-journal",
+      "authors": "Mérot-L'Anthoëne, V., Tournebize, R., Darracq, O., Rattina, V., Lepelley, M., Bellanger, L., Tranchant-Dubreuil, C., Coulée, M., Pégard, M., Metairon, S., Fournier, C., Stoffelen, P., Janssens, S. B., Kiwuka, C., Musoli, P., Sumirat, U., Legnaté, H., Kambale, J.-L., Ferreira, A., Ferrão, M. A. G., de Kochko, A., Crouzillat, D., & Poncet, V.",
+      "year": 2019,
+      "title": "Development and evaluation of a genome-wide Coffee 8.5K SNP array and its application for high-density genetic mapping and for investigating the origin of Coffea arabica L.",
+      "journal": "Plant Biotechnology Journal, 17(7), 1418–1430",
+      "doi": "10.1111/pbi.13066",
+      "url": "https://doi.org/10.1111/pbi.13066",
+      "keyFinding": {
+        "en": "Mapped the 8 primary genetic diversity groups of C. canephora (Guinean Group D and Congolese Subgroups A, B, C, E, G, O, R) using an 8.5K SNP array and traced the C. canephora contribution to C. arabica.",
+        "id": "Memetakan 8 grup keragaman genetik utama C. canephora (Grup Guinean D serta Subgrup Congolese A, B, C, E, G, O, R) menggunakan array 8,5K SNP dan melacak kontribusinya ke C. arabica."
+      }
+    },
+    {
+      "id": "cubry-2013",
+      "sourceType": "peer-reviewed-journal",
+      "authors": "Cubry, P., De Bellis, F., Pot, D., Musoli, P., & Leroy, T.",
+      "year": 2013,
+      "title": "Global analysis of Coffea canephora Pierre ex Froehner (Rubiaceae) from the Guineo-Congolese region reveals impacts from climatic refuges and migration effects",
+      "journal": "Genetic Resources and Crop Evolution, 60(2), 483–501",
+      "doi": "10.1007/s10722-012-9851-5",
+      "url": "https://doi.org/10.1007/s10722-012-9851-5",
+      "keyFinding": {
+        "en": "Demonstrated how Pleistocene forest refugia and the Dahomey Gap split C. canephora into West African Guinean vs Central/East African Congolese gene pools, underpinning Conilon and Robusta breeding heterosis.",
+        "id": "Menunjukkan bagaimana refugia hutan Pleistosen dan Dahomey Gap memisahkan C. canephora menjadi kolam gen Guinean (Afrika Barat) vs Congolese (Afrika Tengah/Timur) yang menjadi dasar heterosis pemuliaan Conilon dan Robusta."
+      }
+    },
+    {
+      "id": "anthony-2002",
+      "sourceType": "peer-reviewed-journal",
+      "authors": "Anthony, F., Combes, M.-C., Astorga, C., Bertrand, B., Graziosi, G., & Lashermes, P.",
+      "year": 2002,
+      "title": "The origin of cultivated Coffea arabica L. varieties revealed by AFLP and SSR markers",
+      "journal": "Theoretical and Applied Genetics, 104, 894–900",
+      "doi": "10.1007/s00122-001-0798-8",
+      "url": "https://doi.org/10.1007/s00122-001-0798-8",
+      "keyFinding": {
+        "en": "Tracked global Typica and Bourbon dissemination back to narrow Yemen bottlenecks derived from Ethiopian primary diversity, confirming low polymorphism within commercial Arabica branches.",
+        "id": "Melacak penyebaran global Typica dan Bourbon kembali ke bottleneck sempit di Yaman yang bersumber dari keragaman primer Ethiopia, mengonfirmasi polimorfisme rendah di dalam cabang Arabika komersial."
+      }
+    },
+    {
+      "id": "montagnon-2021",
+      "sourceType": "peer-reviewed-journal",
+      "authors": "Montagnon, C., Mahyoub, A., Solano, W., & Sheibani, F.",
+      "year": 2021,
+      "title": "Unveiling a unique genetic diversity of cultivated Coffea arabica L. in its main domestication center: Yemen",
+      "journal": "Genetic Resources and Crop Evolution, 68, 2411–2422",
+      "doi": "10.1007/s10722-021-01139-y",
+      "url": "https://doi.org/10.1007/s10722-021-01139-y",
+      "keyFinding": {
+        "en": "Identified 5 genetic clusters including a unique 'New-Yemen' cluster alongside Ethiopian-Only, Yemen Typica-Bourbon, Yemen SL-34, and SL-17 groups, reframing Yemen as a critical secondary domestication center.",
+        "id": "Mengidentifikasi 5 klaster genetik termasuk klaster unik 'New-Yemen' di samping Ethiopian-Only, Yemen Typica-Bourbon, Yemen SL-34, dan SL-17, menegaskan Yaman sebagai pusat domestikasi sekunder utama."
+      }
+    },
+    {
+      "id": "pruvot-woehl-2020",
+      "sourceType": "peer-reviewed-journal",
+      "authors": "Pruvot-Woehl, S., Krishnan, S., Solano, W., Schilling, T., Toniutti, L., Bertrand, B., & Montagnon, C.",
+      "year": 2020,
+      "title": "Authentication of Coffea arabica Varieties through DNA Fingerprinting and its Significance for the Coffee Sector",
+      "journal": "Journal of AOAC INTERNATIONAL, 103(2), 325–334",
+      "doi": "10.1093/jaocint/qsz003",
+      "url": "https://doi.org/10.1093/jaocint/qsz003",
+      "keyFinding": {
+        "en": "Established SSR DNA fingerprinting protocols (World Coffee Research & RD2 Vision) for authenticating C. arabica cultivars, revealing widespread nursery mislabeling and grounding modern reclassification of Ethiopian-derived varieties.",
+        "id": "Menetapkan protokol sidik jari DNA SSR (World Coffee Research & RD2 Vision) untuk autentikasi kultivar C. arabica, mengungkap meluasnya salah label di pembibitan serta mendasari reklasifikasi varietas keturunan Ethiopia."
+      }
+    },
+    {
+      "id": "vandergraaff-1978",
+      "sourceType": "peer-reviewed-journal",
+      "authors": "van der Graaff, N. A.",
+      "year": 1978,
+      "title": "Selection for resistance to coffee berry disease in arabica coffee in Ethiopia. Evaluation of selection methods",
+      "journal": "Netherlands Journal of Plant Pathology, 84, 205–215",
+      "doi": "10.1007/bf01987030",
+      "url": "https://doi.org/10.1007/bf01987030",
+      "keyFinding": {
+        "en": "Documented the 1970s Ethiopian screening methodology against Colletotrichum kahawae (Coffee Berry Disease) that enabled the Jimma Agricultural Research Center (JARC) to isolate resistant wild forest mother trees such as the 1974 series (74110, 74112, 74158).",
+        "id": "Mendokumentasikan metodologi skrining Ethiopia era 1970-an terhadap Colletotrichum kahawae (Coffee Berry Disease) yang memungkinkan Jimma Agricultural Research Center (JARC) menyeleksi pohon induk hutan liar tahan penyakit seperti seri 1974 (74110, 74112, 74158)."
+      }
+    },
+    {
+      "id": "feran-2024",
+      "sourceType": "dna-field-monograph",
+      "authors": "Feran, C.",
+      "year": 2024,
+      "title": "Varieties of Varieties and Mistaken Identities",
+      "journal": "Christopher Feran Coffee Research (June 20, 2024)",
+      "url": "https://christopherferan.com/",
+      "keyFinding": {
+        "en": "Field & DNA investigation synthesizing RD2 Vision 11-SSR fingerprinting and WCR noncompliance audits: exposed how Pink Bourbon, Chiroso, and Sidra were misattributed to Bourbon/Caturra/Typica by morphology when DNA places them in Ethiopian landrace clusters.",
+        "id": "Investigasi lapangan & DNA yang merangkum uji 11-SSR RD2 Vision dan audit WCR: membongkar bagaimana Pink Bourbon, Chiroso, dan Sidra keliru dikira turunan Bourbon/Caturra/Typica berdasarkan morfologi, padahal DNA menempatkannya pada klaster landrace Ethiopia."
+      }
+    },
+    {
+      "id": "feran-2026",
+      "sourceType": "dna-field-monograph",
+      "authors": "Feran, C.",
+      "year": 2026,
+      "title": "The Lost Origins of 'Inca Gesha'",
+      "journal": "Christopher Feran Coffee Research (January 2, 2026)",
+      "url": "https://christopherferan.com/",
+      "keyFinding": {
+        "en": "Investigated the controversial Peruvian 'Inca Gesha' / SL09 genetic mystery: RD2 Vision 11-SSR profiling matched Inkawasi leaf samples to the unreleased 1930s Kenyan Scott Labs selection SL09 ('Ethiopian Legacy' group), while highlighting the missing historical paper trail (Tingo María FAO archives vs colonial/Columnaris routes).",
+        "id": "Menyelidiki misteri genetik kontroversial 'Inca Gesha' / SL09 di Peru: uji 11-SSR RD2 Vision mencocokkan daun dari Inkawasi ke seleksi Scott Labs Kenya era 1930-an yang tidak pernah dirilis komersial (SL09, grup 'Ethiopian Legacy'), sekaligus mengulas celah arsip sejarah yang belum terpecahkan (stasiun FAO Tingo María vs jalur kolonial/Columnaris)."
+      }
+    }
+  ],
+  "species": [
+    {
+      "id": "coffea-arabica",
+      "scientificName": "Coffea arabica L.",
+      "commonName": {
+        "en": "Arabica (Allotetraploid)",
+        "id": "Arabika (Alotetraploid)"
+      },
+      "clade": {
+        "en": "Allopolyploid Hybrid · East-Central × Lower Guinea Subgenomes",
+        "id": "Hibrida Alopoliploid · Subgenom Afrika Timur–Tengah × Lower Guinea"
+      },
+      "ploidy": "Allotetraploid (4x)",
+      "chromosomes": "2n = 4x = 44",
+      "reproductiveSystem": {
+        "en": "Self-fertile (~90–95% autogamous)",
+        "id": "Menyerbuk sendiri / self-fertile (~90–95% autogami)"
+      },
+      "nativeRange": {
+        "en": "SW Ethiopian Highlands & Boma Plateau (South Sudan); secondary domestication in Yemen",
+        "id": "Dataran Tinggi Ethiopia Barat Daya & Plato Boma (Sudan Selatan); domestikasi sekunder di Yaman"
+      },
+      "elevationMasl": [1100, 2300],
+      "caffeinePctDmb": [0.9, 1.5],
+      "caffeineLiteratureNote": {
+        "en": "Intermediate between maternal C. eugenioides (0.2–0.7%) and paternal C. canephora (1.7–2.8%+), contributing to balanced acidity and aromatics (Campa et al., 2005; Salojärvi et al., 2024).",
+        "id": "Berada di antara tetua maternal C. eugenioides (0,2–0,7%) dan tetua paternal C. canephora (1,7–2,8%+), menghasilkan keseimbangan keasaman dan aromatik (Campa et al., 2005; Salojärvi et al., 2024)."
+      },
+      "floweringToHarvestWeeks": [30, 38],
+      "explorerSummary": {
+        "en": "The flagship specialty coffee species (~60% of global production), born from a single natural cross between C. eugenioides and C. canephora 350,000–610,000 years ago. Prized for luminous acidity, floral-stone fruit aromatics, and refined sweetness.",
+        "id": "Spesies utama kopi spesialti (~60% produksi global), lahir dari satu persilangan alami antara C. eugenioides dan C. canephora 350.000–610.000 tahun lalu. Dihargai karena keasaman berkilau, aroma floral-buah batu, dan manis halus."
+      },
+      "labGenomicsNote": {
+        "en": "Salojärvi et al. (2024, Nature Genetics) and Scalabrin et al. (2020, Scientific Reports) show both parental subgenomes remain structurally conserved without global dominance, yet severe pre-domestication bottlenecks left Typica and Bourbon cultivars genetically narrow and vulnerable to Hemileia vastatrix (coffee leaf rust).",
+        "id": "Salojärvi et al. (2024, Nature Genetics) dan Scalabrin et al. (2020, Scientific Reports) menunjukkan kedua subgenom tetua tetap terkonservasi tanpa dominansi global, namun bottleneck pra-domestikasi yang berat membuat kultivar Typica dan Bourbon sangat sempit secara genetik dan rentan terhadap karat daun (Hemileia vastatrix)."
+      },
+      "cupProfile": {
+        "en": "Jasmine, bergamot, stone fruit, bright malic/citric acidity, silky sucrose sweetness",
+        "id": "Melati, bergamot, buah batu, keasaman malat/sitrat cerah, manis sukrosa sehalus sutra"
+      },
+      "climateResilienceNote": {
+        "en": "Sensitive to heat (>24°C mean) and leaf rust unless introgressed via Timor Hybrid (C. canephora Sh genes) or F1 hybrids.",
+        "id": "Sensitif terhadap suhu panas (rata-rata >24°C) dan karat daun kecuali melalui introgresi Híbrido de Timor (gen Sh dari C. canephora) atau hibrida F1."
+      },
+      "sensoryProfile": {
+        "acidity": 8.6,
+        "sweetness": 8.5,
+        "body": 6.8,
+        "clarity": 8.8,
+        "aromaticIntensity": 9.0,
+        "fermentComplexity": 8.2
+      },
+      "morphology3D": {
+        "beanScale": [1.0, 1.0, 1.0],
+        "cherryScale": [1.0, 1.0, 1.0],
+        "leafScale": [1.0, 1.0, 1.0],
+        "beanColorHex": "#7b9374",
+        "cherryColorHex": "#9e202a",
+        "leafColorHex": "#2b573b",
+        "beanLengthMm": [8.5, 11.5],
+        "leafLengthCm": [10, 15]
+      },
+      "accentHex": "#9e4b2b",
+      "parentSpeciesIds": ["coffea-eugenioides", "coffea-canephora"],
+      "maternalParentId": "coffea-eugenioides",
+      "hybridizationAgeKya": [350, 610],
+      "relatedTerroirIds": [
+        "et-yirgacheffe",
+        "ye-haraz-bani-mattar",
+        "co-huila",
+        "id-aceh-gayo",
+        "pa-boquete-volcan"
+      ],
+      "citationIds": [
+        "salojarvi-2024",
+        "scalabrin-2020",
+        "lashermes-1999",
+        "anthony-2002",
+        "montagnon-2021"
+      ]
+    },
+    {
+      "id": "coffea-canephora",
+      "scientificName": "Coffea canephora Pierre ex A.Froehner",
+      "commonName": {
+        "en": "Robusta / Conilon (Diploid Paternal Donor)",
+        "id": "Robusta / Conilon (Tetua Paternal Diploid)"
+      },
+      "clade": {
+        "en": "Lower Guinea / Congolian Clade (LG/C)",
+        "id": "Clade Lower Guinea / Congolian (LG/C)"
+      },
+      "ploidy": "Diploid (2x)",
+      "chromosomes": "2n = 2x = 22",
+      "reproductiveSystem": {
+        "en": "Strictly outcrossing (gametophytic self-incompatible)",
+        "id": "Penyerbukan silang wajib (self-incompatible gametofitik)"
+      },
+      "nativeRange": {
+        "en": "Lowland humid forests from Guinea & Côte d'Ivoire through Cameroon, Gabon, DRC to Uganda",
+        "id": "Hutan hujan dataran rendah dari Guinea & Pantai Gading melewati Kamerun, Gabon, Kongo hingga Uganda"
+      },
+      "elevationMasl": [50, 1200],
+      "caffeinePctDmb": [1.7, 2.8],
+      "caffeineLiteratureNote": {
+        "en": "High caffeine acts as natural chemical defense against herbivory; Denoeud et al. (2014, Science) showed tandem expansion of N-methyltransferase genes unique to the Coffea lineage.",
+        "id": "Kafein tinggi berperan sebagai pertahanan kimiawi alami terhadap hama; Denoeud et al. (2014, Science) membuktikan ekspansi tandem gen N-metiltransferase yang unik bagi garis keturunan Coffea."
+      },
+      "floweringToHarvestWeeks": [38, 46],
+      "explorerSummary": {
+        "en": "The hardy, genetically rich paternal progenitor of Arabica (~40% of global supply). Strict cross-pollination keeps its gene pool vast, powering heavy crema, cocoa-spice depth, and modern Fine Robusta renaissance.",
+        "id": "Tetua paternal Arabika yang tangguh dan sangat kaya secara genetik (~40% pasokan dunia). Penyerbukan silang wajib menjaga keragaman gennya tetap luas, menghasilkan krema tebal, rasa kakao-rempah, serta kebangkitan Fine Robusta."
+      },
+      "labGenomicsNote": {
+        "en": "Mérot-L'Anthoëne et al. (2019, Plant Biotechnol. J.) and Cubry et al. (2013, GRCE) resolved 8 genetic diversity groups—Guinean (Group D) vs Congolese (Subgroups A, B, C, E, G, O, R)—shaped by Pleistocene forest refugia and the Dahomey Gap. Supplies critical leaf-rust resistance (Sh genes) to Arabica via Timor Hybrid.",
+        "id": "Mérot-L'Anthoëne et al. (2019, Plant Biotechnol. J.) dan Cubry et al. (2013, GRCE) memetakan 8 grup keragaman genetik—Guinean (Grup D) vs Congolese (Subgrup A, B, C, E, G, O, R)—yang dibentuk refugia hutan Pleistosen dan Dahomey Gap. Pemasok utama gen tahan karat daun (Sh) ke Arabika lewat Híbrido de Timor."
+      },
+      "cupProfile": {
+        "en": "Dark cacao, roasted hazelnut, dense syrupy crema; Fine Robusta adds dried fig, clove, and dark berry",
+        "id": "Kakao pekat, hazelnut sangrai, krema kental; Fine Robusta menghadirkan ara kering, cengkeh, dan beri gelap"
+      },
+      "climateResilienceNote": {
+        "en": "Thrives in warm humid lowlands (22–28°C) with high tolerance to coffee leaf rust and nematodes.",
+        "id": "Tumbuh optimal di dataran rendah hangat lembap (22–28°C) dengan ketahanan tinggi terhadap karat daun dan nematoda."
+      },
+      "sensoryProfile": {
+        "acidity": 4.8,
+        "sweetness": 6.2,
+        "body": 9.3,
+        "clarity": 5.8,
+        "aromaticIntensity": 7.4,
+        "fermentComplexity": 7.6
+      },
+      "morphology3D": {
+        "beanScale": [1.06, 0.88, 1.08],
+        "cherryScale": [0.96, 0.92, 0.96],
+        "leafScale": [1.34, 1.38, 1.1],
+        "beanColorHex": "#879164",
+        "cherryColorHex": "#8f1e26",
+        "leafColorHex": "#2f6239",
+        "beanLengthMm": [7.0, 9.5],
+        "leafLengthCm": [15, 30]
+      },
+      "accentHex": "#2c5b46",
+      "relatedTerroirIds": [
+        "ug-elgon-rwenzori",
+        "cd-kivu",
+        "vn-da-lat-lam-dong",
+        "in-chikmagalur-malabar",
+        "id-java-highlands",
+        "br-cerrado-sul-de-minas"
+      ],
+      "citationIds": [
+        "denoeud-2014",
+        "merot-2019",
+        "cubry-2013",
+        "maurin-2007",
+        "salojarvi-2024"
+      ]
+    },
+    {
+      "id": "coffea-eugenioides",
+      "scientificName": "Coffea eugenioides S.Moore",
+      "commonName": {
+        "en": "Eugenioides (Diploid Maternal Donor)",
+        "id": "Eugenioides (Tetua Maternal Diploid)"
+      },
+      "clade": {
+        "en": "East-Central Africa Clade (E-CAfr)",
+        "id": "Clade Afrika Timur–Tengah (E-CAfr)"
+      },
+      "ploidy": "Diploid (2x)",
+      "chromosomes": "2n = 2x = 22",
+      "reproductiveSystem": {
+        "en": "Outcrossing diploid (self-incompatible in wild populations)",
+        "id": "Diploid penyerbukan silang (self-incompatible pada populasi liar)"
+      },
+      "nativeRange": {
+        "en": "Montane forests of East African Rift: Kenya, Uganda, Rwanda, Burundi, eastern DRC, western Tanzania",
+        "id": "Hutan pegunungan Celah Afrika Timur: Kenya, Uganda, Rwanda, Burundi, Kongo timur, Tanzania barat"
+      },
+      "elevationMasl": [1000, 2200],
+      "caffeinePctDmb": [0.2, 0.7],
+      "caffeineLiteratureNote": {
+        "en": "Naturally ultra-low caffeine (0.2–0.7% dmb) and lower chlorogenic acids (~3–5% dmb) eliminate harsh bitterness and confer remarkable natural sweetness (Campa et al., 2005; Lashermes et al., 1999).",
+        "id": "Kadar kafein alami sangat rendah (0,2–0,7% dmb) serta asam klorogenat lebih rendah (~3–5% dmb) meniadakan pahit tajam dan menghadirkan manis alami yang luar biasa (Campa et al., 2005; Lashermes et al., 1999)."
+      },
+      "floweringToHarvestWeeks": [28, 36],
+      "explorerSummary": {
+        "en": "The rare maternal ancestor of Arabica. Native to East African Rift highlands, its tiny narrow beans yield an astonishingly sweet, stevia-and-cereal-milk cup with less than half the caffeine of Arabica—famously showcased on the World Barista Championship stage.",
+        "id": "Tetua maternal langka dari Arabika. Berasal dari dataran tinggi Celah Afrika Timur, bijinya yang kecil ramping menghasilkan cangkir super manis mirip stevia-susu sereal dengan kafein kurang dari separuh Arabika—terkenal di panggung World Barista Championship."
+      },
+      "labGenomicsNote": {
+        "en": "Chloroplast DNA and RFLP/GISH analyses (Lashermes et al., 1999, MGG; Maurin et al., 2007, Annals of Botany) confirmed C. eugenioides donated the maternal cytoplasmic genome and subgenome E to C. arabica. Low yield and small seed size limit commercial scale, making it a prized specialty micro-lot & flavor-breeding donor.",
+        "id": "Analisis DNA kloroplas serta RFLP/GISH (Lashermes et al., 1999, MGG; Maurin et al., 2007, Annals of Botany) mengonfirmasi C. eugenioides menyumbangkan genom sitoplasma maternal dan subgenom E kepada C. arabica. Produktivitas rendah dan ukuran biji kecil membatasi skala komersialnya, menjadikannya donor rasa dan micro-lot super langka."
+      },
+      "cupProfile": {
+        "en": "Stevia leaf, sweet cereal milk, marshmallow, soft tropical nectar, virtually zero astringency or bitterness",
+        "id": "Daun stevia, susu sereal manis, marshmallow, nektar tropis lembut, nyaris tanpa sepat atau pahit"
+      },
+      "climateResilienceNote": {
+        "en": "Adapted to cool shaded montane understory; limited drought tolerance and low agronomic yield per tree.",
+        "id": "Teradaptasi pada tajuk bawah hutan pegunungan sejuk; toleransi kekeringan terbatas dan hasil panen per pohon rendah."
+      },
+      "sensoryProfile": {
+        "acidity": 6.4,
+        "sweetness": 9.8,
+        "body": 6.0,
+        "clarity": 9.2,
+        "aromaticIntensity": 8.6,
+        "fermentComplexity": 7.8
+      },
+      "morphology3D": {
+        "beanScale": [0.72, 0.78, 0.72],
+        "cherryScale": [0.76, 0.78, 0.76],
+        "leafScale": [0.68, 0.74, 0.72],
+        "beanColorHex": "#8aa384",
+        "cherryColorHex": "#b6302a",
+        "leafColorHex": "#244d35",
+        "beanLengthMm": [5.5, 7.5],
+        "leafLengthCm": [5, 10]
+      },
+      "accentHex": "#b57c2e",
+      "relatedTerroirIds": [
+        "ke-nyeri-kirinyaga",
+        "ug-elgon-rwenzori",
+        "rw-nyamasheke-gakenke",
+        "cd-kivu",
+        "co-quindio-cauca"
+      ],
+      "citationIds": [
+        "lashermes-1999",
+        "maurin-2007",
+        "salojarvi-2024",
+        "campa-2005",
+        "hamon-2017"
+      ]
+    },
+    {
+      "id": "coffea-racemosa",
+      "scientificName": "Coffea racemosa Lour.",
+      "commonName": {
+        "en": "Racemosa / Inhambane Coffee (Climate-Resilient Diploid)",
+        "id": "Racemosa / Kopi Inhambane (Diploid Tahan Iklim)"
+      },
+      "clade": {
+        "en": "East Africa / Indian Ocean Clade (EA / EA-IO)",
+        "id": "Clade Afrika Timur / Samudra Hindia (EA / EA-IO)"
+      },
+      "ploidy": "Diploid (2x)",
+      "chromosomes": "2n = 2x = 22",
+      "reproductiveSystem": {
+        "en": "Outcrossing diploid adapted to seasonal dry-forest flowering triggers",
+        "id": "Diploid penyerbukan silang yang teradaptasi pada pemicu pembungaan hutan kering musiman"
+      },
+      "nativeRange": {
+        "en": "Coastal dry forests & wooded savannas of Mozambique (Inhambane), NE South Africa (KwaZulu-Natal), Zimbabwe",
+        "id": "Hutan kering pesisir & sabana berhutan di Mozambik (Inhambane), Afrika Selatan timur laut (KwaZulu-Natal), Zimbabwe"
+      },
+      "elevationMasl": [0, 600],
+      "caffeinePctDmb": [0.86, 1.25],
+      "caffeineLiteratureNote": {
+        "en": "Peer-reviewed analytical chemistry (Campa et al., 2005, Food Chemistry) measured a mean of 1.06% dmb (range 0.86–1.25%, CAF3 class), whereas popular coffee blogs often cite lower field/cup estimates (~0.5–0.7%). Davis et al. (2021) highlights lower-caffeine potential relative to commercial Robusta and standard Arabica.",
+        "id": "Analisis kimia peer-reviewed (Campa et al., 2005, Food Chemistry) mencatat rata-rata 1,06% dmb (rentang 0,86–1,25%, kelas CAF3), sementara blog kopi populer kerap mengutip angka lapangan lebih rendah (~0,5–0,7%). Davis et al. (2021) menyoroti potensinya yang lebih rendah kafein dibanding Robusta dan Arabika komersial."
+      },
+      "floweringToHarvestWeeks": [10, 16],
+      "explorerSummary": {
+        "en": "The speed-specialist of the coffee genus. Native to Mozambique's dry coastal forests, C. racemosa ripens cherries in just 10–16 weeks (under 4 months) after flowering—less than half the time of Arabica—while withstanding prolonged drought and coastal heat.",
+        "id": "Spesialis kecepatan di genus kopi. Berasal dari hutan kering pesisir Mozambik, C. racemosa mematangkan buah hanya dalam 10–16 minggu (<4 bulan) sejak berbunga—kurang dari separuh waktu Arabika—sambil tahan kekeringan panjang dan panas pesisir."
+      },
+      "labGenomicsNote": {
+        "en": "Maurin et al. (2007, Annals of Botany), Hamon et al. (2017, MPE), and Davis et al. (2021, Frontiers in Sustainable Food Systems) place C. racemosa in the East African coastal lineage, phylogenetically distinct from both Arabica progenitors. Possesses prized genetic alleles for extreme drought tolerance, leaf-miner (Leucoptera) resistance, and ultra-short fruit development.",
+        "id": "Maurin et al. (2007, Annals of Botany), Hamon et al. (2017, MPE), dan Davis et al. (2021, Frontiers in Sustainable Food Systems) menempatkan C. racemosa pada garis keturunan pesisir Afrika Timur yang jauh terpisah dari kedua tetua Arabika. Menyimpan alel genetik berharga untuk toleransi kekeringan ekstrem, tahan pengorok daun (Leucoptera), dan pematangan buah ultra-cepat."
+      },
+      "cupProfile": {
+        "en": "Aromatic spice, cardamom, sweet herbal tea, dried woody berry, light clean finish when carefully processed",
+        "id": "Rempah aromatik, kapulaga, teh herbal manis, beri kayu kering, akhir bersih ringan bila diolah presisi"
+      },
+      "climateResilienceNote": {
+        "en": "Exceptional heat tolerance, low annual precipitation survival, rapid drought-escape fruiting, and coffee leaf-miner resistance.",
+        "id": "Toleransi panas luar biasa, bertahan di curah hujan rendah, pembuahan cepat penghindar kekeringan, dan tahan pengorok daun kopi."
+      },
+      "sensoryProfile": {
+        "acidity": 5.8,
+        "sweetness": 6.8,
+        "body": 5.4,
+        "clarity": 7.6,
+        "aromaticIntensity": 7.9,
+        "fermentComplexity": 6.5
+      },
+      "morphology3D": {
+        "beanScale": [0.64, 0.68, 0.66],
+        "cherryScale": [0.68, 0.72, 0.68],
+        "leafScale": [0.56, 0.62, 0.64],
+        "beanColorHex": "#989f78",
+        "cherryColorHex": "#7c1a2e",
+        "leafColorHex": "#3c6642",
+        "beanLengthMm": [4.5, 6.5],
+        "leafLengthCm": [4, 7]
+      },
+      "accentHex": "#7a2944",
+      "relatedTerroirIds": ["mw-misuku-hills", "tz-kilimanjaro-mbeya"],
+      "citationIds": ["davis-2021", "campa-2005", "maurin-2007", "hamon-2017"]
+    }
+  ],
+  "nodes": [
+    {
+      "id": "sp-racemosa",
+      "speciesId": "coffea-racemosa",
+      "parentId": null,
+      "kind": "species",
+      "name": {
+        "en": "Coffea racemosa",
+        "id": "Coffea racemosa"
+      },
+      "scientificLabel": "EA / Indian Ocean Clade · 2n=22",
+      "originRegion": {
+        "en": "Mozambique, KwaZulu-Natal & Zimbabwe",
+        "id": "Mozambik, KwaZulu-Natal & Zimbabwe"
+      },
+      "notableTraits": {
+        "en": "Fastest fruit maturation in Coffea (10–16 weeks), coastal heat/drought resilience, tiny seeds.",
+        "id": "Pematangan buah tercepat di genus Coffea (10–16 minggu), tahan panas/kering pesisir, biji mungil."
+      },
+      "labGeneticNote": {
+        "en": "Diverged early within the East Africa/Indian Ocean clade (Maurin et al., 2007; Hamon et al., 2017). Evaluated by Kew Gardens & Mozambique partners (Davis et al., 2021) for climate-future breeding.",
+        "id": "Bercabang awal di clade Afrika Timur/Samudra Hindia (Maurin et al., 2007; Hamon et al., 2017). Dievaluasi Kew Gardens & mitra Mozambik (Davis et al., 2021) untuk pemuliaan masa depan iklim."
+      },
+      "rustResistance": "moderate",
+      "droughtTolerance": "very-high",
+      "relatedTerroirIds": ["mw-misuku-hills", "tz-kilimanjaro-mbeya"],
+      "citationIds": ["davis-2021", "maurin-2007", "campa-2005"]
+    },
+    {
+      "id": "racemosa-inhambane",
+      "speciesId": "coffea-racemosa",
+      "parentId": "sp-racemosa",
+      "kind": "genetic-group",
+      "name": {
+        "en": "Inhambane Coastal Ecotype",
+        "id": "Ekotipe Pesisir Inhambane"
+      },
+      "scientificLabel": "Wild & Semi-Domesticated Mozambican Pools",
+      "originRegion": {
+        "en": "Inhambane Province, Southern Mozambique",
+        "id": "Provinsi Inhambane, Mozambik Selatan"
+      },
+      "notableTraits": {
+        "en": "Historically cultivated Inhambane specialty niche coffee; survives prolonged dry seasons and sandy coastal soils.",
+        "id": "Kopi niche historis Inhambane; mampu bertahan pada musim kemarau panjang dan tanah pasir pesisir."
+      },
+      "labGeneticNote": {
+        "en": "Davis et al. (2021) confirmed clear ITS/plastid distinction from C. zanguebariae and mapped mean annual temperatures ~23–25°C with strong rainfall seasonality.",
+        "id": "Davis et al. (2021) mengonfirmasi pembedaan ITS/plastida tegas dari C. zanguebariae serta memetakan suhu tahunan ~23–25°C dengan musiman hujan ekstrem."
+      },
+      "rustResistance": "moderate",
+      "droughtTolerance": "very-high",
+      "relatedTerroirIds": ["mw-misuku-hills"],
+      "citationIds": ["davis-2021", "campa-2005"]
+    },
+    {
+      "id": "sp-canephora",
+      "speciesId": "coffea-canephora",
+      "parentId": null,
+      "kind": "species",
+      "name": {
+        "en": "Coffea canephora (Robusta)",
+        "id": "Coffea canephora (Robusta)"
+      },
+      "scientificLabel": "Lower Guinea / Congolian Clade · 2n=22 · ♂ Donor",
+      "originRegion": {
+        "en": "Guineo-Congolian Forest Belt (West to East-Central Africa)",
+        "id": "Sabuk Hutan Guineo-Congolian (Afrika Barat hingga Tengah-Timur)"
+      },
+      "notableTraits": {
+        "en": "Paternal progenitor of Arabica; broad deeply-veined leaves, high caffeine (1.7–2.8%), strong disease resilience.",
+        "id": "Tetua paternal Arabika; daun lebar berurat tegas, kafein tinggi (1,7–2,8%), ketahanan penyakit kuat."
+      },
+      "labGeneticNote": {
+        "en": "Reference genome sequenced by Denoeud et al. (2014, Science). Structured into 8 wild genetic clusters (Groups A, B, C, D, E, G, O, R) by Mérot-L'Anthoëne et al. (2019).",
+        "id": "Genom referensi dipetakan Denoeud et al. (2014, Science). Terstruktur menjadi 8 klaster genetik liar (Grup A, B, C, D, E, G, O, R) oleh Mérot-L'Anthoëne et al. (2019)."
+      },
+      "rustResistance": "very-high",
+      "droughtTolerance": "high",
+      "relatedTerroirIds": ["ug-elgon-rwenzori", "cd-kivu", "vn-da-lat-lam-dong"],
+      "citationIds": ["denoeud-2014", "merot-2019", "cubry-2013"]
+    },
+    {
+      "id": "canephora-guinean-d",
+      "speciesId": "coffea-canephora",
+      "parentId": "sp-canephora",
+      "kind": "genetic-group",
+      "name": {
+        "en": "Guinean Pool (Group D · Niaouli)",
+        "id": "Kolam Gen Guinean (Grup D · Niaouli)"
+      },
+      "scientificLabel": "Upper Guinea · West of Dahomey Gap",
+      "originRegion": {
+        "en": "Guinea, Côte d'Ivoire & Liberia",
+        "id": "Guinea, Pantai Gading & Liberia"
+      },
+      "notableTraits": {
+        "en": "Early maturing, drought-tolerant West African lineage; crossed with Congolese pools to unlock strong F1 hybrid vigor.",
+        "id": "Garis keturunan Afrika Barat matang awal dan tahan kering; disilangkan dengan Congolese untuk heterosis F1 kuat."
+      },
+      "labGeneticNote": {
+        "en": "Isolated historically west of the Dahomey Gap savanna corridor (Cubry et al., 2013); genetically differentiated from Central African Congolese pools on the 8.5K SNP array (Mérot-L'Anthoëne et al., 2019).",
+        "id": "Terisolasi secara historis di barat koridor sabana Dahomey Gap (Cubry et al., 2013); terpisah jelas dari kolam Congolese pada array 8,5K SNP (Mérot-L'Anthoëne et al., 2019)."
+      },
+      "rustResistance": "high",
+      "droughtTolerance": "very-high",
+      "relatedTerroirIds": ["in-chikmagalur-malabar"],
+      "citationIds": ["cubry-2013", "merot-2019"]
+    },
+    {
+      "id": "canephora-congolese-sg1",
+      "speciesId": "coffea-canephora",
+      "parentId": "sp-canephora",
+      "kind": "genetic-group",
+      "name": {
+        "en": "Congolese SG1 (Conilon / Kouillou)",
+        "id": "Congolese SG1 (Conilon / Kouillou)"
+      },
+      "scientificLabel": "Subgroups A & C · Atlantic Central Africa",
+      "originRegion": {
+        "en": "Gabon, Republic of Congo & Espírito Santo (Brazil)",
+        "id": "Gabon, Republik Kongo & Espírito Santo (Brasil)"
+      },
+      "notableTraits": {
+        "en": "Backbone of Brazil's Conilon industry; higher drought tolerance and sweeter, rounder cup than raw lowland wild types.",
+        "id": "Tulang punggung industri Conilon Brasil; toleransi kekeringan tinggi dan cangkir lebih bulat manis dibanding tipe liar."
+      },
+      "labGeneticNote": {
+        "en": "Maps to Congolese Subgroup A (Gabon/West DRC) and Subgroup C (Cameroon/NE Congo), forming the major Atlantic coastal refugium pool (Cubry et al., 2013; Mérot-L'Anthoëne et al., 2019).",
+        "id": "Memetakan Subgrup Congolese A (Gabon/Kongo barat) dan Subgrup C (Kamerun/Kongo timur laut), membentuk kolam refugium pesisir Atlantik utama (Cubry et al., 2013; Mérot-L'Anthoëne et al., 2019)."
+      },
+      "rustResistance": "very-high",
+      "droughtTolerance": "high",
+      "relatedTerroirIds": ["br-cerrado-sul-de-minas", "vn-da-lat-lam-dong"],
+      "citationIds": ["cubry-2013", "merot-2019"]
+    },
+    {
+      "id": "canephora-congolese-sg2",
+      "speciesId": "coffea-canephora",
+      "parentId": "sp-canephora",
+      "kind": "genetic-group",
+      "name": {
+        "en": "Congolese SG2 (Robusta · Nganda & Erecta)",
+        "id": "Congolese SG2 (Robusta · Nganda & Erecta)"
+      },
+      "scientificLabel": "Subgroups B, E, G, O & R · Congo Basin & Uganda",
+      "originRegion": {
+        "en": "DR Congo, Uganda, Central African Republic, Indonesia & Vietnam",
+        "id": "RD Kongo, Uganda, Afrika Tengah, Indonesia & Vietnam"
+      },
+      "notableTraits": {
+        "en": "Classic vigorous Robusta selections (Nganda spreading vs Erecta upright) plus modern washed/honey Fine Robusta micro-lots.",
+        "id": "Seleksi Robusta klasik tangguh (Nganda menyebar vs Erecta tegak) serta micro-lot Fine Robusta washed/honey modern."
+      },
+      "labGeneticNote": {
+        "en": "Encompasses Congo Basin subgroups (B, E, R) and unique wild Ugandan Subgroup O; high heterozygosity underpins yield stability and leaf-rust immunity (Mérot-L'Anthoëne et al., 2019; Denoeud et al., 2014).",
+        "id": "Mencakup subgrup Cekungan Kongo (B, E, R) serta Subgrup O liar unik Uganda; heterozigositas tinggi menopang stabilitas hasil dan imunitas karat daun (Mérot-L'Anthoëne et al., 2019; Denoeud et al., 2014)."
+      },
+      "rustResistance": "very-high",
+      "droughtTolerance": "high",
+      "relatedTerroirIds": ["ug-elgon-rwenzori", "cd-kivu", "id-java-highlands", "vn-da-lat-lam-dong"],
+      "citationIds": ["merot-2019", "denoeud-2014", "cubry-2013"]
+    },
+    {
+      "id": "sp-eugenioides",
+      "speciesId": "coffea-eugenioides",
+      "parentId": null,
+      "kind": "species",
+      "name": {
+        "en": "Coffea eugenioides",
+        "id": "Coffea eugenioides"
+      },
+      "scientificLabel": "East-Central Africa Clade · 2n=22 · ♀ Maternal Donor",
+      "originRegion": {
+        "en": "East African Rift Montane Forests (Kenya, Uganda, Rwanda, DRC)",
+        "id": "Hutan Pegunungan Celah Afrika Timur (Kenya, Uganda, Rwanda, Kongo)"
+      },
+      "notableTraits": {
+        "en": "Maternal progenitor of Arabica; ultra-low caffeine (0.2–0.7%), intensely sweet stevia-like cup, small narrow seeds & leaves.",
+        "id": "Tetua maternal Arabika; kafein sangat rendah (0,2–0,7%), rasa manis intens mirip stevia, biji dan daun kecil ramping."
+      },
+      "labGeneticNote": {
+        "en": "Donated the chloroplast genome and subgenome E during the natural allotetraploid birth of C. arabica 350–610 kya (Lashermes et al., 1999; Maurin et al., 2007; Salojärvi et al., 2024).",
+        "id": "Menyumbangkan genom kloroplas dan subgenom E saat kelahiran alotetraploid alami C. arabica 350–610 ribu tahun lalu (Lashermes et al., 1999; Maurin et al., 2007; Salojärvi et al., 2024)."
+      },
+      "rustResistance": "moderate",
+      "droughtTolerance": "low",
+      "relatedTerroirIds": ["ke-nyeri-kirinyaga", "ug-elgon-rwenzori", "cd-kivu"],
+      "citationIds": ["lashermes-1999", "maurin-2007", "salojarvi-2024", "campa-2005"]
+    },
+    {
+      "id": "eugenioides-rift-highland",
+      "speciesId": "coffea-eugenioides",
+      "parentId": "sp-eugenioides",
+      "kind": "genetic-group",
+      "name": {
+        "en": "Rift Montane & Specialty Micro-Lots",
+        "id": "Pegunungan Rift & Micro-Lot Spesialti"
+      },
+      "scientificLabel": "Wild East African & Colombian Experimental Plots",
+      "originRegion": {
+        "en": "Nandi/Kakamega (Kenya), Uganda & Valle del Cauca (Colombia)",
+        "id": "Nandi/Kakamega (Kenya), Uganda & Valle del Cauca (Kolombia)"
+      },
+      "notableTraits": {
+        "en": "Cultivated in tiny specialty plots for competition roasting; zero perceived bitterness, low chlorogenic acids, velvety sweetness.",
+        "id": "Dibudidayakan di kebun spesialti mungil untuk kompetisi barista; nyaris tanpa pahit, asam klorogenat rendah, manis lembut."
+      },
+      "labGeneticNote": {
+        "en": "Analytical profiling confirms 0.2–0.7% caffeine dmb and ~3–5% total chlorogenic acids (Campa et al., 2005); key wild genetic reservoir for decaf-by-nature breeding.",
+        "id": "Profil analitik mengonfirmasi kafein 0,2–0,7% dmb dan total asam klorogenat ~3–5% (Campa et al., 2005); reservoir genetik utama pemuliaan rendah kafein alami."
+      },
+      "rustResistance": "moderate",
+      "droughtTolerance": "low",
+      "relatedTerroirIds": ["ke-nyeri-kirinyaga", "co-quindio-cauca", "rw-nyamasheke-gakenke"],
+      "citationIds": ["campa-2005", "salojarvi-2024"]
+    },
+    {
+      "id": "sp-arabica",
+      "speciesId": "coffea-arabica",
+      "parentId": "sp-eugenioides",
+      "secondaryParentId": "sp-canephora",
+      "kind": "species",
+      "name": {
+        "en": "Coffea arabica (Allotetraploid)",
+        "id": "Coffea arabica (Alotetraploid)"
+      },
+      "scientificLabel": "♀ C. eugenioides × ♂ C. canephora · 2n=4x=44",
+      "originRegion": {
+        "en": "SW Ethiopian Highlands (350–610 kya) → Yemen Domestication",
+        "id": "Dataran Tinggi Ethiopia Barat Daya (350–610 ribu thn lalu) → Domestikasi Yaman"
+      },
+      "notableTraits": {
+        "en": "Single natural polyploidization united Eugenoides elegance with Canephora vitality; self-fertile, elongated S-creased bean.",
+        "id": "Satu poliploidisasi alami memadukan keanggunan Eugenioides dan ketangguhan Canephora; menyerbuk sendiri, biji lonjong berbelah huruf S."
+      },
+      "labGeneticNote": {
+        "en": "Salojärvi et al. (2024, Nature Genetics) dated the founding hybridization to 350–610 kya with wild-vs-cultivar divergence ~30.5 kya; Scalabrin et al. (2020) confirmed its single-origin bottleneck.",
+        "id": "Salojärvi et al. (2024, Nature Genetics) menanggalkan hibridisasi pendiri 350–610 ribu tahun lalu dengan divergensi liar vs kultivar ~30,5 ribu tahun lalu; Scalabrin et al. (2020) mengonfirmasi bottleneck asal tunggalnya."
+      },
+      "rustResistance": "low",
+      "droughtTolerance": "low",
+      "relatedTerroirIds": ["et-yirgacheffe", "ye-haraz-bani-mattar", "co-huila", "id-aceh-gayo"],
+      "citationIds": ["salojarvi-2024", "scalabrin-2020", "lashermes-1999"]
+    },
+    {
+      "id": "ethiopian-landraces",
+      "speciesId": "coffea-arabica",
+      "parentId": "sp-arabica",
+      "kind": "lineage",
+      "name": {
+        "en": "Ethiopian Landraces (Primary Pool)",
+        "id": "Landrace Ethiopia (Kolam Primer)"
+      },
+      "scientificLabel": "Ethiopian-Only (EO) Wild & Forest Cluster",
+      "originRegion": {
+        "en": "Kaffa, Yirgacheffe, Sidama & Guji (Ethiopia)",
+        "id": "Kaffa, Yirgacheffe, Sidama & Guji (Ethiopia)"
+      },
+      "notableTraits": {
+        "en": "Highest genetic diversity within C. arabica; extraordinary jasmine, bergamot, peach, and wild floral complexity.",
+        "id": "Keragaman genetik tertinggi di dalam C. arabica; kompleksitas melati, bergamot, persik, dan floral liar yang luar biasa."
+      },
+      "labGeneticNote": {
+        "en": "Montagnon et al. (2021) and Scalabrin et al. (2020) separate wild Ethiopian accessions into the Ethiopian-Only (EO) cluster, holding private alleles absent from global Typica/Bourbon lines.",
+        "id": "Montagnon et al. (2021) dan Scalabrin et al. (2020) memisahkan aksesi liar Ethiopia ke klaster Ethiopian-Only (EO) yang menyimpan alel unik yang hilang pada lini Typica/Bourbon global."
+      },
+      "rustResistance": "moderate",
+      "droughtTolerance": "moderate",
+      "relatedTerroirIds": ["et-yirgacheffe", "et-sidama", "et-guji", "et-harrar"],
+      "citationIds": ["scalabrin-2020", "montagnon-2021", "salojarvi-2024"]
+    },
+    {
+      "id": "gesha",
+      "speciesId": "coffea-arabica",
+      "parentId": "ethiopian-landraces",
+      "kind": "cultivar",
+      "name": {
+        "en": "Gesha / Geisha",
+        "id": "Gesha / Geisha"
+      },
+      "scientificLabel": "Ethiopian Landrace → CATIE T.2722 → Boquete",
+      "originRegion": {
+        "en": "Gori Gesha Forest (Ethiopia) → Panama, Colombia & Costa Rica",
+        "id": "Hutan Gori Gesha (Ethiopia) → Panama, Kolombia & Kosta Rika"
+      },
+      "notableTraits": {
+        "en": "Elongated slender seeds, explosive jasmine blossom, white peach, and Earl Grey bergamot clarity at >1,600 masl.",
+        "id": "Biji lonjong ramping, ledakan aroma bunga melati, persik putih, dan kejernihan bergamot Earl Grey di atas 1.600 mdpl."
+      },
+      "labGeneticNote": {
+        "en": "Clusters firmly with wild SW Ethiopian accessions rather than Typica/Bourbon (Scalabrin et al., 2020), explaining its distinctive aromatic terpene biosynthesis (linalool/geraniol).",
+        "id": "Mengelompok kuat bersama aksesi liar Ethiopia barat daya alih-alih Typica/Bourbon (Scalabrin et al., 2020), menjelaskan biosintesis terpena aromatik khasnya (linalool/geraniol)."
+      },
+      "rustResistance": "moderate",
+      "droughtTolerance": "low",
+      "relatedTerroirIds": ["pa-boquete-volcan", "et-guji", "co-quindio-cauca", "cr-tarrazu-west-valley"],
+      "citationIds": ["scalabrin-2020", "salojarvi-2024"]
+    },
+    {
+      "id": "abyssinia-gayo",
+      "speciesId": "coffea-arabica",
+      "parentId": "ethiopian-landraces",
+      "kind": "cultivar",
+      "name": {
+        "en": "Abyssinia (Nusantara Ethiopian Heirloom)",
+        "id": "Abyssinia (Heirloom Ethiopia Nusantara)"
+      },
+      "scientificLabel": "Ethiopian Introduction (1928) · Aceh Gayo & Java",
+      "originRegion": {
+        "en": "Ethiopia → Aceh Gayo Highlands & East Java (Indonesia)",
+        "id": "Ethiopia → Dataran Tinggi Gayo Aceh & Jawa Timur (Indonesia)"
+      },
+      "notableTraits": {
+        "en": "Large elongated seeds, bronze young leaf tips, sweet herbal-floral elegance with crisp volcanic acidity.",
+        "id": "Biji besar lonjong, pucuk daun muda perunggu, keanggunan floral-herbal manis dengan keasaman vulkanik segar."
+      },
+      "labGeneticNote": {
+        "en": "Introduced to Java and Sumatra from Ethiopia in the early 20th century, retaining broader highland adaptability alongside classic Typica selections in Nusantara terroirs.",
+        "id": "Diperkenalkan ke Jawa dan Sumatra dari Ethiopia pada awal abad ke-20, mempertahankan adaptabilitas dataran tinggi luas berdampingan dengan seleksi Typica klasik di terroir Nusantara."
+      },
+      "rustResistance": "moderate",
+      "droughtTolerance": "moderate",
+      "relatedTerroirIds": ["id-aceh-gayo", "id-java-highlands"],
+      "citationIds": ["scalabrin-2020", "anthony-2002"]
+    },
+    {
+      "id": "jarc-74110-74158",
+      "speciesId": "coffea-arabica",
+      "parentId": "ethiopian-landraces",
+      "kind": "cultivar",
+      "name": {
+        "en": "JARC Selections (74110 · 74112 · 74158)",
+        "id": "Seleksi JARC (74110 · 74112 · 74158)"
+      },
+      "scientificLabel": "Metu-Bishari Forest (1974) · Jimma Agricultural Research Center",
+      "originRegion": {
+        "en": "Illubabor (Metu-Bishari) → Sidama (Bensa), Guji & Yirgacheffe (Ethiopia)",
+        "id": "Illubabor (Metu-Bishari) → Sidama (Bensa), Guji & Yirgacheffe (Ethiopia)"
+      },
+      "notableTraits": {
+        "en": "Compact high-altitude cultivars with small dense seeds, strong Coffee Berry Disease (CBD) resistance, and vibrant citrus, peach, and floral-tea clarity—replacing the vague 'Heirloom' catch-all.",
+        "id": "Kultivar dataran tinggi kompak berbiji kecil padat, tahan kuat terhadap Coffee Berry Disease (CBD), serta menghadirkan kejernihan sitrus, persik, dan teh floral—menggantikan label umum 'Heirloom'."
+      },
+      "labGeneticNote": {
+        "en": "The '74' prefix marks the 1974 collection of wild CBD-resistant mother trees in southwestern Ethiopia screened under the pathology framework documented by van der Graaff (1978, Neth. J. Plant Pathol.) and released by JARC/EIAR in 1978–1979. Widely documented on modern specialty single-variety lots in Sidama & Guji (Feran, 2024).",
+        "id": "Awalan '74' menandai tahun 1974 saat pohon induk liar tahan CBD dikoleksi di hutan Ethiopia barat daya melalui metode skrining patologi van der Graaff (1978, Neth. J. Plant Pathol.) dan dirilis JARC/EIAR pada 1978–1979. Kini banyak dilacak spesifik pada lot spesialti Sidama & Guji (Feran, 2024)."
+      },
+      "rustResistance": "high",
+      "droughtTolerance": "moderate",
+      "relatedTerroirIds": ["et-sidama", "et-guji", "et-yirgacheffe"],
+      "citationIds": ["vandergraaff-1978", "scalabrin-2020", "feran-2024"]
+    },
+    {
+      "id": "sl09-inca-gesha",
+      "speciesId": "coffea-arabica",
+      "parentId": "ethiopian-landraces",
+      "kind": "cultivar",
+      "isControversial": true,
+      "controversyNote": {
+        "en": "UNRESOLVED ORIGIN CONTROVERSY: Sold for years in Inkawasi/Cusco (Peru) as 'Inca Gesha', 11-SSR DNA testing by Christophe Montagnon (RD2 Vision, samples via SEY Coffee) showed it is NOT Core-Ethiopia Gesha, instead matching the Ethiopian Legacy reference for SL09—a late-1930s Kenyan Scott Agricultural Laboratories selection that Kenyan records (P.A. Jones) state was NEVER commercially released due to CBD/rust susceptibility. Christopher Feran (Jan 2026) flags that 'SL09' is a functional DNA match rather than a closed historical paper trail (missing Tingo María FAO archives vs early Columnaris/British trade hypotheses).",
+        "id": "KONTROVERSI ASAL-USUL BELUM TUNTAS: Bertahun-tahun dijual di Inkawasi/Cusco (Peru) sebagai 'Inca Gesha', uji sidik jari DNA 11-SSR oleh Christophe Montagnon (RD2 Vision, sampel via SEY Coffee) membuktikan kopi ini BUKAN Gesha (Core Ethiopia), melainkan cocok dengan referensi grup Ethiopian Legacy milik SL09—seleksi Scott Agricultural Laboratories Kenya akhir 1930-an yang menurut arsip P.A. Jones TIDAK PERNAH dirilis komersial karena rentan CBD/karat daun. Christopher Feran (Jan 2026) menegaskan label 'SL09' adalah pemetaan DNA fungsional sementara jejak sejarahnya masih misterius (hilangnya arsip stasiun FAO Tingo María vs hipotesis jalur kolonial/Columnaris)."
+      },
+      "name": {
+        "en": "SL09 / \"Inca Gesha\" (Controversial)",
+        "id": "SL09 / \"Inca Gesha\" (Kontroversial)"
+      },
+      "scientificLabel": "Ethiopian Legacy Group · Disputed Scott Labs Kenya ↔ Peru Lineage",
+      "originRegion": {
+        "en": "Inkawasi & Cusco Highlands (Peru) · DNA Match to Scott Labs Kenya (1930s)",
+        "id": "Dataran Tinggi Inkawasi & Cusco (Peru) · Cocok DNA ke Scott Labs Kenya (1930-an)"
+      },
+      "notableTraits": {
+        "en": "Delicate floral-bergamot, stone fruit, and sparkling tea-like cup rivaling Gesha at extreme Andean altitudes (~1,900–2,200 masl), yet genetically distinct from Gesha.",
+        "id": "Cangkir floral-bergamot halus, buah batu, dan teh berkilau yang menyaingi Gesha di ketinggian ekstrem Andes (~1.900–2.200 mdpl), namun berbeda genetik dari Gesha sejati."
+      },
+      "labGeneticNote": {
+        "en": "11-SSR molecular profiling (Pruvot-Woehl et al., 2020 methodology; RD2 Vision) separated Inkawasi 'Inca Gesha' from Core-Ethiopia Gesha into the Ethiopian Legacy cluster near reference accession SL09. Feran (2026) warns against assuming direct Kenyan commercial export without archival proof.",
+        "id": "Profil molekuler 11-SSR (metodologi Pruvot-Woehl et al., 2020; RD2 Vision) memisahkan 'Inca Gesha' Inkawasi dari Gesha Core-Ethiopia ke klaster Ethiopian Legacy dekat aksesi referensi SL09. Feran (2026) mengingatkan agar tidak langsung mengasumsikan ekspor komersial Kenya tanpa bukti arsip."
+      },
+      "rustResistance": "low",
+      "droughtTolerance": "moderate",
+      "relatedTerroirIds": ["pe-cajamarca-cusco", "ke-nyeri-kirinyaga"],
+      "citationIds": ["feran-2026", "pruvot-woehl-2020", "scalabrin-2020"]
+    },
+    {
+      "id": "pink-bourbon",
+      "speciesId": "coffea-arabica",
+      "parentId": "ethiopian-landraces",
+      "kind": "cultivar",
+      "isControversial": true,
+      "controversyNote": {
+        "en": "DNA RECLASSIFIED (NOT A BOURBON): Long marketed across Huila, Colombia as a natural cross between Red and Yellow Bourbon due to its salmon-pink cherries. DNA fingerprinting (Caravela, World Coffee Research & RD2 Vision; documented by Christopher Feran, 2024) revealed Pink Bourbon is an Ethiopian landrace unrelated to the Bourbon lineage.",
+        "id": "DIREKLASIFIKASI DNA (BUKAN BOURBON): Lama dipasarkan di Huila, Kolombia sebagai persilangan alami Red × Yellow Bourbon karena buah cerinya merah muda. Uji sidik jari DNA (Caravela, World Coffee Research & RD2 Vision; didokumentasikan Christopher Feran, 2024) membuktikan Pink Bourbon sebenarnya adalah landrace Ethiopia yang tidak berkerabat dengan Bourbon."
+      },
+      "name": {
+        "en": "Pink Bourbon (DNA-Reclassified)",
+        "id": "Pink Bourbon (Reklasifikasi DNA)"
+      },
+      "scientificLabel": "Ethiopian Landrace Cluster · Misnamed in Huila, Colombia",
+      "originRegion": {
+        "en": "Ethiopia (Genomic Origin) → Huila & Tolima (Colombia)",
+        "id": "Ethiopia (Asal Genomik) → Huila & Tolima (Kolombia)"
+      },
+      "notableTraits": {
+        "en": "Salmon-pink ripe cherries, pink grapefruit, jasmine blossom, wild strawberry, and silky honeyed acidity.",
+        "id": "Buah ceri matang merah muda salmon, jeruk bali merah muda, bunga melati, stroberi liar, dan keasaman madu lembut."
+      },
+      "labGeneticNote": {
+        "en": "SSR marker fingerprinting (Pruvot-Woehl et al., 2020; Feran, 2024) places authentic Colombian Pink Bourbon inside the Ethiopian landrace group rather than the narrow Yemen-derived Bourbon branch.",
+        "id": "Sidik jari marka SSR (Pruvot-Woehl et al., 2020; Feran, 2024) menempatkan Pink Bourbon autentik Kolombia di dalam grup landrace Ethiopia, bukan cabang sempit Bourbon asal Yaman."
+      },
+      "rustResistance": "moderate",
+      "droughtTolerance": "moderate",
+      "relatedTerroirIds": ["co-huila", "co-quindio-cauca"],
+      "citationIds": ["feran-2024", "pruvot-woehl-2020", "scalabrin-2020"]
+    },
+    {
+      "id": "chiroso",
+      "speciesId": "coffea-arabica",
+      "parentId": "ethiopian-landraces",
+      "kind": "cultivar",
+      "isControversial": true,
+      "controversyNote": {
+        "en": "DNA RECLASSIFIED (NOT CATURRA): Cultivated in Urrao, Antioquia (Colombia) under the name 'Caturra Chiroso' due to its compact dwarf stature. RD2 Vision 11-SSR DNA testing (Feran, 2024) proved Chiroso belongs to the Core Ethiopia genetic group—its dwarfism is an independent parallel mutation, not Caturra ancestry.",
+        "id": "DIREKLASIFIKASI DNA (BUKAN CATURRA): Dibudidayakan di Urrao, Antioquia (Kolombia) dengan nama 'Caturra Chiroso' karena perawakannya kerdil kompak. Uji DNA 11-SSR RD2 Vision (Feran, 2024) membuktikan Chiroso masuk grup genetik Core Ethiopia—sifat kerdilnya adalah mutasi paralel independen, bukan keturunan Caturra."
+      },
+      "name": {
+        "en": "Chiroso (DNA-Reclassified)",
+        "id": "Chiroso (Reklasifikasi DNA)"
+      },
+      "scientificLabel": "Core Ethiopia Landrace · Parallel Dwarf Mutation (Urrao)",
+      "originRegion": {
+        "en": "Ethiopia (Genomic Origin) → Urrao, Antioquia (Colombia)",
+        "id": "Ethiopia (Asal Genomik) → Urrao, Antioquia (Kolombia)"
+      },
+      "notableTraits": {
+        "en": "Elongated slender beans on compact cold-hardy highland trees (>2,000 masl); bright lemongrass, white floral, and tropical stone-fruit cup.",
+        "id": "Biji lonjong ramping pada pohon kerdil tahan dingin dataran tinggi (>2.000 mdpl); serai cerah, bunga putih, dan buah batu tropis."
+      },
+      "labGeneticNote": {
+        "en": "11-SSR genotyping by RD2 Vision (Pruvot-Woehl et al., 2020; Feran, 2024) assigned Chiroso to Core Ethiopia while flagging off-type instability across unselected nursery lots.",
+        "id": "Genotiping 11-SSR oleh RD2 Vision (Pruvot-Woehl et al., 2020; Feran, 2024) memasukkan Chiroso ke Core Ethiopia sekaligus mencatat risiko ketidakstabilan genetik pada bibit non-seleksi."
+      },
+      "rustResistance": "moderate",
+      "droughtTolerance": "moderate",
+      "relatedTerroirIds": ["co-quindio-cauca", "co-narino"],
+      "citationIds": ["feran-2024", "pruvot-woehl-2020"]
+    },
+    {
+      "id": "sidra",
+      "speciesId": "coffea-arabica",
+      "parentId": "ethiopian-landraces",
+      "kind": "cultivar",
+      "isControversial": true,
+      "controversyNote": {
+        "en": "DNA RECLASSIFIED (NOT TYPICA × BOURBON): Popularized in Pichincha/Loja, Ecuador with folklore claiming an accidental Typica × Bourbon cross on a former Nestlé research farm. DNA fingerprinting (RD2 Vision / WCR; reviewed by Feran, 2024) places Sidra squarely within Ethiopian landrace genetics.",
+        "id": "DIREKLASIFIKASI DNA (BUKAN TYPICA × BOURBON): Populer di Pichincha/Loja, Ekuador dengan kisah populer sebagai persilangan tak sengaja Typica × Bourbon di bekas kebun riset Nestlé. Sidik jari DNA (RD2 Vision / WCR; diulas Feran, 2024) menempatkan Sidra pada kelompok genetik landrace Ethiopia."
+      },
+      "name": {
+        "en": "Sidra (DNA-Reclassified)",
+        "id": "Sidra (Reklasifikasi DNA)"
+      },
+      "scientificLabel": "Ethiopian Genetic Cluster · Ecuadorian Specialty Folklore",
+      "originRegion": {
+        "en": "Ethiopia (Genomic Origin) → Pichincha & Loja (Ecuador) & Colombia",
+        "id": "Ethiopia (Asal Genomik) → Pichincha & Loja (Ekuador) & Kolombia"
+      },
+      "notableTraits": {
+        "en": "Syrupy red-berry hibiscus acidity, candied rosewater, and intense aromatic sweetness celebrated in Brewers Cup competitions.",
+        "id": "Keasaman beri merah-kembang sepatu bertekstur sirup, air mawar manis, dan aroma intens yang sering menjuarai Brewers Cup."
+      },
+      "labGeneticNote": {
+        "en": "Genetic authentication under WCR/RD2 Vision frameworks (Pruvot-Woehl et al., 2020; Feran, 2024) contradicts the Typica × Bourbon origin myth, aligning Sidra alongside other elite South American Ethiopian-lineage discoveries.",
+        "id": "Autentikasi genetik berbasis kerangka WCR/RD2 Vision (Pruvot-Woehl et al., 2020; Feran, 2024) membantah mitos asal Typica × Bourbon, menyejajarkan Sidra dengan temuan elite garis keturunan Ethiopia lain di Amerika Selatan."
+      },
+      "rustResistance": "low",
+      "droughtTolerance": "moderate",
+      "relatedTerroirIds": ["ec-pichincha-loja", "co-quindio-cauca"],
+      "citationIds": ["feran-2024", "pruvot-woehl-2020"]
+    },
+    {
+      "id": "yemen-clusters",
+      "speciesId": "coffea-arabica",
+      "parentId": "sp-arabica",
+      "kind": "lineage",
+      "name": {
+        "en": "Yemen Secondary Domestication Pool",
+        "id": "Domestikasi Sekunder Yaman"
+      },
+      "scientificLabel": "5 Genetic Clusters incl. New-Yemen & Typica-Bourbon",
+      "originRegion": {
+        "en": "Haraz, Bani Mattar & Western Mountain Terraces (Yemen)",
+        "id": "Teras Pegunungan Haraz, Bani Mattar & Barat Yaman"
+      },
+      "notableTraits": {
+        "en": "Historic gateway of global Arabica; extreme stone-terrace drought adaptation and dense spiced-fruit cup.",
+        "id": "Gerbang historis penyebaran Arabika dunia; adaptasi teras batu tahan kering ekstrem dan rasa buah rempah padat."
+      },
+      "labGeneticNote": {
+        "en": "Montagnon et al. (2021, GRCE) discovered a unique 'New-Yemen' genetic cluster (commercialized as Yemenia) alongside Yemen Typica-Bourbon, Yemen SL-34, and SL-17 lineages.",
+        "id": "Montagnon et al. (2021, GRCE) menemukan klaster genetik unik 'New-Yemen' (dikenal sebagai Yemenia) berdampingan dengan garis keturunan Yemen Typica-Bourbon, Yemen SL-34, dan SL-17."
+      },
+      "rustResistance": "low",
+      "droughtTolerance": "high",
+      "relatedTerroirIds": ["ye-haraz-bani-mattar"],
+      "citationIds": ["montagnon-2021", "anthony-2002"]
+    },
+    {
+      "id": "typica-lineage",
+      "speciesId": "coffea-arabica",
+      "parentId": "yemen-clusters",
+      "kind": "lineage",
+      "name": {
+        "en": "Typica Lineage",
+        "id": "Garis Keturunan Typica"
+      },
+      "scientificLabel": "C. arabica var. typica · Yemen → Java → Americas",
+      "originRegion": {
+        "en": "Yemen → Java (1699) → Amsterdam → Caribbean & Latin America",
+        "id": "Yaman → Jawa (1699) → Amsterdam → Karibia & Amerika Latin"
+      },
+      "notableTraits": {
+        "en": "Tall bronze-tipped tree, low yield, benchmark clean cup clarity with delicate citrus, honey, and tea-like elegance.",
+        "id": "Pohon tinggi berujung daun perunggu, produktivitas rendah, tolok ukur kejernihan cangkir dengan sitrus lembut, madu, dan elegan seperti teh."
+      },
+      "labGeneticNote": {
+        "en": "Anthony et al. (2002, TAG) proved global Typica descends from a single Dutch botanical lineage traced to Yemen via Java, displaying ultra-low SSR/AFLP polymorphism.",
+        "id": "Anthony et al. (2002, TAG) membuktikan Typica global berasal dari satu jalur botani Belanda dari Yaman via Jawa dengan polimorfisme SSR/AFLP sangat rendah."
+      },
+      "rustResistance": "low",
+      "droughtTolerance": "low",
+      "relatedTerroirIds": ["id-java-highlands", "jm-blue-mountains", "us-hawaii-kona-kau", "pe-cajamarca-cusco"],
+      "citationIds": ["anthony-2002", "scalabrin-2020", "salojarvi-2024"]
+    },
+    {
+      "id": "blue-mountain",
+      "speciesId": "coffea-arabica",
+      "parentId": "typica-lineage",
+      "kind": "cultivar",
+      "name": {
+        "en": "Blue Mountain & Kona Typica",
+        "id": "Blue Mountain & Kona Typica"
+      },
+      "scientificLabel": "Island-Adapted Typica Selections",
+      "originRegion": {
+        "en": "Jamaica Blue Mountains, Hawaii Kona & PNG Highlands",
+        "id": "Blue Mountains Jamaika, Kona Hawaii & Dataran Tinggi PNG"
+      },
+      "notableTraits": {
+        "en": "Silky balanced body, clean floral-nut sweetness, low bitterness, adapted to misty volcanic mountain slopes.",
+        "id": "Body seimbang sehalus sutra, manis floral-kacang bersih, pahit rendah, teradaptasi pada lereng gunung berapi berkabut."
+      },
+      "labGeneticNote": {
+        "en": "Genomically clusters tightly inside the narrow Typica sub-branch (Anthony et al., 2002; Scalabrin et al., 2020), illustrating how terroir microclimate shapes sensory expression.",
+        "id": "Secara genomik mengelompok ketat di dalam sub-cabang Typica sempit (Anthony et al., 2002; Scalabrin et al., 2020), memperlihatkan kuatnya pengaruh mikroklimat terroir terhadap rasa."
+      },
+      "rustResistance": "low",
+      "droughtTolerance": "low",
+      "relatedTerroirIds": ["jm-blue-mountains", "us-hawaii-kona-kau", "pg-wahgi-eastern-highlands"],
+      "citationIds": ["anthony-2002", "scalabrin-2020"]
+    },
+    {
+      "id": "maragogipe",
+      "speciesId": "coffea-arabica",
+      "parentId": "typica-lineage",
+      "kind": "cultivar",
+      "name": {
+        "en": "Maragogipe (Elephant Bean)",
+        "id": "Maragogipe (Biji Gajah)"
+      },
+      "scientificLabel": "Spontaneous Giant-Seed Typica Mutation · Bahia 1870",
+      "originRegion": {
+        "en": "Bahia (Brazil) → Mexico, Nicaragua & Guatemala",
+        "id": "Bahia (Brasil) → Meksiko, Nikaragua & Guatemala"
+      },
+      "notableTraits": {
+        "en": "Enormous porous beans, wide leaves, soft aromatic citrus-floral cup; key parent of Pacamara and Maracaturra.",
+        "id": "Biji berukuran raksasa berpori, daun lebar, rasa sitrus-floral aromatik lembut; tetua kunci Pacamara dan Maracaturra."
+      },
+      "labGeneticNote": {
+        "en": "Single-gene dominant mutation (Mg) arising within Typica; retains Typica susceptibility to leaf rust while contributing oversized seed morphology.",
+        "id": "Mutasi dominan gen tunggal (Mg) yang muncul di dalam Typica; mempertahankan kerentanan karat daun Typica sambil menyumbang morfologi biji raksasa."
+      },
+      "rustResistance": "low",
+      "droughtTolerance": "low",
+      "relatedTerroirIds": ["ni-jinotega-nueva-segovia", "mx-chiapas-oaxaca"],
+      "citationIds": ["anthony-2002", "scalabrin-2020"]
+    },
+    {
+      "id": "bourbon-lineage",
+      "speciesId": "coffea-arabica",
+      "parentId": "yemen-clusters",
+      "kind": "lineage",
+      "name": {
+        "en": "Bourbon Lineage",
+        "id": "Garis Keturunan Bourbon"
+      },
+      "scientificLabel": "C. arabica var. bourbon · Yemen → Réunion (1715)",
+      "originRegion": {
+        "en": "Yemen → Île Bourbon (Réunion) → East Africa & Latin America",
+        "id": "Yaman → Pulau Bourbon (Réunion) → Afrika Timur & Amerika Latin"
+      },
+      "notableTraits": {
+        "en": "Green-tipped leaves, 20–30% higher yield than Typica, famous syrupy caramel-fruit sweetness and velvety body.",
+        "id": "Pucuk daun hijau, hasil 20–30% lebih tinggi dari Typica, terkenal karena manis karamel-buah dan body beludru."
+      },
+      "labGeneticNote": {
+        "en": "Propagated from a small number of Mocha/Yemen plants taken by France to Île Bourbon (Anthony et al., 2002); forms the foundational genetic branch for Caturra, Pacas, Villa Sarchí, and SL28.",
+        "id": "Diperbanyak dari segelintir bibit Mocha/Yaman yang dibawa Prancis ke Pulau Bourbon (Anthony et al., 2002); menjadi cabang genetik fondasi bagi Caturra, Pacas, Villa Sarchí, dan SL28."
+      },
+      "rustResistance": "low",
+      "droughtTolerance": "low",
+      "relatedTerroirIds": ["sv-santa-ana", "gt-antigua", "br-mantiqueira-de-minas", "rw-nyamasheke-gakenke"],
+      "citationIds": ["anthony-2002", "scalabrin-2020", "montagnon-2021"]
+    },
+    {
+      "id": "caturra",
+      "speciesId": "coffea-arabica",
+      "parentId": "bourbon-lineage",
+      "kind": "cultivar",
+      "name": {
+        "en": "Caturra & Catuaí (Dwarf Bourbon)",
+        "id": "Caturra & Catuaí (Bourbon Kerdil)"
+      },
+      "scientificLabel": "Ct Dwarf Mutation (Brazil 1937) & Mundo Novo × Caturra",
+      "originRegion": {
+        "en": "Minas Gerais (Brazil) → Colombia, Costa Rica & Central America",
+        "id": "Minas Gerais (Brasil) → Kolombia, Kosta Rika & Amerika Tengah"
+      },
+      "notableTraits": {
+        "en": "Compact short-internode trees enabling high-density planting; bright crisp citrus acidity with clean brown-sugar sweetness.",
+        "id": "Pohon kerdil beruas pendek memungkinkan penanaman rapat; keasaman sitrus segar cerah dengan manis gula merah bersih."
+      },
+      "labGeneticNote": {
+        "en": "Single dominant dwarfing allele (Ct) mutated in Bourbon; later crossed with Mundo Novo (Typica × Bourbon natural hybrid) to breed high-yielding Catuaí.",
+        "id": "Alel kerdil dominan tunggal (Ct) hasil mutasi Bourbon; kemudian disilangkan dengan Mundo Novo (hibrida alami Typica × Bourbon) menghasilkan Catuaí produktif tinggi."
+      },
+      "rustResistance": "low",
+      "droughtTolerance": "moderate",
+      "relatedTerroirIds": ["co-huila", "cr-tarrazu-west-valley", "br-cerrado-sul-de-minas", "hn-santa-barbara-marcala"],
+      "citationIds": ["anthony-2002", "scalabrin-2020"]
+    },
+    {
+      "id": "sl28-sl34",
+      "speciesId": "coffea-arabica",
+      "parentId": "bourbon-lineage",
+      "kind": "cultivar",
+      "name": {
+        "en": "SL28 & SL34 (Scott Labs Kenya)",
+        "id": "SL28 & SL34 (Scott Labs Kenya)"
+      },
+      "scientificLabel": "Bourbon / Yemen-Linked Kenyan Selections (1930s)",
+      "originRegion": {
+        "en": "Nyeri & Kirinyaga (Mt. Kenya) → East Africa & Central America",
+        "id": "Nyeri & Kirinyaga (Gn. Kenya) → Afrika Timur & Amerika Tengah"
+      },
+      "notableTraits": {
+        "en": "Iconic blackcurrant, ruby grapefruit, and sparkling phosphoric-citric intensity; SL28 shows deep-root drought resilience.",
+        "id": "Ikonik dengan rasa blackcurrant, jeruk bali merah, dan intensitas asam fosfat-sitrat berkilau; SL28 berakar dalam tahan kering."
+      },
+      "labGeneticNote": {
+        "en": "Selected by Scott Agricultural Laboratories in Kenya; Montagnon et al. (2021) linked SL34 genetically to a dedicated Yemen SL-34 cluster, confirming deep Arabian-East African ties.",
+        "id": "Diseleksi Scott Agricultural Laboratories di Kenya; Montagnon et al. (2021) menautkan SL34 secara genetik ke klaster khusus Yemen SL-34, mengonfirmasi hubungan erat Arab–Afrika Timur."
+      },
+      "rustResistance": "low",
+      "droughtTolerance": "high",
+      "relatedTerroirIds": ["ke-nyeri-kirinyaga", "ug-elgon-rwenzori", "tz-kilimanjaro-mbeya"],
+      "citationIds": ["montagnon-2021", "scalabrin-2020"]
+    },
+    {
+      "id": "pacamara",
+      "speciesId": "coffea-arabica",
+      "parentId": "bourbon-lineage",
+      "secondaryParentId": "maragogipe",
+      "kind": "cultivar",
+      "name": {
+        "en": "Pacamara (Pacas × Maragogipe)",
+        "id": "Pacamara (Pacas × Maragogipe)"
+      },
+      "scientificLabel": "ISIC El Salvador Intraspecific Cross (1958)",
+      "originRegion": {
+        "en": "Santa Ana (El Salvador) → Honduras, Guatemala & Nicaragua",
+        "id": "Santa Ana (El Salvador) → Honduras, Guatemala & Nikaragua"
+      },
+      "notableTraits": {
+        "en": "Combines dwarf Bourbon productivity (Pacas) with elephant-sized Maragogipe seeds; creamy body, red berry, and savory herbal spice.",
+        "id": "Memadukan produktivitas Bourbon kerdil (Pacas) dengan biji raksasa Maragogipe; body creamy, beri merah, dan rempah herbal khas."
+      },
+      "labGeneticNote": {
+        "en": "Stabilized over five generations from Pacas (Bourbon dwarf mutation) × Maragogipe (Typica giant mutation), uniting both major Latin American cultivar branches.",
+        "id": "Distabilkan selama lima generasi dari Pacas (mutasi kerdil Bourbon) × Maragogipe (mutasi raksasa Typica), memadukan kedua cabang kultivar utama Amerika Latin."
+      },
+      "rustResistance": "low",
+      "droughtTolerance": "moderate",
+      "relatedTerroirIds": ["sv-santa-ana", "gt-huehuetenango", "hn-santa-barbara-marcala"],
+      "citationIds": ["scalabrin-2020", "anthony-2002"]
+    },
+    {
+      "id": "timor-hybrid",
+      "speciesId": "coffea-arabica",
+      "parentId": "sp-arabica",
+      "secondaryParentId": "sp-canephora",
+      "kind": "interspecific-hybrid",
+      "name": {
+        "en": "Híbrido de Timor (Timor Hybrid · HDT)",
+        "id": "Híbrido de Timor (Timor Hybrid · HDT)"
+      },
+      "scientificLabel": "Spontaneous C. arabica × C. canephora Introgression (2n=44)",
+      "originRegion": {
+        "en": "Ermera, Timor-Leste (~1920s) → CIFC Portugal → Global Breeding",
+        "id": "Ermera, Timor-Leste (~1920-an) → CIFC Portugal → Pemuliaan Global"
+      },
+      "notableTraits": {
+        "en": "Natural tetraploid bridge transferring Robusta coffee leaf-rust immunity into Arabica—birthplace of Catimor, Sarchimor, Castillo, and Timtim (Gayo 1).",
+        "id": "Jembatan tetraploid alami pemindah imunitas karat daun Robusta ke Arabika—induk Catimor, Sarchimor, Castillo, dan Timtim (Gayo 1)."
+      },
+      "labGeneticNote": {
+        "en": "Salojärvi et al. (2024, Nature Genetics) mapped exact C. canephora introgression tracts carrying Hemileia vastatrix resistance loci inside Timor Hybrid derivatives across modern breeding populations.",
+        "id": "Salojärvi et al. (2024, Nature Genetics) memetakan segmen introgresi C. canephora pembawa lokus ketahanan karat daun (Hemileia vastatrix) di dalam turunan Híbrido de Timor pada populasi pemuliaan modern."
+      },
+      "rustResistance": "very-high",
+      "droughtTolerance": "high",
+      "relatedTerroirIds": ["tl-ermera-maubisse", "id-aceh-gayo", "co-quindio-cauca", "cn-yunnan-puer-baoshan"],
+      "citationIds": ["salojarvi-2024", "scalabrin-2020", "denoeud-2014"]
+    }
+  ]
+}

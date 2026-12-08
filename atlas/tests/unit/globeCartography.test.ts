@@ -1,25 +1,27 @@
 import { describe, expect, it } from "vitest";
 import * as THREE from "three";
 import type { GeometryCollection, Topology } from "topojson-specification";
-import worldTopology from "world-atlas/countries-110m.json";
+import worldTopology50m from "world-atlas/countries-50m.json";
 import { TERROIRS } from "@/data/catalog";
-import { latLngToVector3 } from "@/domain/geo";
+import { computeGeodesicArcSamples, latLngToVector3 } from "@/domain/geo";
 import {
   buildCoffeeCountryBandMap,
+  COFFEE_HIGHLAND_RANGES,
   createCountryBorderGeometry,
+  createGeodesicArcGeometry,
   extractCountryPolygons,
   latLngToCanvasXY,
 } from "@/scene/geometry/globeCartography";
 
-describe("globeCartography Natural Earth 110m integration", () => {
+describe("globeCartography Natural Earth 50m integration", () => {
   const countries = extractCountryPolygons(
-    worldTopology as unknown as Topology<{
+    worldTopology50m as unknown as Topology<{
       countries: GeometryCollection<{ name?: string }>;
     }>,
   );
 
-  it("extracts all 177 world countries and matches 100% of our 32 coffee-origin country codes", () => {
-    expect(countries.length).toBeGreaterThanOrEqual(170);
+  it("extracts all 241 Natural Earth 50m territories and matches 100% of our 32 coffee-origin country codes", () => {
+    expect(countries.length).toBeGreaterThanOrEqual(235);
 
     const presentAlpha2 = new Set(
       countries.map((c) => c.alpha2).filter((code): code is string => Boolean(code)),
@@ -73,17 +75,51 @@ describe("globeCartography Natural Earth 110m integration", () => {
     sphere.dispose();
   });
 
-  it("projects 3D vector country borders accurately onto the target sphere radius", () => {
-    const radius = 1.656;
+  it("projects decimated 50m 3D vector country borders accurately onto the target sphere radius", () => {
+    const radius = 1.6565;
     const coffeeCountries = countries.filter((c) => c.alpha2 !== null);
-    const geo = createCountryBorderGeometry(coffeeCountries, radius);
-    const pos = geo.attributes.position;
+    const fullGeo = createCountryBorderGeometry(coffeeCountries, radius, 0);
+    const decimatedGeo = createCountryBorderGeometry(coffeeCountries, radius, 0.15);
+    const pos = decimatedGeo.attributes.position;
 
-    expect(pos.count).toBeGreaterThan(1000);
+    expect(pos.count).toBeGreaterThan(2000);
+    expect(pos.count).toBeLessThan(fullGeo.attributes.position.count);
+
     for (let i = 0; i < pos.count; i += 1) {
       const r = Math.hypot(pos.getX(i), pos.getY(i), pos.getZ(i));
       expect(Math.abs(r - radius)).toBeLessThan(1e-4);
     }
-    geo.dispose();
+    fullGeo.dispose();
+    decimatedGeo.dispose();
+  });
+
+  it("defines valid coffee highland relief ranges and builds finite 3D geodesic arc geometries", () => {
+    expect(COFFEE_HIGHLAND_RANGES.length).toBeGreaterThanOrEqual(10);
+    for (const range of COFFEE_HIGHLAND_RANGES) {
+      expect(range.spine.length).toBeGreaterThanOrEqual(2);
+      for (const [lng, lat] of range.spine) {
+        expect(lng).toBeGreaterThanOrEqual(-180);
+        expect(lng).toBeLessThanOrEqual(180);
+        expect(lat).toBeGreaterThanOrEqual(-90);
+        expect(lat).toBeLessThanOrEqual(90);
+      }
+    }
+
+    const samples = computeGeodesicArcSamples(
+      { lat: 4.6275, lng: 96.8442 },
+      { lat: 2.5, lng: -76.0 },
+      1.664,
+      40,
+      0.55,
+    );
+    const arcGeo = createGeodesicArcGeometry(samples);
+    const pos = arcGeo.attributes.position;
+    expect(pos.count).toBe(80);
+    for (let i = 0; i < pos.count; i += 1) {
+      expect(Number.isFinite(pos.getX(i))).toBe(true);
+      expect(Number.isFinite(pos.getY(i))).toBe(true);
+      expect(Number.isFinite(pos.getZ(i))).toBe(true);
+    }
+    arcGeo.dispose();
   });
 });

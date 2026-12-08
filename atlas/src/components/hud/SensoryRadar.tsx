@@ -25,9 +25,9 @@ export function SensoryRadar({
   locale,
   darkSurface = false,
 }: SensoryRadarProps) {
-  const cx = 110;
-  const cy = 105;
-  const maxR = 68;
+  const cx = 122;
+  const cy = 107;
+  const maxR = 64;
 
   const pointAt = (idx: number, val: number) => {
     const angle = (Math.PI * 2 * idx) / AXES.length - Math.PI / 2;
@@ -45,8 +45,8 @@ export function SensoryRadar({
 
   return (
     <svg
-      viewBox="0 0 220 210"
-      className="h-44 w-full max-w-[220px]"
+      viewBox="0 0 244 214"
+      className="h-44 w-full max-w-[244px]"
       role="img"
       aria-label={
         locale === "id" ? "Radar profil sensori kopi" : "Coffee sensory profile radar"
@@ -67,7 +67,7 @@ export function SensoryRadar({
 
       {AXES.map((axis, i) => {
         const [x, y] = pointAt(i, 10);
-        const [lx, ly] = pointAt(i, 12.6);
+        const [lx, ly] = pointAt(i, 13.4);
         return (
           <g key={axis.key}>
             <line

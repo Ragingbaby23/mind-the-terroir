@@ -1,6 +1,12 @@
 export type Locale = "en" | "id";
 export type DepthMode = "explorer" | "lab";
-export type ActiveScene = "hero" | "globe" | "process" | "compare" | "about";
+export type ActiveScene =
+  | "hero"
+  | "globe"
+  | "process"
+  | "varieties"
+  | "compare"
+  | "about";
 export type RenderTier = "3d-high" | "3d-balanced" | "lite-2d";
 
 export interface BilingualText {
@@ -145,4 +151,98 @@ export interface GlossaryEntry {
   category: GlossaryCategory;
   shortDef: BilingualText;
   labNote: BilingualText;
+}
+
+export type CoffeeSpeciesId =
+  | "coffea-arabica"
+  | "coffea-canephora"
+  | "coffea-eugenioides"
+  | "coffea-racemosa";
+
+export type ResilienceLevel = "low" | "moderate" | "high" | "very-high";
+
+export type CitationSourceType =
+  | "peer-reviewed-journal"
+  | "dna-field-monograph";
+
+export interface PeerReviewedCitation {
+  id: string;
+  sourceType: CitationSourceType;
+  authors: string;
+  year: number;
+  title: string;
+  journal: string;
+  doi?: string;
+  url: string;
+  keyFinding: BilingualText;
+}
+
+export interface SpeciesMorphology3D {
+  beanScale: [number, number, number];
+  cherryScale: [number, number, number];
+  leafScale: [number, number, number];
+  beanColorHex: string;
+  cherryColorHex: string;
+  leafColorHex: string;
+  beanLengthMm: [number, number];
+  leafLengthCm: [number, number];
+}
+
+export interface CoffeeSpeciesProfile {
+  id: CoffeeSpeciesId;
+  scientificName: string;
+  commonName: BilingualText;
+  clade: BilingualText;
+  ploidy: string;
+  chromosomes: string;
+  reproductiveSystem: BilingualText;
+  nativeRange: BilingualText;
+  elevationMasl: [number, number];
+  caffeinePctDmb: [number, number];
+  caffeineLiteratureNote: BilingualText;
+  floweringToHarvestWeeks: [number, number];
+  explorerSummary: BilingualText;
+  labGenomicsNote: BilingualText;
+  cupProfile: BilingualText;
+  climateResilienceNote: BilingualText;
+  sensoryProfile: SensoryVector;
+  morphology3D: SpeciesMorphology3D;
+  accentHex: string;
+  parentSpeciesIds?: [CoffeeSpeciesId, CoffeeSpeciesId];
+  maternalParentId?: CoffeeSpeciesId;
+  hybridizationAgeKya?: [number, number];
+  relatedTerroirIds: string[];
+  citationIds: string[];
+}
+
+export type VarietyNodeKind =
+  | "species"
+  | "genetic-group"
+  | "lineage"
+  | "cultivar"
+  | "interspecific-hybrid";
+
+export interface VarietyNode {
+  id: string;
+  speciesId: CoffeeSpeciesId;
+  parentId: string | null;
+  secondaryParentId?: string | null;
+  kind: VarietyNodeKind;
+  isControversial?: boolean;
+  controversyNote?: BilingualText;
+  name: BilingualText;
+  scientificLabel: string;
+  originRegion: BilingualText;
+  notableTraits: BilingualText;
+  labGeneticNote: BilingualText;
+  rustResistance: ResilienceLevel;
+  droughtTolerance: ResilienceLevel;
+  relatedTerroirIds: string[];
+  citationIds: string[];
+}
+
+export interface VarietiesAtlasData {
+  citations: PeerReviewedCitation[];
+  species: CoffeeSpeciesProfile[];
+  nodes: VarietyNode[];
 }
