@@ -197,6 +197,76 @@
       }
     },
     {
+      "id": "davis-2006",
+      "sourceType": "peer-reviewed-journal",
+      "authors": "Davis, A. P., Govaerts, R., Bridson, D. M., & Stoffelen, P.",
+      "year": 2006,
+      "title": "An annotated taxonomic conspectus of the genus Coffea (Rubiaceae)",
+      "journal": "Botanical Journal of the Linnean Society, 152(4), 465–512",
+      "doi": "10.1111/j.1095-8339.2006.00584.x",
+      "url": "https://doi.org/10.1111/j.1095-8339.2006.00584.x",
+      "keyFinding": {
+        "en": "Foundational morphological conspectus of Coffea that formalized Excelsa (C. dewevrei / C. excelsa) as a botanical variety of C. liberica (C. liberica var. dewevrei), shaping nearly two decades of global coffee taxonomy prior to 2025 nuclear phylogenomics.",
+        "id": "Konspectus taksonomi morfologis fondasional genus Coffea yang menetapkan Ekselsa (C. dewevrei / C. excelsa) sebagai varietas botani C. liberica (C. liberica var. dewevrei), membentuk konsensus taksonomi kopi dunia selama hampir dua dekade sebelum filogenomika inti 2025."
+      }
+    },
+    {
+      "id": "davis-2022",
+      "sourceType": "peer-reviewed-journal",
+      "authors": "Davis, A. P., Kiwuka, C., Faruk, A., Walubiri, M. J., & Kalema, J.",
+      "year": 2022,
+      "title": "The re-emergence of Liberica coffee as a major crop plant",
+      "journal": "Nature Plants, 8(12), 1322–1328",
+      "doi": "10.1038/s41477-022-01309-5",
+      "url": "https://doi.org/10.1038/s41477-022-01309-5",
+      "keyFinding": {
+        "en": "Documented the climate-driven revival of Liberica and Ugandan Excelsa ('Kisansa') as resilient third crop options—highlighting heat/drought tolerance, deeper root architecture, resistance to Coffee Wilt Disease, and superior Excelsa seed-to-pulp outturn.",
+        "id": "Mendokumentasikan kebangkitan Liberika dan Ekselsa Uganda ('Kisansa') sebagai komoditas kopi ketiga yang tangguh iklim—menyoroti toleransi panas/kering, sistem akar dalam, ketahanan terhadap penyakit layu kopi, dan rendemen biji Ekselsa yang lebih tinggi."
+      }
+    },
+    {
+      "id": "davis-2025",
+      "sourceType": "peer-reviewed-journal",
+      "authors": "Davis, A. P., Shepherd-Clowes, A., Cheek, M., Moat, J., Wei Luo, D., Kiwuka, C., Kalema, J., Tchiengué, B., & Viruel, J.",
+      "year": 2025,
+      "title": "Genomic data define species delimitation in Liberica coffee with implications for crop development and conservation",
+      "journal": "Nature Plants, 11(9), 1729–1738",
+      "doi": "10.1038/s41477-025-02073-y",
+      "url": "https://doi.org/10.1038/s41477-025-02073-y",
+      "keyFinding": {
+        "en": "Sequenced 353 nuclear genes alongside morphology and biogeography to re-delimit the Liberica complex into three distinct species: Upper West African C. liberica, Central/East-Central African C. dewevrei (Excelsa), and C. klainei.",
+        "id": "Mensekuensing 353 gen inti bersama morfologi dan biogeografi untuk meredelimitasi kompleks Liberika menjadi tiga spesies terpisah: C. liberica (Afrika Barat Hulu), C. dewevrei / Ekselsa (Afrika Tengah–Timur), dan C. klainei."
+      }
+    },
+    {
+      "id": "davis-2026",
+      "sourceType": "peer-reviewed-journal",
+      "authors": "Davis, A. P., Shepherd-Clowes, A., Lee, K. W. T., Jitam, D. M., Clayre, A., Dashrath, A., & Viruel, J.",
+      "year": 2026,
+      "title": "Genomic elucidation of hybridization between Liberica and excelsa coffee and its implications for coffee crop development",
+      "journal": "Scientific Reports, 16, 22107",
+      "doi": "10.1038/s41598-026-49305-5",
+      "url": "https://doi.org/10.1038/s41598-026-49305-5",
+      "keyFinding": {
+        "en": "Genome-wide SNP analysis uncovered extensive fertile interspecific hybridization between C. liberica and C. dewevrei (Excelsa) on Southeast Asian farms (notably Sarawak, Malaysia), formally naming the admixed hybrid Coffea × libex.",
+        "id": "Analisis SNP seluruh genom mengungkap hibridisasi interspesifik fertil yang meluas antara C. liberica dan C. dewevrei (Ekselsa) di kebun Asia Tenggara (terutama Sarawak, Malaysia), secara resmi menamai hibrida admixed tersebut Coffea × libex."
+      }
+    },
+    {
+      "id": "prakash-2004",
+      "sourceType": "peer-reviewed-journal",
+      "authors": "Prakash, N. S., Marques, D. V., Várzea, V. M. P., Silva, M. C., Combes, M.-C., & Lashermes, P.",
+      "year": 2004,
+      "title": "Introgression molecular analysis of a leaf rust resistance gene from Coffea liberica into C. arabica L.",
+      "journal": "Theoretical and Applied Genetics, 109(6), 1311–1317",
+      "doi": "10.1007/s00122-004-1748-z",
+      "url": "https://doi.org/10.1007/s00122-004-1748-z",
+      "keyFinding": {
+        "en": "Molecular markers proved that the durable SH3 coffee leaf-rust resistance gene carried by Indian/Indonesian S.288 and S.795 ('Lini Jember') Arabica cultivars originated via introgression from a natural C. liberica × C. arabica hybrid.",
+        "id": "Marka molekuler membuktikan bahwa gen ketahanan karat daun SH3 yang tangguh pada kultivar Arabika S.288 dan S.795 ('Lini Jember') di India dan Indonesia berasal dari introgresi hibrida alami C. liberica × C. arabica."
+      }
+    },
+    {
       "id": "feran-2024",
       "sourceType": "dna-field-monograph",
       "authors": "Feran, C.",
@@ -527,6 +597,160 @@
       "accentHex": "#7a2944",
       "relatedTerroirIds": ["mw-misuku-hills", "tz-kilimanjaro-mbeya"],
       "citationIds": ["davis-2021", "campa-2005", "maurin-2007", "hamon-2017"]
+    },
+    {
+      "id": "coffea-liberica",
+      "scientificName": "Coffea liberica W.Bull ex Hiern",
+      "commonName": {
+        "en": "Liberica (Giant-Seed West African Diploid)",
+        "id": "Liberika (Diploid Biji Raksasa Afrika Barat)"
+      },
+      "clade": {
+        "en": "Pachycoffea / Liberoid Clade · Upper West Africa",
+        "id": "Clade Pachycoffea / Liberoid · Afrika Barat Hulu"
+      },
+      "ploidy": "Diploid (2x)",
+      "chromosomes": "2n = 2x = 22",
+      "reproductiveSystem": {
+        "en": "Strictly outcrossing diploid (self-incompatible); forms fertile interspecific hybrids with C. dewevrei",
+        "id": "Diploid penyerbukan silang wajib (self-incompatible); membentuk hibrida interspesifik fertil dengan C. dewevrei"
+      },
+      "nativeRange": {
+        "en": "Upper West African lowland rainforests: Sierra Leone, Liberia, Côte d'Ivoire, Ghana & Nigeria (Davis et al., 2025)",
+        "id": "Hutan hujan dataran rendah Afrika Barat Hulu: Sierra Leone, Liberia, Pantai Gading, Ghana & Nigeria (Davis et al., 2025)"
+      },
+      "elevationMasl": [0, 1000],
+      "caffeinePctDmb": [1.2, 1.6],
+      "caffeineLiteratureNote": {
+        "en": "Campa et al. (2005) and comparative surveys cited by Davis et al. (2022) place typical C. liberica green beans around ~1.2–1.6% dmb—roughly overlapping C. arabica and markedly below C. canephora (Robusta), despite its bold aromatic intensity.",
+        "id": "Campa et al. (2005) dan kompilasi Davis et al. (2022) menempatkan biji hijau C. liberica tipikal di kisaran ~1,2–1,6% dmb—beririsan dengan C. arabica dan jauh lebih rendah dibanding C. canephora (Robusta) meski profil aromanya sangat kuat."
+      },
+      "floweringToHarvestWeeks": [44, 54],
+      "explorerSummary": {
+        "en": "The towering, giant-seeded lowland specialist (~1–2% of global supply, prized across Indonesia, Malaysia & the Philippines). Its asymmetrical, teardrop-hooked seeds (up to 18 mm) and thick-skinned cherries thrive in hot coastal humidity and acidic Sumatran peatlands.",
+        "id": "Spesialis dataran rendah bertubuh menjulang dan berbiji raksasa (~1–2% pasokan dunia, ikon kopi di Indonesia, Malaysia & Filipina). Biji asimetris meruncing hingga 18 mm dan buah berkulit tebal ini tumbuh subur di panas lembap pesisir hingga lahan gambut asam Sumatra."
+      },
+      "labGenomicsNote": {
+        "en": "Davis et al. (2025, Nature Plants) sequenced 353 nuclear genes to delimit true C. liberica strictly to Upper West Africa, separating it from Central African C. dewevrei (Excelsa). Donor of the durable SH3 leaf-rust resistance gene into Arabica cultivar S.795 ('Jember') via natural introgression (Prakash et al., 2004).",
+        "id": "Davis et al. (2025, Nature Plants) mensekuensing 353 gen inti untuk membatasi C. liberica sejati di Afrika Barat Hulu, memisahkannya dari C. dewevrei (Ekselsa) asal Afrika Tengah. Donor gen tahan karat daun SH3 yang tangguh ke Arabika S.795 ('Jember') lewat introgresi alami (Prakash et al., 2004)."
+      },
+      "cupProfile": {
+        "en": "Ripe tropical jackfruit, woody dark florals, smoked cacao, clove spice, and full syrupy body",
+        "id": "Nangka tropis matang, floral kayu eksotis, kakao asap, rempah cengkeh, dan body sirup penuh"
+      },
+      "climateResilienceNote": {
+        "en": "Deep taproot tolerates high lowland heat, prolonged dry spells, acidic peatlands (organosols), and carries major leaf-rust resistance alleles (SH3).",
+        "id": "Akar tunggang dalam menoleransi panas dataran rendah, kemarau panjang, tanah gambut asam (organosol), serta membawa alel utama tahan karat daun (SH3)."
+      },
+      "sensoryProfile": {
+        "acidity": 5.4,
+        "sweetness": 7.6,
+        "body": 8.8,
+        "clarity": 6.4,
+        "aromaticIntensity": 9.2,
+        "fermentComplexity": 8.9
+      },
+      "morphology3D": {
+        "beanScale": [1.26, 1.42, 1.24],
+        "cherryScale": [1.36, 1.44, 1.34],
+        "leafScale": [1.46, 1.52, 1.12],
+        "beanColorHex": "#8d8a5e",
+        "cherryColorHex": "#a83324",
+        "leafColorHex": "#1f4d32",
+        "beanLengthMm": [9.5, 18.3],
+        "leafLengthCm": [17, 30]
+      },
+      "accentHex": "#5c3d7a",
+      "relatedTerroirIds": [
+        "id-jambi-kerinci",
+        "id-java-highlands",
+        "in-chikmagalur-malabar"
+      ],
+      "citationIds": [
+        "davis-2025",
+        "davis-2022",
+        "davis-2026",
+        "davis-2006",
+        "prakash-2004",
+        "campa-2005"
+      ]
+    },
+    {
+      "id": "coffea-dewevrei",
+      "scientificName": "Coffea dewevrei De Wild. & T.Durand",
+      "commonName": {
+        "en": "Excelsa (Re-delimited Central African Diploid)",
+        "id": "Ekselsa / Excelsa (Diploid Afrika Tengah Hasil Redelimitasi)"
+      },
+      "clade": {
+        "en": "Pachycoffea / Liberoid Clade · Central & East-Central Africa",
+        "id": "Clade Pachycoffea / Liberoid · Afrika Tengah & Timur-Tengah"
+      },
+      "ploidy": "Diploid (2x)",
+      "chromosomes": "2n = 2x = 22",
+      "reproductiveSystem": {
+        "en": "Outcrossing diploid (self-incompatible); cross-fertile with C. liberica forming Coffea × libex",
+        "id": "Diploid penyerbukan silang (self-incompatible); dapat disilangkan fertil dengan C. liberica membentuk Coffea × libex"
+      },
+      "nativeRange": {
+        "en": "Central & East-Central Africa: SE Cameroon, Central African Republic, DRC, South Sudan & Uganda (Davis et al., 2025)",
+        "id": "Afrika Tengah & Timur-Tengah: Kamerun tenggara, Afrika Tengah, RD Kongo, Sudan Selatan & Uganda (Davis et al., 2025)"
+      },
+      "elevationMasl": [200, 1300],
+      "caffeinePctDmb": [0.81, 1.2],
+      "caffeineLiteratureNote": {
+        "en": "Campa et al. (2005) and Davis et al. (2022) document C. dewevrei (Excelsa) beans averaging ~0.94% dmb (range ~0.81–1.2%), slightly lower than typical C. liberica (~1.2–1.6%) and less than half that of C. canephora.",
+        "id": "Campa et al. (2005) dan Davis et al. (2022) mencatat biji C. dewevrei (Ekselsa) rata-rata ~0,94% dmb (rentang ~0,81–1,2%), lebih rendah dari C. liberica tipikal (~1,2–1,6%) dan kurang dari separuh C. canephora."
+      },
+      "floweringToHarvestWeeks": [40, 50],
+      "explorerSummary": {
+        "en": "Long classified as a variety of Liberica, Excelsa was re-established in 2025 as a distinct species (Coffea dewevrei). Despite bearing the largest broad leaves in commercial coffee (up to 36 cm), it yields compact rounded seeds with a cleaner pulp-to-bean ratio and tart, dark-fruit sweetness.",
+        "id": "Lama dianggap sekadar varietas Liberika, Ekselsa ditetapkan kembali pada 2025 sebagai spesies tersendiri (Coffea dewevrei). Meski berdaun paling lebar di antara kopi komersial (hingga 36 cm), bijinya justru lebih kompak membulat dengan rendemen daging buah lebih baik dan rasa buah gelap segar-manis."
+      },
+      "labGenomicsNote": {
+        "en": "Using 353 nuclear loci plus herbarium morphometrics, Davis et al. (2025, Nature Plants) reversed the 2006 synonymization (C. liberica var. dewevrei), confirming C. dewevrei forms a deeply separated Central African evolutionary clade. Davis et al. (2026, Sci. Rep.) further mapped its fertile farm hybridization with C. liberica (C. × libex).",
+        "id": "Memakai 353 lokus gen inti dan morfometri herbarium, Davis et al. (2025, Nature Plants) merevisi penyatuan 2006 (C. liberica var. dewevrei), membuktikan C. dewevrei membentuk clade evolusioner Afrika Tengah yang terpisah tegas. Davis et al. (2026, Sci. Rep.) lanjut memetakan hibridisasi fertilnya di kebun bersama C. liberica (C. × libex)."
+      },
+      "cupProfile": {
+        "en": "Tart dark plum, tamarind, red currant, cocoa nib, and smooth lingering sweetness without harsh bitterness",
+        "id": "Plum gelap segar, asam jawa manis, kismis merah, biji kakao, dan akhir manis halus tanpa pahit tajam"
+      },
+      "climateResilienceNote": {
+        "en": "Massive tree stature (10–18 m) with exceptional drought durability, heat resilience, and strong field resistance to Coffee Wilt Disease and black twig borer (Davis et al., 2022).",
+        "id": "Perawakan pohon besar (10–18 m) dengan ketahanan kekeringan dan panas luar biasa serta resistansi lapangan kuat terhadap penyakit layu kopi dan penggerek ranting hitam (Davis et al., 2022)."
+      },
+      "sensoryProfile": {
+        "acidity": 7.1,
+        "sweetness": 8.0,
+        "body": 7.7,
+        "clarity": 7.5,
+        "aromaticIntensity": 8.3,
+        "fermentComplexity": 8.4
+      },
+      "morphology3D": {
+        "beanScale": [0.96, 0.92, 0.98],
+        "cherryScale": [0.98, 0.96, 0.98],
+        "leafScale": [1.56, 1.62, 1.12],
+        "beanColorHex": "#7c946b",
+        "cherryColorHex": "#b82e35",
+        "leafColorHex": "#245c43",
+        "beanLengthMm": [7.7, 11.3],
+        "leafLengthCm": [22, 36]
+      },
+      "accentHex": "#195b63",
+      "relatedTerroirIds": [
+        "ug-elgon-rwenzori",
+        "cd-kivu",
+        "id-java-highlands",
+        "vn-da-lat-lam-dong"
+      ],
+      "citationIds": [
+        "davis-2025",
+        "davis-2022",
+        "davis-2026",
+        "davis-2006",
+        "campa-2005"
+      ]
     }
   ],
   "nodes": [
@@ -1254,6 +1478,180 @@
       "droughtTolerance": "high",
       "relatedTerroirIds": ["tl-ermera-maubisse", "id-aceh-gayo", "co-quindio-cauca", "cn-yunnan-puer-baoshan"],
       "citationIds": ["salojarvi-2024", "scalabrin-2020", "denoeud-2014"]
+    },
+    {
+      "id": "sp-liberica",
+      "speciesId": "coffea-liberica",
+      "parentId": null,
+      "kind": "species",
+      "name": {
+        "en": "Coffea liberica",
+        "id": "Coffea liberica"
+      },
+      "scientificLabel": "Pachycoffea Clade · Upper W. Africa · 2n=22",
+      "originRegion": {
+        "en": "Sierra Leone, Liberia, Côte d'Ivoire, Ghana & Nigeria → SE Asia",
+        "id": "Sierra Leone, Liberia, Pantai Gading, Ghana & Nigeria → Asia Tenggara"
+      },
+      "notableTraits": {
+        "en": "Largest asymmetrical hooked seeds in commercial coffee (9.5–18.3 mm), thick-skinned cherries, deep peatland/heat resilience, signature ripe jackfruit & spice aroma.",
+        "id": "Biji asimetris meruncing terbesar di kopi komersial (9,5–18,3 mm), buah berkulit tebal, tangguh panas & gambut asam, aroma ikonik nangka matang & rempah."
+      },
+      "labGeneticNote": {
+        "en": "Davis et al. (2025, Nature Plants) resolved true C. liberica as an Upper West African diploid species (353 nuclear loci), phylogenetically distinct from Central African C. dewevrei (Excelsa). Also donor of the SH3 rust-resistance locus into Arabica S.795 (Prakash et al., 2004).",
+        "id": "Davis et al. (2025, Nature Plants) menetapkan C. liberica sejati sebagai spesies diploid Afrika Barat Hulu (353 lokus inti), terpisah secara filogenetik dari C. dewevrei (Ekselsa) asal Afrika Tengah. Juga donor lokus tahan karat daun SH3 ke Arabika S.795 (Prakash et al., 2004)."
+      },
+      "rustResistance": "high",
+      "droughtTolerance": "very-high",
+      "relatedTerroirIds": ["id-jambi-kerinci", "id-java-highlands", "in-chikmagalur-malabar"],
+      "citationIds": ["davis-2025", "davis-2022", "davis-2006", "campa-2005"]
+    },
+    {
+      "id": "liberica-tungkal-barako",
+      "speciesId": "coffea-liberica",
+      "parentId": "sp-liberica",
+      "kind": "cultivar",
+      "name": {
+        "en": "Libtukom & Kapeng Barako",
+        "id": "Libtukom & Kapeng Barako"
+      },
+      "scientificLabel": "SE Asian Peatland & Volcanic Liberica Pools",
+      "originRegion": {
+        "en": "Tanjung Jabung Barat, Jambi (Indonesia) & Batangas/Cavite (Philippines)",
+        "id": "Tanjung Jabung Barat, Jambi (Indonesia) & Batangas/Cavite (Filipina)"
+      },
+      "notableTraits": {
+        "en": "Indonesia's official peatland-adapted cultivar 'Liberika Tungkal Komposit' (Libtukom) alongside historic Philippine volcanic 'Kapeng Barako'—famed for jackfruit sweetness, clove spice, and lush heavy body.",
+        "id": "Kultivar unggul lahan gambut Indonesia 'Liberika Tungkal Komposit' (Libtukom) berdampingan dengan 'Kapeng Barako' vulkanik Filipina—terkenal dengan manis nangka, rempah cengkeh, dan body tebal."
+      },
+      "labGeneticNote": {
+        "en": "Southeast Asian Liberica populations descend from late-19th-century West African introductions planted after the 1870s leaf-rust crisis; Davis et al. (2022, 2025, 2026) document both pure C. liberica stands and localized admixture with C. dewevrei.",
+        "id": "Populasi Liberika Asia Tenggara berasal dari introduksi Afrika Barat akhir abad ke-19 pasca wabah karat daun 1870-an; Davis et al. (2022, 2025, 2026) mendokumentasikan tegakan C. liberica murni sekaligus percampuran lokal dengan C. dewevrei."
+      },
+      "rustResistance": "high",
+      "droughtTolerance": "very-high",
+      "relatedTerroirIds": ["id-jambi-kerinci", "id-java-highlands"],
+      "citationIds": ["davis-2022", "davis-2025", "davis-2026"]
+    },
+    {
+      "id": "s795-jember",
+      "speciesId": "coffea-arabica",
+      "parentId": "sp-arabica",
+      "secondaryParentId": "sp-liberica",
+      "kind": "interspecific-hybrid",
+      "name": {
+        "en": "S.795 / Lini Jember",
+        "id": "S.795 / Lini Jember"
+      },
+      "scientificLabel": "Kent × S.288 · SH3 (C. liberica)",
+      "originRegion": {
+        "en": "Balehonnur / Chikmagalur (India) → Jember, Java, Bali & Flores (Indonesia)",
+        "id": "Balehonnur / Chikmagalur (India) → Jember, Jawa, Bali & Flores (Indonesia)"
+      },
+      "notableTraits": {
+        "en": "Cornerstone specialty cultivar across East Java, Flores Bajawa, and Bali Kintamani ('Lini Jember'): balanced sweet mocha-spice, maple caramel, and durable field tolerance to coffee leaf rust.",
+        "id": "Kultivar spesialti andalan di Jawa Timur, Flores Bajawa, dan Bali Kintamani ('Lini Jember'): manis moka-rempah seimbang, karamel mapel, dan ketahanan lapangan tangguh terhadap karat daun."
+      },
+      "labGeneticNote": {
+        "en": "Prakash et al. (2004, Theoretical and Applied Genetics) used molecular markers on S.288 and S.795 (derived from the natural C. arabica × C. liberica hybrid S.26) to prove stable chromosomal introgression of the durable SH3 leaf-rust resistance gene from C. liberica.",
+        "id": "Prakash et al. (2004, Theoretical and Applied Genetics) memakai marka molekuler pada S.288 dan S.795 (turunan hibrida alami C. arabica × C. liberica S.26) untuk membuktikan introgresi kromosomal stabil gen ketahanan karat daun SH3 dari C. liberica."
+      },
+      "rustResistance": "high",
+      "droughtTolerance": "moderate",
+      "relatedTerroirIds": ["in-chikmagalur-malabar", "id-java-highlands", "id-flores-bajawa", "id-bali-kintamani"],
+      "citationIds": ["prakash-2004", "davis-2025", "salojarvi-2024"]
+    },
+    {
+      "id": "sp-dewevrei",
+      "speciesId": "coffea-dewevrei",
+      "parentId": null,
+      "kind": "species",
+      "isControversial": true,
+      "controversyNote": {
+        "en": "2025 TAXONOMIC RE-ELEVATION (SEPARATE SPECIES, NOT A LIBERICA VARIETY): Following Lebrun (1941) and Davis et al. (2006, Bot. J. Linn. Soc.), Excelsa was subsumed for decades as a botanical variety of Liberica (Coffea liberica var. dewevrei). In August 2025 (Nature Plants, DOI 10.1038/s41477-025-02073-y), Aaron Davis & Kew colleagues sequenced 353 nuclear genes alongside morphometrics and African geography, proving Excelsa is a distinct species—Coffea dewevrei De Wild. & T.Durand—with smaller rounded beans, larger leaves, and lower caffeine.",
+        "id": "REDELIMITASI TAKSONOMI 2025 (SPESIES TERPISAH, BUKAN VARIETAS LIBERIKA): Mengikuti Lebrun (1941) dan Davis et al. (2006, Bot. J. Linn. Soc.), Ekselsa selama puluhan tahun digabungkan sebagai varietas botani Liberika (Coffea liberica var. dewevrei). Pada Agustus 2025 (Nature Plants, DOI 10.1038/s41477-025-02073-y), Aaron Davis & tim Kew mensekuensing 353 gen inti bersama morfometri dan geografi Afrika, membuktikan Ekselsa adalah spesies terpisah—Coffea dewevrei De Wild. & T.Durand—dengan biji lebih kecil membulat, daun lebih lebar, dan kafein lebih rendah."
+      },
+      "name": {
+        "en": "C. dewevrei (Excelsa)",
+        "id": "C. dewevrei (Ekselsa)"
+      },
+      "scientificLabel": "2025 Species · Central Africa · 2n=22",
+      "originRegion": {
+        "en": "SE Cameroon, CAR, DR Congo, South Sudan & Uganda → SE Asia",
+        "id": "Kamerun Tenggara, Afrika Tengah, RD Kongo, Sudan Selatan & Uganda → Asia Tenggara"
+      },
+      "notableTraits": {
+        "en": "Massive broad leaves (22–36 cm) yet compact rounded seeds (7.7–11.3 mm) with thinner fruit pulp than Liberica, lower caffeine (~0.94% dmb), and vibrant tart dark-fruit sweetness.",
+        "id": "Daun lebar raksasa (22–36 cm) namun biji kompak membulat (7,7–11,3 mm) berkulit buah lebih tipis dari Liberika, kafein lebih rendah (~0,94% dmb), dan rasa buah gelap segar-manis."
+      },
+      "labGeneticNote": {
+        "en": "Phylogenomic analysis of 353 nuclear genes (Davis et al., 2025, Nature Plants) cleanly separated Central/East-Central African C. dewevrei from West African C. liberica and C. klainei, overturning the 2006 var. dewevrei rank.",
+        "id": "Analisis filogenomika 353 gen inti (Davis et al., 2025, Nature Plants) memisahkan tegas C. dewevrei asal Afrika Tengah–Timur dari C. liberica Afrika Barat dan C. klainei, membalikkan status var. dewevrei tahun 2006."
+      },
+      "rustResistance": "high",
+      "droughtTolerance": "very-high",
+      "relatedTerroirIds": ["ug-elgon-rwenzori", "cd-kivu", "id-java-highlands", "vn-da-lat-lam-dong"],
+      "citationIds": ["davis-2025", "davis-2022", "davis-2006", "campa-2005"]
+    },
+    {
+      "id": "excelsa-kisansa",
+      "speciesId": "coffea-dewevrei",
+      "parentId": "sp-dewevrei",
+      "kind": "genetic-group",
+      "name": {
+        "en": "Kisansa & SE Asia Excelsa",
+        "id": "Kisansa & Ekselsa Asia"
+      },
+      "scientificLabel": "East-Central African & Tropical Agroforestry Pools",
+      "originRegion": {
+        "en": "Luwero & Kassanda (Uganda), South Sudan → East Java (Wonosalam) & Vietnam",
+        "id": "Luwero & Kassanda (Uganda), Sudan Selatan → Jawa Timur (Wonosalam) & Vietnam"
+      },
+      "notableTraits": {
+        "en": "Tall shade-tolerant tree coffee grown under coffee-banana systems in Uganda ('Kisansa') and agroforestry slopes in East Java & Vietnam; prized for drought endurance, wilt resistance, and smooth plum-cocoa cups.",
+        "id": "Kopi pohon tinggi tahan naungan di sistem kopi-pisang Uganda ('Kisansa') serta agroforestri lereng Jawa Timur & Vietnam; unggul dalam ketahanan kering, penyakit layu, dan rasa plum-kakao halus."
+      },
+      "labGeneticNote": {
+        "en": "Davis et al. (2022, Nature Plants) highlighted Ugandan 'Kisansa' smallholder farms as proof that C. dewevrei can deliver commercial yield, superior green-bean conversion ratios, and specialty-grade sweetness under warming climates.",
+        "id": "Davis et al. (2022, Nature Plants) menyoroti kebun rakyat 'Kisansa' di Uganda sebagai bukti C. dewevrei mampu memberi produktivitas komersial, rendemen biji hijau lebih unggul, dan rasa manis kelas spesialti di bawah iklim memanas."
+      },
+      "rustResistance": "high",
+      "droughtTolerance": "very-high",
+      "relatedTerroirIds": ["ug-elgon-rwenzori", "cd-kivu", "id-java-highlands", "vn-da-lat-lam-dong"],
+      "citationIds": ["davis-2022", "davis-2025", "campa-2005"]
+    },
+    {
+      "id": "coffea-libex",
+      "speciesId": "coffea-liberica",
+      "parentId": "sp-liberica",
+      "secondaryParentId": "sp-dewevrei",
+      "kind": "interspecific-hybrid",
+      "isControversial": true,
+      "controversyNote": {
+        "en": "2026 GENOMIC HYBRID DISCOVERY (MISLABELED SE ASIAN FARMS): For generations, Southeast Asian growers and roasters debated why local 'Liberica' and 'Excelsa' trees showed puzzling intermediate fruit pulp, bean shape, and flavor traits. In May 2026 (Scientific Reports, DOI 10.1038/s41598-026-49305-5), Davis et al. analyzed thousands of SNP markers across cultivated holdings (notably Sarawak, Malaysia) and proved extensive fertile interspecific hybridization between C. liberica and C. dewevrei—formally naming the hybrid Coffea × libex.",
+        "id": "TEMUAN HIBRIDA GENOMIK 2026 (SALAH LABEL DI KEBUN ASIA TENGGARA): Bertahun-tahun petani dan roaster Asia Tenggara bingung mengapa pohon 'Liberika' dan 'Ekselsa' lokal menunjukkan bentuk biji, ketebalan kulit buah, dan rasa peralihan. Pada Mei 2026 (Scientific Reports, DOI 10.1038/s41598-026-49305-5), Davis et al. memetakan ribuan marka SNP pada kebun budidaya (terutama Sarawak, Malaysia) dan membuktikan hibridisasi interspesifik fertil meluas antara C. liberica dan C. dewevrei—secara resmi menamainya Coffea × libex."
+      },
+      "name": {
+        "en": "Coffea × libex",
+        "id": "Coffea × libex"
+      },
+      "scientificLabel": "Liberica × Excelsa · Davis 2026",
+      "originRegion": {
+        "en": "Sarawak (Malaysia) & Admixed SE Asian Liberoid Farms",
+        "id": "Sarawak (Malaysia) & Kebun Liberoid Asia Tenggara"
+      },
+      "notableTraits": {
+        "en": "Combines Liberica's tropical jackfruit aromatics with Excelsa's cleaner seed-to-pulp ratio and refined dark-fruit acidity; resolves decades of phenotypic ambiguity across Borneo & SE Asian farms.",
+        "id": "Memadukan aroma nangka tropis Liberika dengan rendemen biji lebih bersih dan keasaman buah gelap halus milik Ekselsa; menjawab ambiguitas fenotipe puluhan tahun di kebun Borneo & Asia Tenggara."
+      },
+      "labGeneticNote": {
+        "en": "High-density SNP genotyping (Davis et al., 2026, Scientific Reports) demonstrated multi-generational backcrossing and fertile genomic admixture between C. liberica and C. dewevrei, opening a high-potential climate-resilient breeding bridge.",
+        "id": "Genotiping SNP kepadatan tinggi (Davis et al., 2026, Scientific Reports) membuktikan silang-balik multigenerasi dan percampuran genom fertil antara C. liberica dan C. dewevrei, membuka jembatan pemuliaan tangguh iklim berpotensi tinggi."
+      },
+      "rustResistance": "high",
+      "droughtTolerance": "very-high",
+      "relatedTerroirIds": ["id-jambi-kerinci", "id-java-highlands"],
+      "citationIds": ["davis-2026", "davis-2025", "davis-2022"]
     }
   ]
 }

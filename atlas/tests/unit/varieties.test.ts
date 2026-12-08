@@ -11,23 +11,27 @@ import { getAncestryLineageIds } from "@/domain/phylogeny";
 import { parseVarietiesAtlas } from "@/domain/schemas";
 
 describe("Coffea phylogeny & varieties dataset integrity (peer-reviewed international journals)", () => {
-  it("parses strictly through Zod schema with all 4 target species and >=10 DOI citations", () => {
+  it("parses strictly through Zod schema with all 6 target species and >=19 peer-reviewed DOI citations", () => {
     const parsed = parseVarietiesAtlas(VARIETIES_ATLAS);
     expect(parsed.species.map((s) => s.id).sort()).toEqual([
       "coffea-arabica",
       "coffea-canephora",
+      "coffea-dewevrei",
       "coffea-eugenioides",
+      "coffea-liberica",
       "coffea-racemosa",
     ]);
-    expect(parsed.citations.length).toBeGreaterThanOrEqual(10);
-    expect(parsed.nodes.length).toBeGreaterThanOrEqual(18);
+    expect(parsed.citations.length).toBeGreaterThanOrEqual(21);
+    expect(parsed.nodes.length).toBeGreaterThanOrEqual(32);
   });
 
-  it("enforces allotetraploid origin and key peer-reviewed biological invariants", () => {
+  it("enforces allotetraploid origin and key peer-reviewed biological invariants across all 6 species", () => {
     const arabica = getSpeciesById("coffea-arabica");
     const canephora = getSpeciesById("coffea-canephora");
     const eugenioides = getSpeciesById("coffea-eugenioides");
     const racemosa = getSpeciesById("coffea-racemosa");
+    const liberica = getSpeciesById("coffea-liberica");
+    const dewevrei = getSpeciesById("coffea-dewevrei");
 
     expect(arabica?.chromosomes).toBe("2n = 4x = 44");
     expect(arabica?.maternalParentId).toBe("coffea-eugenioides");
@@ -37,19 +41,34 @@ describe("Coffea phylogeny & varieties dataset integrity (peer-reviewed internat
     ]);
     expect(arabica?.hybridizationAgeKya).toEqual([350, 610]);
 
-    // Diploid progenitors & coastal relative
+    // Diploid progenitors, coastal relative & Liberoid clade (Davis et al., 2025)
     expect(canephora?.chromosomes).toBe("2n = 2x = 22");
     expect(eugenioides?.chromosomes).toBe("2n = 2x = 22");
     expect(racemosa?.chromosomes).toBe("2n = 2x = 22");
+    expect(liberica?.chromosomes).toBe("2n = 2x = 22");
+    expect(dewevrei?.chromosomes).toBe("2n = 2x = 22");
 
-    // Quantitative caffeine ordering from Campa et al. (2005): Eugenioides lowest, Canephora highest
+    // Quantitative caffeine ordering from Campa et al. (2005) & Davis et al. (2022)
     expect(eugenioides!.caffeinePctDmb[1]).toBeLessThan(arabica!.caffeinePctDmb[0]);
     expect(canephora!.caffeinePctDmb[0]).toBeGreaterThan(arabica!.caffeinePctDmb[1]);
+    expect(liberica!.caffeinePctDmb[1]).toBeLessThan(canephora!.caffeinePctDmb[0]);
+    expect(dewevrei!.caffeinePctDmb[1]).toBeLessThan(canephora!.caffeinePctDmb[0]);
 
-    // C. racemosa fastest flowering-to-harvest maturation (Davis et al., 2021)
+    // Morphological traits (Davis et al., 2022/2025): Liberica giant seeds, Excelsa massive leaves
+    expect(liberica!.morphology3D.beanLengthMm[1]).toBeGreaterThan(
+      arabica!.morphology3D.beanLengthMm[1],
+    );
+    expect(liberica!.morphology3D.beanLengthMm[1]).toBeGreaterThan(
+      dewevrei!.morphology3D.beanLengthMm[1],
+    );
+    expect(dewevrei!.morphology3D.leafLengthCm[1]).toBeGreaterThanOrEqual(35);
+
+    // Maturation extremes: C. racemosa fastest, Liberica/Excelsa protracted (~10-12+ mo)
     expect(racemosa!.floweringToHarvestWeeks[1]).toBeLessThan(
       arabica!.floweringToHarvestWeeks[0],
     );
+    expect(liberica!.floweringToHarvestWeeks[0]).toBeGreaterThanOrEqual(44);
+    expect(dewevrei!.floweringToHarvestWeeks[0]).toBeGreaterThanOrEqual(40);
   });
 
   it("links every relatedTerroirId to an existing MicroTerroir and verifies valid DOI URLs", () => {
@@ -80,8 +99,42 @@ describe("Coffea phylogeny & varieties dataset integrity (peer-reviewed internat
     const feranMonographs = VARIETY_CITATIONS.filter(
       (c) => c.sourceType === "dna-field-monograph",
     );
-    expect(peerReviewed.length).toBeGreaterThanOrEqual(14);
+    expect(peerReviewed.length).toBeGreaterThanOrEqual(19);
     expect(feranMonographs.length).toBeGreaterThanOrEqual(2);
+  });
+
+  it("includes Liberica & Excelsa (C. dewevrei) lineages, 2025-2026 taxonomy, and interspecific hybrids (Coffea x libex & S.795)", () => {
+    const byId = new Map(VARIETY_NODES.map((n) => [n.id, n]));
+
+    const dewevreiNode = byId.get("sp-dewevrei");
+    expect(dewevreiNode?.isControversial).toBe(true);
+    expect(dewevreiNode?.citationIds).toContain("davis-2025");
+    expect(dewevreiNode?.citationIds).toContain("davis-2006");
+
+    const libtukom = byId.get("liberica-tungkal-barako");
+    expect(libtukom?.parentId).toBe("sp-liberica");
+    expect(libtukom?.relatedTerroirIds).toContain("id-jambi-kerinci");
+
+    const kisansa = byId.get("excelsa-kisansa");
+    expect(kisansa?.parentId).toBe("sp-dewevrei");
+    expect(kisansa?.relatedTerroirIds).toContain("ug-elgon-rwenzori");
+
+    const libex = byId.get("coffea-libex");
+    expect(libex?.kind).toBe("interspecific-hybrid");
+    expect(libex?.isControversial).toBe(true);
+    expect(libex?.citationIds).toContain("davis-2026");
+    const libexLineage = getAncestryLineageIds(VARIETY_NODES, "coffea-libex");
+    expect(libexLineage.has("sp-liberica")).toBe(true);
+    expect(libexLineage.has("sp-dewevrei")).toBe(true);
+
+    const s795 = byId.get("s795-jember");
+    expect(s795?.kind).toBe("interspecific-hybrid");
+    expect(s795?.citationIds).toContain("prakash-2004");
+    const s795Lineage = getAncestryLineageIds(VARIETY_NODES, "s795-jember");
+    expect(s795Lineage.has("sp-arabica")).toBe(true);
+    expect(s795Lineage.has("sp-liberica")).toBe(true);
+    expect(s795Lineage.has("sp-eugenioides")).toBe(true);
+    expect(s795Lineage.has("sp-canephora")).toBe(true);
   });
 
   it("includes JARC selections and DNA-reclassified/controversial cultivars (SL09, Pink Bourbon, Chiroso, Sidra) under Ethiopian lineage", () => {
