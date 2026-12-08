@@ -196,7 +196,7 @@ export function PersistentStageCanvas() {
           enablePan={false}
           enableZoom
           minDistance={2.8}
-          maxDistance={8.4}
+          maxDistance={10.5}
           enableDamping
           dampingFactor={0.08}
         />

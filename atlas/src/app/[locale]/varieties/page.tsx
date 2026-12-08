@@ -19,12 +19,12 @@ export async function generateMetadata({
   return {
     title:
       locale === "id"
-        ? "Pohon Varietas & Filogeni Kopi (Arabika, Robusta, Eugenioides, Racemosa) — Mind the Terroir"
-        : "Coffee Variety & Phylogeny Tree (Arabica, Robusta, Eugenioides, Racemosa) — Mind the Terroir",
+        ? "Pohon Varietas & Filogeni Kopi (Arabika, Robusta, Liberika, Ekselsa, Eugenioides, Racemosa) — Mind the Terroir"
+        : "Coffee Variety & Phylogeny Tree (Arabica, Robusta, Liberica, Excelsa, Eugenioides, Racemosa) — Mind the Terroir",
     description:
       locale === "id"
-        ? "Pohon filogenetik interaktif dan perbandingan morfologi 3D Coffea arabica, C. canephora (Robusta), C. eugenioides, dan C. racemosa—termasuk seleksi JARC, kontroversi SL09, Pink Bourbon, Chiroso & Sidra berbasis 14 jurnal peer-reviewed dan riset DNA Christopher Feran."
-        : "Interactive phylogenetic tree and proportional 3D morphology comparison of Coffea arabica, C. canephora (Robusta), C. eugenioides, and C. racemosa—including JARC selections, SL09 controversy, Pink Bourbon, Chiroso & Sidra backed by 14 peer-reviewed journals and Christopher Feran DNA monographs.",
+        ? "Pohon filogenetik interaktif dan perbandingan morfologi 3D 6 spesies Coffea: arabica, canephora (Robusta), liberica, dewevrei (Ekselsa), eugenioides, dan racemosa—termasuk seleksi JARC, Libtukom Jambi, Kisansa, S.795 Jember, Coffea × libex, serta kontroversi SL09, Pink Bourbon, Chiroso & Sidra berbasis 19 jurnal peer-reviewed dan riset DNA Christopher Feran."
+        : "Interactive phylogenetic tree and proportional 3D morphology comparison of 6 Coffea species: arabica, canephora (Robusta), liberica, dewevrei (Excelsa), eugenioides, and racemosa—including JARC selections, Libtukom Jambi, Kisansa, S.795 Jember, Coffea × libex, and SL09, Pink Bourbon, Chiroso & Sidra backed by 19 peer-reviewed journals and Christopher Feran DNA monographs.",
   };
 }
 

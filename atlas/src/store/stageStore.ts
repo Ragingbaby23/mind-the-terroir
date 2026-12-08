@@ -21,7 +21,7 @@ export interface StageState {
   globeShowClouds: boolean;
   selectedSpeciesId: CoffeeSpeciesId;
   selectedVarietyNodeId: string;
-  varietiesViewMode: "focus" | "compare-4";
+  varietiesViewMode: "focus" | "compare-all";
   depthMode: DepthMode;
   reducedMotion: boolean;
   renderTier: RenderTier;
@@ -38,7 +38,7 @@ export interface StageState {
   setGlobeShowClouds: (showClouds: boolean) => void;
   setSelectedSpeciesId: (speciesId: CoffeeSpeciesId) => void;
   setSelectedVarietyNodeId: (nodeId: string, speciesId?: CoffeeSpeciesId) => void;
-  setVarietiesViewMode: (mode: "focus" | "compare-4") => void;
+  setVarietiesViewMode: (mode: "focus" | "compare-all") => void;
   setDepthMode: (mode: DepthMode) => void;
   toggleDepthMode: () => void;
   setReducedMotion: (reduced: boolean) => void;
@@ -69,7 +69,7 @@ export const useStageStore = create<StageState>((set) => ({
   globeShowClouds: true,
   selectedSpeciesId: "coffea-arabica",
   selectedVarietyNodeId: "sp-arabica",
-  varietiesViewMode: "compare-4",
+  varietiesViewMode: "compare-all",
   depthMode: "explorer",
   reducedMotion: false,
   renderTier: "3d-high",

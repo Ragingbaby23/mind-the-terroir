@@ -19,57 +19,67 @@ interface NodeCoord {
   h: number;
 }
 
-// Hand-tuned editorial cladogram coordinates (viewBox 1120 x 964)
+// Hand-tuned editorial cladogram coordinates (viewBox 1120 x 1246)
 // Column 0 (Root): Genus Coffea (x=76)
-// Column 1 (Diploid Species): Racemosa, Canephora, Eugenioides (x=255)
-// Column 2 (Groups & Allotetraploid Arabica): (x=510)
-// Column 3 (Arabica Lineages & Timor Hybrid): (x=752)
-// Column 4 (Key Cultivars incl. JARC, SL09, Pink Bourbon, Chiroso, Sidra): (x=996)
+// Column 1 (Diploid Species): Racemosa, Canephora, Eugenioides, Liberica, Dewevrei/Excelsa (x=255)
+// Column 2 (Pools & Allotetraploid Arabica): (x=510)
+// Column 3 (Arabica Lineages & Interspecific Hybrids): (x=752)
+// Column 4 (Key Arabica Cultivars incl. JARC, SL09, Pink Bourbon, Chiroso, Sidra): (x=996)
 const NODE_LAYOUT: Record<string, NodeCoord> = {
   // C. racemosa branch (top)
-  "sp-racemosa": { x: 255, y: 72, w: 186, h: 52 },
-  "racemosa-inhambane": { x: 510, y: 72, w: 196, h: 50 },
+  "sp-racemosa": { x: 255, y: 68, w: 186, h: 52 },
+  "racemosa-inhambane": { x: 510, y: 68, w: 196, h: 50 },
 
   // C. canephora (Robusta) branch (upper-mid)
-  "sp-canephora": { x: 255, y: 204, w: 192, h: 56 },
-  "canephora-guinean-d": { x: 510, y: 142, w: 204, h: 48 },
-  "canephora-congolese-sg1": { x: 510, y: 204, w: 204, h: 48 },
-  "canephora-congolese-sg2": { x: 510, y: 266, w: 204, h: 48 },
+  "sp-canephora": { x: 255, y: 200, w: 192, h: 56 },
+  "canephora-guinean-d": { x: 510, y: 138, w: 204, h: 48 },
+  "canephora-congolese-sg1": { x: 510, y: 200, w: 204, h: 48 },
+  "canephora-congolese-sg2": { x: 510, y: 262, w: 204, h: 48 },
 
-  // C. eugenioides branch (lower-mid)
-  "sp-eugenioides": { x: 255, y: 560, w: 192, h: 56 },
-  "eugenioides-rift-highland": { x: 510, y: 808, w: 204, h: 50 },
+  // C. eugenioides branch (mid)
+  "sp-eugenioides": { x: 255, y: 544, w: 192, h: 56 },
+  "eugenioides-rift-highland": { x: 510, y: 792, w: 204, h: 50 },
 
   // Allotetraploid C. arabica (born from ♀ C. eugenioides × ♂ C. canephora)
-  "sp-arabica": { x: 510, y: 548, w: 206, h: 62 },
+  "sp-arabica": { x: 510, y: 532, w: 206, h: 62 },
 
-  // Arabica primary / secondary lineages & interspecific Timor Hybrid
-  "timor-hybrid": { x: 752, y: 334, w: 192, h: 54 },
-  "ethiopian-landraces": { x: 752, y: 492, w: 192, h: 52 },
-  "yemen-clusters": { x: 752, y: 724, w: 192, h: 52 },
-  "typica-lineage": { x: 752, y: 806, w: 174, h: 46 },
-  "bourbon-lineage": { x: 752, y: 888, w: 174, h: 46 },
+  // Arabica primary / secondary lineages & interspecific hybrids
+  "timor-hybrid": { x: 752, y: 328, w: 192, h: 54 },
+  "ethiopian-landraces": { x: 752, y: 486, w: 192, h: 52 },
+  "yemen-clusters": { x: 752, y: 718, w: 192, h: 52 },
+  "typica-lineage": { x: 752, y: 800, w: 174, h: 46 },
+  "bourbon-lineage": { x: 752, y: 882, w: 174, h: 46 },
+  "s795-jember": { x: 752, y: 970, w: 192, h: 54 },
 
   // Ethiopian Landraces, JARC & DNA-Reclassified / Controversial Cultivars (Column 4 top)
-  gesha: { x: 996, y: 340, w: 196, h: 44 },
-  "jarc-74110-74158": { x: 996, y: 394, w: 196, h: 46 },
-  "sl09-inca-gesha": { x: 996, y: 448, w: 196, h: 46 },
-  "pink-bourbon": { x: 996, y: 502, w: 196, h: 46 },
-  chiroso: { x: 996, y: 556, w: 196, h: 46 },
-  sidra: { x: 996, y: 610, w: 196, h: 46 },
-  "abyssinia-gayo": { x: 996, y: 664, w: 196, h: 44 },
+  gesha: { x: 996, y: 334, w: 196, h: 44 },
+  "jarc-74110-74158": { x: 996, y: 388, w: 196, h: 46 },
+  "sl09-inca-gesha": { x: 996, y: 442, w: 196, h: 46 },
+  "pink-bourbon": { x: 996, y: 496, w: 196, h: 46 },
+  chiroso: { x: 996, y: 550, w: 196, h: 46 },
+  sidra: { x: 996, y: 604, w: 196, h: 46 },
+  "abyssinia-gayo": { x: 996, y: 658, w: 196, h: 44 },
 
   // Typica & Bourbon Classic Cultivars (Column 4 bottom)
-  "blue-mountain": { x: 996, y: 722, w: 196, h: 44 },
-  maragogipe: { x: 996, y: 774, w: 196, h: 44 },
-  caturra: { x: 996, y: 826, w: 196, h: 44 },
-  "sl28-sl34": { x: 996, y: 878, w: 196, h: 44 },
-  pacamara: { x: 996, y: 928, w: 196, h: 42 },
+  "blue-mountain": { x: 996, y: 716, w: 196, h: 44 },
+  maragogipe: { x: 996, y: 768, w: 196, h: 44 },
+  caturra: { x: 996, y: 820, w: 196, h: 44 },
+  "sl28-sl34": { x: 996, y: 872, w: 196, h: 44 },
+  pacamara: { x: 996, y: 922, w: 196, h: 42 },
+
+  // Pachycoffea / Liberoid Clade: C. liberica, C. dewevrei (Excelsa) & Coffea × libex (bottom)
+  "sp-liberica": { x: 255, y: 1044, w: 192, h: 56 },
+  "liberica-tungkal-barako": { x: 510, y: 1044, w: 204, h: 50 },
+  "coffea-libex": { x: 752, y: 1117, w: 196, h: 52 },
+  "sp-dewevrei": { x: 255, y: 1190, w: 192, h: 56 },
+  "excelsa-kisansa": { x: 510, y: 1190, w: 204, h: 50 },
 };
 
 const SPECIES_COLORS: Record<CoffeeSpeciesId, { fill: string; stroke: string; badge: string }> = {
   "coffea-arabica": { fill: "#f9ece6", stroke: "#9e4b2b", badge: "#9e4b2b" },
   "coffea-canephora": { fill: "#e4f0e9", stroke: "#2c5b46", badge: "#2c5b46" },
+  "coffea-liberica": { fill: "#efe8f5", stroke: "#5c3d7a", badge: "#5c3d7a" },
+  "coffea-dewevrei": { fill: "#e3f0f1", stroke: "#195b63", badge: "#195b63" },
   "coffea-eugenioides": { fill: "#f7efdf", stroke: "#b57c2e", badge: "#b57c2e" },
   "coffea-racemosa": { fill: "#f5e6ec", stroke: "#7a2944", badge: "#7a2944" },
 };
@@ -98,7 +108,7 @@ export function PhylogeneticTreeDiagram({
   }, [nodes]);
 
   const rootX = 76;
-  const rootY = 290;
+  const rootY = 580;
 
   // Build explicit primary + hybrid/introgression edges
   const edges = useMemo(() => {
@@ -113,8 +123,14 @@ export function PhylogeneticTreeDiagram({
       labelPos?: [number, number];
     }> = [];
 
-    // 1. Genus Coffea ancestor -> 3 diploid species clades
-    const diploidRoots = ["sp-racemosa", "sp-canephora", "sp-eugenioides"] as const;
+    // 1. Genus Coffea ancestor -> 5 diploid species clades
+    const diploidRoots = [
+      "sp-racemosa",
+      "sp-canephora",
+      "sp-eugenioides",
+      "sp-liberica",
+      "sp-dewevrei",
+    ] as const;
     for (const rootSpeciesNodeId of diploidRoots) {
       const target = NODE_LAYOUT[rootSpeciesNodeId];
       const node = nodesById.get(rootSpeciesNodeId);
@@ -141,26 +157,28 @@ export function PhylogeneticTreeDiagram({
         const sameColumn = Math.abs(parentPos.x - childPos.x) < 40;
         const d = sameColumn
           ? `M ${parentPos.x - parentPos.w / 2 + 18} ${parentPos.y + parentPos.h / 2} C ${parentPos.x - parentPos.w / 2 - 22} ${(parentPos.y + childPos.y) / 2}, ${childPos.x - childPos.w / 2 - 22} ${childPos.y}, ${childPos.x - childPos.w / 2} ${childPos.y}`
-          : bezierCurve(
-              parentPos.x + parentPos.w / 2,
-              parentPos.y,
-              childPos.x - childPos.w / 2,
-              childPos.y,
-            );
+          : node.id === "coffea-libex"
+            ? `M ${parentPos.x + parentPos.w / 2} ${parentPos.y + 12} C ${parentPos.x + 175} ${parentPos.y + 66}, ${childPos.x - 190} ${childPos.y - 12}, ${childPos.x - childPos.w / 2} ${childPos.y - 8}`
+            : bezierCurve(
+                parentPos.x + parentPos.w / 2,
+                parentPos.y,
+                childPos.x - childPos.w / 2,
+                childPos.y,
+              );
 
         list.push({
           key: `${node.parentId}->${node.id}`,
           d,
           fromId: node.parentId,
           toId: node.id,
-          isHybridBridge: isAllopolyploidEdge,
+          isHybridBridge: isAllopolyploidEdge || node.id === "coffea-libex",
           color: isAllopolyploidEdge
             ? "#b57c2e"
             : SPECIES_COLORS[node.speciesId].stroke,
           label: isAllopolyploidEdge
             ? "♀ Maternal · 350–610 kya"
             : undefined,
-          labelPos: isAllopolyploidEdge ? [372, 598] : undefined,
+          labelPos: isAllopolyploidEdge ? [372, 584] : undefined,
         });
       }
 
@@ -171,7 +189,20 @@ export function PhylogeneticTreeDiagram({
             ? `M ${secPos.x + secPos.w / 2} ${secPos.y + 16} C ${secPos.x + 170} ${secPos.y + 70}, ${childPos.x - 165} ${childPos.y - 60}, ${childPos.x - childPos.w / 2} ${childPos.y - 12}`
             : node.id === "timor-hybrid"
               ? `M ${secPos.x + secPos.w / 2} ${secPos.y + 8} C ${secPos.x + 275} ${secPos.y + 20}, ${childPos.x - 150} ${childPos.y - 54}, ${childPos.x - childPos.w / 2} ${childPos.y - 8}`
-              : `M ${secPos.x - secPos.w / 2} ${secPos.y + 10} C ${secPos.x - secPos.w / 2 - 42} ${(secPos.y + childPos.y) / 2}, ${childPos.x - childPos.w / 2 - 42} ${childPos.y}, ${childPos.x - childPos.w / 2} ${childPos.y - 4}`;
+              : node.id === "s795-jember"
+                ? `M ${secPos.x + secPos.w / 2} ${secPos.y - 16} C ${secPos.x + 190} ${secPos.y - 76}, ${childPos.x - 185} ${childPos.y + 6}, ${childPos.x - childPos.w / 2} ${childPos.y + 8}`
+                : node.id === "coffea-libex"
+                  ? `M ${secPos.x + secPos.w / 2} ${secPos.y - 12} C ${secPos.x + 175} ${secPos.y - 66}, ${childPos.x - 190} ${childPos.y + 14}, ${childPos.x - childPos.w / 2} ${childPos.y + 8}`
+                  : `M ${secPos.x - secPos.w / 2} ${secPos.y + 10} C ${secPos.x - secPos.w / 2 - 42} ${(secPos.y + childPos.y) / 2}, ${childPos.x - childPos.w / 2 - 42} ${childPos.y}, ${childPos.x - childPos.w / 2} ${childPos.y - 4}`;
+
+        const secColor =
+          node.id === "pacamara"
+            ? "#9e4b2b"
+            : node.id === "s795-jember"
+              ? "#5c3d7a"
+              : node.id === "coffea-libex"
+                ? "#195b63"
+                : "#2c5b46";
 
         list.push({
           key: `sec:${node.secondaryParentId}->${node.id}`,
@@ -179,7 +210,7 @@ export function PhylogeneticTreeDiagram({
           fromId: node.secondaryParentId,
           toId: node.id,
           isHybridBridge: true,
-          color: node.id === "pacamara" ? "#9e4b2b" : "#2c5b46",
+          color: secColor,
           label:
             node.id === "sp-arabica"
               ? "♂ Paternal"
@@ -187,13 +218,23 @@ export function PhylogeneticTreeDiagram({
                 ? locale === "id"
                   ? "Introgresi Robusta (Sh)"
                   : "Robusta Introgression (Sh)"
-                : undefined,
+                : node.id === "s795-jember"
+                  ? locale === "id"
+                    ? "Introgresi Liberika (SH3)"
+                    : "Liberica Introgression (SH3)"
+                  : node.id === "coffea-libex"
+                    ? "Liberica × Excelsa"
+                    : undefined,
           labelPos:
             node.id === "sp-arabica"
-              ? [390, 416]
+              ? [390, 404]
               : node.id === "timor-hybrid"
-                ? [628, 298]
-                : undefined,
+                ? [628, 294]
+                : node.id === "s795-jember"
+                  ? [510, 976]
+                  : node.id === "coffea-libex"
+                    ? [510, 1117]
+                    : undefined,
         });
       }
     }
@@ -249,13 +290,13 @@ export function PhylogeneticTreeDiagram({
         </p>
 
         <svg
-          viewBox="0 0 1120 964"
+          viewBox="0 0 1120 1246"
           className="h-auto min-w-[740px] w-full select-none lg:min-w-0"
           role="group"
           aria-label={
             locale === "id"
-              ? "Diagram pohon filogenetik Coffea arabica, canephora, eugenioides, dan racemosa"
-              : "Phylogenetic tree diagram of Coffea arabica, canephora, eugenioides, and racemosa"
+              ? "Diagram pohon filogenetik Coffea arabica, canephora, liberica, dewevrei (ekselsa), eugenioides, dan racemosa"
+              : "Phylogenetic tree diagram of Coffea arabica, canephora, liberica, dewevrei (excelsa), eugenioides, and racemosa"
           }
         >
           {/* Subtle column headers for botanical scanning */}
@@ -263,7 +304,7 @@ export function PhylogeneticTreeDiagram({
             { x: 76, en: "GENUS", id: "GENUS" },
             { x: 255, en: "DIPLOID CLADES (2n=22)", id: "CLADE DIPLOID (2n=22)" },
             { x: 510, en: "POOLS & ALLOTETRAPLOID", id: "GRUP & ALOTETRAPLOID" },
-            { x: 752, en: "ARABICA LINEAGES", id: "GARIS ARABIKA" },
+            { x: 752, en: "LINEAGES & HYBRIDS", id: "GARIS & HIBRIDA" },
             { x: 996, en: "KEY CULTIVARS", id: "KULTIVAR UTAMA" },
           ].map((col) => (
             <text
@@ -361,7 +402,7 @@ export function PhylogeneticTreeDiagram({
               fill="#cbbba8"
               className="font-mono"
             >
-              Rubiaceae · 124+ sp.
+              Rubiaceae · 130+ sp.
             </text>
           </g>
 

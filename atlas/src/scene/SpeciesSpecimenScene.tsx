@@ -16,25 +16,38 @@ import {
 } from "@/scene/geometry/coffeeAnatomy";
 import { useStageStore } from "@/store/stageStore";
 
-// Ordered by botanical seed/leaf scale from smallest coastal diploid to largest broad-leaf diploid
+// Ordered by botanical seed/leaf scale from smallest coastal diploid to giant-leaf Excelsa & giant-seed Liberica
 const SPECIES_LINEUP_ORDER: CoffeeSpeciesId[] = [
   "coffea-racemosa",
   "coffea-eugenioides",
   "coffea-arabica",
   "coffea-canephora",
+  "coffea-dewevrei",
+  "coffea-liberica",
 ];
 
 const LINEUP_X_SLOTS: Record<CoffeeSpeciesId, number> = {
-  "coffea-racemosa": -2.25,
-  "coffea-eugenioides": -0.78,
-  "coffea-arabica": 0.72,
-  "coffea-canephora": 2.28,
+  "coffea-racemosa": -3.15,
+  "coffea-eugenioides": -1.89,
+  "coffea-arabica": -0.63,
+  "coffea-canephora": 0.63,
+  "coffea-dewevrei": 1.89,
+  "coffea-liberica": 3.15,
+};
+
+const SPECIES_ROOT_NODE_MAP: Record<CoffeeSpeciesId, string> = {
+  "coffea-arabica": "sp-arabica",
+  "coffea-canephora": "sp-canephora",
+  "coffea-liberica": "sp-liberica",
+  "coffea-dewevrei": "sp-dewevrei",
+  "coffea-eugenioides": "sp-eugenioides",
+  "coffea-racemosa": "sp-racemosa",
 };
 
 /**
  * Museum-grade 3D Botanical Morphology Specimen Stage mounted inside PersistentStageCanvas.
  * Compares real relative seed, cherry, and leaf proportions across C. racemosa, C. eugenioides,
- * C. arabica, and C. canephora (Robusta) without creating a second WebGL context.
+ * C. arabica, C. canephora (Robusta), C. dewevrei (Excelsa), and C. liberica without creating a second WebGL context.
  */
 export function SpeciesSpecimenScene() {
   const rootRef = useRef<THREE.Group>(null);
@@ -100,7 +113,7 @@ export function SpeciesSpecimenScene() {
 
     if (!active) return;
 
-    const isCompare = varietiesViewMode === "compare-4";
+    const isCompare = varietiesViewMode === "compare-all";
 
     if (scaleBarRef.current) {
       const targetBarScale = isCompare ? 1 : 0.001;
@@ -122,15 +135,15 @@ export function SpeciesSpecimenScene() {
       const bob = reducedMotion
         ? 0
         : Math.sin(t * 1.05 + i * 1.1) * (isSelected ? 0.055 : 0.03);
-      // Lift active species gracefully forward so all 4 specimens + brass bar sit cleanly above cards
-      const targetY = (isCompare ? (isSelected ? 0.84 : 0.66) : 0.68) + bob;
-      const targetZ = isCompare ? (isSelected ? 0.45 : -0.18) : 0;
+      // Lift active species gently so all 6 specimens + brass bar sit in clear air between top card and bottom selector strip
+      const targetY = (isCompare ? (isSelected ? 0.54 : 0.42) : 0.58) + bob;
+      const targetZ = isCompare ? (isSelected ? 0.32 : -0.14) : 0;
       const targetScale = isCompare
         ? isSelected
-          ? 0.94
-          : 0.72
+          ? 0.68
+          : 0.56
         : isSelected
-          ? 1.24
+          ? 1.08
           : 0.001;
 
       if (reducedMotion) {
@@ -159,10 +172,10 @@ export function SpeciesSpecimenScene() {
 
   return (
     <group ref={rootRef} scale={[0.001, 0.001, 0.001]} visible={false}>
-      {/* Brushed-Brass Botanical Reference Bar under the 4-Species Lineup */}
-      <group ref={scaleBarRef} position={[0, -0.16, -0.1]}>
+      {/* Brushed-Brass Botanical Reference Bar under the 6-Species Lineup */}
+      <group ref={scaleBarRef} position={[0, -0.34, -0.1]}>
         <mesh>
-          <boxGeometry args={[5.5, 0.02, 0.04]} />
+          <boxGeometry args={[7.2, 0.02, 0.04]} />
           <meshStandardMaterial
             color="#9e825a"
             roughness={0.35}
@@ -171,12 +184,15 @@ export function SpeciesSpecimenScene() {
             opacity={0.72}
           />
         </mesh>
-        {[-2.25, -0.78, 0.72, 2.28].map((tx) => (
-          <mesh key={tx} position={[tx, 0.03, 0]}>
-            <boxGeometry args={[0.016, 0.08, 0.04]} />
-            <meshStandardMaterial color="#876b44" roughness={0.35} metalness={0.72} />
-          </mesh>
-        ))}
+        {SPECIES_LINEUP_ORDER.map((sid) => {
+          const tx = LINEUP_X_SLOTS[sid];
+          return (
+            <mesh key={sid} position={[tx, 0.03, 0]}>
+              <boxGeometry args={[0.016, 0.08, 0.04]} />
+              <meshStandardMaterial color="#876b44" roughness={0.35} metalness={0.72} />
+            </mesh>
+          );
+        })}
       </group>
 
       {orderedSpecies.map((sp) => {
@@ -191,15 +207,9 @@ export function SpeciesSpecimenScene() {
             onClick={(e) => {
               e.stopPropagation();
               useStageStore.getState().setSelectedSpeciesId(sp.id);
-              const rootNodeId =
-                sp.id === "coffea-arabica"
-                  ? "sp-arabica"
-                  : sp.id === "coffea-canephora"
-                    ? "sp-canephora"
-                    : sp.id === "coffea-eugenioides"
-                      ? "sp-eugenioides"
-                      : "sp-racemosa";
-              useStageStore.getState().setSelectedVarietyNodeId(rootNodeId, sp.id);
+              useStageStore
+                .getState()
+                .setSelectedVarietyNodeId(SPECIES_ROOT_NODE_MAP[sp.id], sp.id);
             }}
             onPointerOver={(e) => {
               e.stopPropagation();

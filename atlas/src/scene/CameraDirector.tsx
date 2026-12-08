@@ -112,7 +112,7 @@ export function CameraDirector() {
       desiredPos = cameraPositionForProcessStage(stageIndex);
     } else if (scene === "varieties") {
       desiredPos =
-        varietiesViewMode === "compare-4" ? [0, 0.65, 7.2] : [0, 0.42, 4.65];
+        varietiesViewMode === "compare-all" ? [0, 0.68, 8.6] : [0, 0.44, 4.95];
     }
 
     const dt = Math.min(delta, 0.05);

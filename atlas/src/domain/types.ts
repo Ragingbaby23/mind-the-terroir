@@ -156,6 +156,8 @@ export interface GlossaryEntry {
 export type CoffeeSpeciesId =
   | "coffea-arabica"
   | "coffea-canephora"
+  | "coffea-liberica"
+  | "coffea-dewevrei"
   | "coffea-eugenioides"
   | "coffea-racemosa";
 

@@ -196,6 +196,8 @@ export const GlossaryEntrySchema = z.object({
 const CoffeeSpeciesIdSchema = z.enum([
   "coffea-arabica",
   "coffea-canephora",
+  "coffea-liberica",
+  "coffea-dewevrei",
   "coffea-eugenioides",
   "coffea-racemosa",
 ]);
@@ -308,9 +310,9 @@ export const VarietyNodeSchema = z
 
 export const VarietiesAtlasSchema = z
   .object({
-    citations: z.array(PeerReviewedCitationSchema).min(4),
-    species: z.array(CoffeeSpeciesProfileSchema).length(4),
-    nodes: z.array(VarietyNodeSchema).min(4),
+    citations: z.array(PeerReviewedCitationSchema).min(6),
+    species: z.array(CoffeeSpeciesProfileSchema).length(6),
+    nodes: z.array(VarietyNodeSchema).min(6),
   })
   .superRefine((data, ctx) => {
     const citationIds = new Set(data.citations.map((c) => c.id));

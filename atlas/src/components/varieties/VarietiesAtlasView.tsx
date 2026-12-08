@@ -42,9 +42,24 @@ const RESILIENCE_LABELS: Record<ResilienceLevel, { en: string; id: string }> = {
 const SPECIES_TO_ROOT_NODE: Record<CoffeeSpeciesId, string> = {
   "coffea-arabica": "sp-arabica",
   "coffea-canephora": "sp-canephora",
+  "coffea-liberica": "sp-liberica",
+  "coffea-dewevrei": "sp-dewevrei",
   "coffea-eugenioides": "sp-eugenioides",
   "coffea-racemosa": "sp-racemosa",
 };
+
+const SPECIES_LINEUP_CARD_META: Array<{
+  id: CoffeeSpeciesId;
+  shortSci: string;
+  tag: { en: string; id: string };
+}> = [
+  { id: "coffea-racemosa", shortSci: "C. racemosa", tag: { en: "2n=22", id: "2n=22" } },
+  { id: "coffea-eugenioides", shortSci: "C. eugenioides", tag: { en: "♀ 2n=22", id: "♀ 2n=22" } },
+  { id: "coffea-arabica", shortSci: "C. arabica", tag: { en: "Arabica", id: "Arabika" } },
+  { id: "coffea-canephora", shortSci: "C. canephora", tag: { en: "Robusta", id: "Robusta" } },
+  { id: "coffea-dewevrei", shortSci: "C. dewevrei", tag: { en: "Excelsa", id: "Ekselsa" } },
+  { id: "coffea-liberica", shortSci: "C. liberica", tag: { en: "Liberica", id: "Liberika" } },
+];
 
 export function VarietiesAtlasView({ locale }: VarietiesAtlasViewProps) {
   const setScene = useStageStore((s) => s.setScene);
@@ -129,35 +144,35 @@ export function VarietiesAtlasView({ locale }: VarietiesAtlasViewProps) {
                   ? `Filogeni Genus Coffea · ${peerReviewedCount} Jurnal Peer-Reviewed + ${monographCount} Monograf DNA`
                   : `Genus Coffea Phylogeny · ${peerReviewedCount} Peer-Reviewed Journals + ${monographCount} DNA Monographs`}
               </p>
-              <h1 className="mt-1 font-serif text-2xl font-medium leading-tight text-[#1c1815] sm:text-3xl">
+              <h1 className="mt-1 font-serif text-xl font-medium leading-tight text-[#1c1815] sm:text-2xl">
                 {locale === "id"
-                  ? "Pohon Varietas: Arabika, Robusta, Eugenioides & Racemosa"
-                  : "Variety Tree: Arabica, Robusta, Eugenioides & Racemosa"}
+                  ? "Pohon Varietas & Filogeni 6 Spesies Coffea"
+                  : "6-Species Coffea Variety & Phylogeny Tree"}
               </h1>
-              <p className="mt-1.5 text-xs leading-relaxed text-[#5a5046] sm:text-sm">
+              <p className="mt-1 text-xs leading-relaxed text-[#5a5046]">
                 {locale === "id"
-                  ? "Bandingkan morfologi 3D biji, ceri, dan daun keempat spesies secara proporsional, lalu telusuri pohon silsilah genomik hingga sitasi DOI jurnal."
-                  : "Compare proportional 3D seed, cherry, and leaf morphology across all four species, then trace the genomic phylogeny and peer-reviewed DOI citations."}
+                  ? "Arabika, Robusta, Liberika, Ekselsa (C. dewevrei), Eugenioides & Racemosa — perbandingan morfologi 3D proporsional & silsilah genomik ber-DOI."
+                  : "Arabica, Robusta, Liberica, Excelsa (C. dewevrei), Eugenioides & Racemosa — proportional 3D morphology & DOI-backed genomic phylogeny."}
               </p>
             </div>
 
-            {/* 3D Specimen Mode Switcher (Compare All 4 vs Focus Selected) */}
+            {/* 3D Specimen Mode Switcher (Compare All 6 vs Focus Selected) */}
             {renderTier !== "lite-2d" && (
               <div className="pointer-events-auto flex flex-wrap items-center gap-1.5 self-start rounded-full border border-[#d9cfc0] bg-[#fbf9f5]/92 p-1.5 shadow-sm backdrop-blur-md">
                 <button
                   type="button"
-                  onClick={() => setVarietiesViewMode("compare-4")}
-                  aria-pressed={varietiesViewMode === "compare-4"}
-                  data-testid="varieties-mode-compare4"
+                  onClick={() => setVarietiesViewMode("compare-all")}
+                  aria-pressed={varietiesViewMode === "compare-all"}
+                  data-testid="varieties-mode-compare-all"
                   className={`min-h-10 rounded-full px-3.5 text-xs font-medium transition-[background-color,color,transform] duration-150 ease-out active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9e4b2b] ${
-                    varietiesViewMode === "compare-4"
+                    varietiesViewMode === "compare-all"
                       ? "bg-[#1c1815] text-[#fbf9f5]"
                       : "text-[#5a5046] hover:bg-[#ede6da]"
                   }`}
                 >
                   {locale === "id"
-                    ? "Bandingkan 4 Spesies 3D"
-                    : "Compare All 4 in 3D"}
+                    ? "Bandingkan 6 Spesies 3D"
+                    : "Compare All 6 in 3D"}
                 </button>
                 <button
                   type="button"
@@ -184,7 +199,7 @@ export function VarietiesAtlasView({ locale }: VarietiesAtlasViewProps) {
                   ? "Skala Morfologi 2D (Mode Lite) · Panjang Biji (mm) & Daun (cm)"
                   : "2D Morphology Scale (Lite Mode) · Bean Length (mm) & Leaf Length (cm)"}
               </div>
-              <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+              <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
                 {COFFEE_SPECIES.map((sp) => (
                   <button
                     key={sp.id}
@@ -214,18 +229,12 @@ export function VarietiesAtlasView({ locale }: VarietiesAtlasViewProps) {
           {/* Open transparent window on mobile so 3D specimens remain clearly visible */}
           {renderTier !== "lite-2d" && <div className="h-28 sm:h-16" aria-hidden="true" />}
 
-          {/* 4-Species Quick Selector Bar directly beneath the 3D Specimens */}
-          <div className="pointer-events-auto grid grid-cols-2 gap-2 sm:grid-cols-4">
-            {[
-              "coffea-racemosa",
-              "coffea-eugenioides",
-              "coffea-arabica",
-              "coffea-canephora",
-            ].map((sid) => {
-              const sp = getSpeciesById(sid as CoffeeSpeciesId);
+          {/* 6-Species Quick Selector Bar directly beneath the 3D Specimens */}
+          <div className="pointer-events-auto grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-6">
+            {SPECIES_LINEUP_CARD_META.map((item) => {
+              const sp = getSpeciesById(item.id);
               if (!sp) return null;
               const selected = activeSpecies.id === sp.id;
-              const compactChrom = sp.id === "coffea-arabica" ? "2n=44" : "2n=22";
               return (
                 <button
                   key={sp.id}
@@ -233,38 +242,31 @@ export function VarietiesAtlasView({ locale }: VarietiesAtlasViewProps) {
                   onClick={() => handleSelectSpecies(sp.id)}
                   aria-pressed={selected}
                   data-testid={`species-card-${sp.id}`}
-                  className={`rounded-xl border px-3 py-2.5 text-left backdrop-blur-md transition-[background-color,border-color,transform] duration-150 ease-out active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9e4b2b] ${
+                  className={`rounded-xl border px-2.5 py-2.5 text-left backdrop-blur-md transition-[background-color,border-color,transform] duration-150 ease-out active:scale-[0.98] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9e4b2b] ${
                     selected
                       ? "border-[#1c1815] bg-[#1c1815]/92 text-[#fbf9f5] shadow-md"
                       : "border-[#d9cfc0] bg-[#fbf9f5]/88 text-[#1c1815] hover:border-[#9e4b2b]"
                   }`}
                 >
-                  <div className="flex items-center justify-between gap-1.5">
-                    <span className="inline-flex min-w-0 items-center gap-1.5 truncate font-serif text-xs font-medium italic sm:text-sm">
+                  <div className="flex items-center justify-between gap-1">
+                    <span className="inline-flex min-w-0 items-center gap-1.5 truncate font-serif text-xs font-medium italic">
                       <span
                         className="inline-block h-2.5 w-2.5 shrink-0 rounded-full"
                         style={{ backgroundColor: sp.accentHex }}
                         aria-hidden="true"
                       />
-                      <span className="truncate">
-                        {sp.scientificName
-                          .replace(" L.", "")
-                          .replace(" Pierre ex A.Froehner", "")
-                          .replace(" S.Moore", "")
-                          .replace(" Lour.", "")}
-                      </span>
+                      <span className="truncate">{item.shortSci}</span>
                     </span>
                     <span
-                      className={`shrink-0 whitespace-nowrap font-mono text-[9.5px] tabular-nums sm:text-[10px] ${
+                      className={`shrink-0 whitespace-nowrap font-mono text-[9px] font-semibold uppercase tracking-wide ${
                         selected ? "text-[#e5c9a8]" : "text-[#766a5e]"
                       }`}
                     >
-                      <span className="sm:hidden">{compactChrom}</span>
-                      <span className="hidden sm:inline">{sp.chromosomes}</span>
+                      {item.tag[locale]}
                     </span>
                   </div>
                   <div
-                    className={`mt-1 flex items-center justify-between gap-1 whitespace-nowrap font-mono text-[9.5px] tabular-nums sm:text-[10px] ${
+                    className={`mt-1 flex items-center justify-between gap-1 whitespace-nowrap font-mono text-[9.5px] tabular-nums ${
                       selected ? "text-white/75" : "text-[#5a5046]"
                     }`}
                   >
@@ -298,9 +300,11 @@ export function VarietiesAtlasView({ locale }: VarietiesAtlasViewProps) {
             >
               {(
                 [
-                  { id: "all", en: "All 4 Species", idLabel: "Semua 4 Spesies" },
+                  { id: "all", en: "All 6 Species", idLabel: "Semua 6 Spesies" },
                   { id: "coffea-arabica", en: "C. arabica", idLabel: "C. arabica" },
                   { id: "coffea-canephora", en: "C. canephora (Robusta)", idLabel: "C. canephora (Robusta)" },
+                  { id: "coffea-liberica", en: "C. liberica", idLabel: "C. liberica" },
+                  { id: "coffea-dewevrei", en: "C. dewevrei (Excelsa)", idLabel: "C. dewevrei (Ekselsa)" },
                   { id: "coffea-eugenioides", en: "C. eugenioides", idLabel: "C. eugenioides" },
                   { id: "coffea-racemosa", en: "C. racemosa", idLabel: "C. racemosa" },
                   {
@@ -413,8 +417,8 @@ export function VarietiesAtlasView({ locale }: VarietiesAtlasViewProps) {
               >
                 <div className="font-mono text-[10px] font-semibold uppercase tracking-widest text-[#9c5a0d]">
                   {locale === "id"
-                    ? "Catatan Kontroversi & Uji DNA (RD2 Vision · Feran)"
-                    : "Controversy & DNA Reclassification (RD2 Vision · Feran)"}
+                    ? "Catatan Kontroversi Taksonomi & Uji DNA"
+                    : "Taxonomic Debate & DNA Reclassification"}
                 </div>
                 <p className="mt-1 leading-relaxed">
                   {activeNode.controversyNote[locale]}
@@ -576,12 +580,12 @@ export function VarietiesAtlasView({ locale }: VarietiesAtlasViewProps) {
           </aside>
         </section>
 
-        {/* Scientific 4-Species Comparison Matrix */}
+        {/* Scientific 6-Species Comparison Matrix */}
         <section className="pointer-events-auto rounded-2xl border border-[#d9cfc0] bg-[#fbf9f5]/95 p-5 shadow-sm backdrop-blur-md">
           <p className="font-mono text-[10px] uppercase tracking-widest text-[#9e4b2b]">
             {locale === "id"
-              ? "Matriks Komparasi Ilmiah 4 Spesies Coffea"
-              : "4-Species Scientific Comparison Matrix"}
+              ? "Matriks Komparasi Ilmiah 6 Spesies Coffea"
+              : "6-Species Scientific Comparison Matrix"}
           </p>
           <h2 className="mt-1 font-serif text-xl font-medium text-[#1c1815] sm:text-2xl">
             {locale === "id"
