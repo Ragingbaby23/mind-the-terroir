@@ -21,8 +21,8 @@ describe("Coffea phylogeny & varieties dataset integrity (peer-reviewed internat
       "coffea-liberica",
       "coffea-racemosa",
     ]);
-    expect(parsed.citations.length).toBeGreaterThanOrEqual(21);
-    expect(parsed.nodes.length).toBeGreaterThanOrEqual(32);
+    expect(parsed.citations.length).toBeGreaterThanOrEqual(26);
+    expect(parsed.nodes.length).toBeGreaterThanOrEqual(35);
   });
 
   it("enforces allotetraploid origin and key peer-reviewed biological invariants across all 6 species", () => {
@@ -99,7 +99,7 @@ describe("Coffea phylogeny & varieties dataset integrity (peer-reviewed internat
     const feranMonographs = VARIETY_CITATIONS.filter(
       (c) => c.sourceType === "dna-field-monograph",
     );
-    expect(peerReviewed.length).toBeGreaterThanOrEqual(19);
+    expect(peerReviewed.length).toBeGreaterThanOrEqual(24);
     expect(feranMonographs.length).toBeGreaterThanOrEqual(2);
   });
 
@@ -135,6 +135,36 @@ describe("Coffea phylogeny & varieties dataset integrity (peer-reviewed internat
     expect(s795Lineage.has("sp-liberica")).toBe(true);
     expect(s795Lineage.has("sp-eugenioides")).toBe(true);
     expect(s795Lineage.has("sp-canephora")).toBe(true);
+  });
+
+  it("includes Indonesian & Indo-Pacific heritage cultivars (Sigarar Utang, Ateng Super / Gayo 3, and Arusha) with peer-reviewed DOIs", () => {
+    const byId = new Map(VARIETY_NODES.map((n) => [n.id, n]));
+
+    const sigarar = byId.get("sigarar-utang");
+    expect(sigarar?.parentId).toBe("timor-hybrid");
+    expect(sigarar?.citationIds).toContain("happyana-2021");
+    expect(sigarar?.citationIds).toContain("cahyono-2024");
+    const sigararLineage = getAncestryLineageIds(VARIETY_NODES, "sigarar-utang");
+    expect(sigararLineage.has("timor-hybrid")).toBe(true);
+    expect(sigararLineage.has("sp-arabica")).toBe(true);
+    expect(sigararLineage.has("sp-canephora")).toBe(true);
+
+    const ateng = byId.get("ateng-super");
+    expect(ateng?.parentId).toBe("timor-hybrid");
+    expect(ateng?.citationIds).toContain("andini-2025");
+    expect(ateng?.citationIds).toContain("hulupi-2013");
+    expect(ateng?.citationIds).toContain("happyana-2021");
+    expect(ateng?.relatedTerroirIds).toContain("id-aceh-gayo");
+
+    const arusha = byId.get("arusha");
+    expect(arusha?.parentId).toBe("bourbon-lineage");
+    expect(arusha?.citationIds).toContain("masumbuko-2006");
+    expect(arusha?.relatedTerroirIds).toContain("tz-kilimanjaro-mbeya");
+    expect(arusha?.relatedTerroirIds).toContain("pg-wahgi-eastern-highlands");
+    const arushaLineage = getAncestryLineageIds(VARIETY_NODES, "arusha");
+    expect(arushaLineage.has("bourbon-lineage")).toBe(true);
+    expect(arushaLineage.has("yemen-clusters")).toBe(true);
+    expect(arushaLineage.has("sp-arabica")).toBe(true);
   });
 
   it("includes JARC selections and DNA-reclassified/controversial cultivars (SL09, Pink Bourbon, Chiroso, Sidra) under Ethiopian lineage", () => {

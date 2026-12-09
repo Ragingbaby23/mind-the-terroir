@@ -51,7 +51,11 @@ const NODE_LAYOUT: Record<string, NodeCoord> = {
   "bourbon-lineage": { x: 752, y: 882, w: 174, h: 46 },
   "s795-jember": { x: 752, y: 970, w: 192, h: 54 },
 
-  // Ethiopian Landraces, JARC & DNA-Reclassified / Controversial Cultivars (Column 4 top)
+  // Timor Hybrid / Catimor Indonesian Selections (Column 4 top)
+  "sigarar-utang": { x: 996, y: 218, w: 196, h: 46 },
+  "ateng-super": { x: 996, y: 274, w: 196, h: 46 },
+
+  // Ethiopian Landraces, JARC & DNA-Reclassified / Controversial Cultivars (Column 4 mid)
   gesha: { x: 996, y: 334, w: 196, h: 44 },
   "jarc-74110-74158": { x: 996, y: 388, w: 196, h: 46 },
   "sl09-inca-gesha": { x: 996, y: 442, w: 196, h: 46 },
@@ -66,6 +70,7 @@ const NODE_LAYOUT: Record<string, NodeCoord> = {
   caturra: { x: 996, y: 820, w: 196, h: 44 },
   "sl28-sl34": { x: 996, y: 872, w: 196, h: 44 },
   pacamara: { x: 996, y: 922, w: 196, h: 42 },
+  arusha: { x: 996, y: 976, w: 196, h: 46 },
 
   // Pachycoffea / Liberoid Clade: C. liberica, C. dewevrei (Excelsa) & Coffea × libex (bottom)
   "sp-liberica": { x: 255, y: 1044, w: 192, h: 56 },
