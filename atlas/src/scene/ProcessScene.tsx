@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef } from "react";
 import { useFrame } from "@react-three/fiber";
+import { useGLTF } from "@react-three/drei";
 import * as THREE from "three";
 import { easing } from "maath";
 import { getProcessById, PROCESSES } from "@/data/catalog";
@@ -9,7 +10,6 @@ import { interpolateProcessStage } from "@/domain/stageInterpolation";
 import { useStageStore } from "@/store/stageStore";
 import {
   computeDehydrationScale,
-  createCherryHalfGeometry,
   createCherryStemGeometry,
   createCoffeeBeanGeometry,
   createCoffeeLeafGeometry,
@@ -18,6 +18,13 @@ import {
   createSilverskinVeilGeometry,
   disposeOrganicTextures,
 } from "@/scene/geometry/coffeeAnatomy";
+import {
+  applySubtreeOpacity,
+  BOTANICAL_GLB_URL,
+  cloneBlenderSubtree,
+  disposeClonedSubtree,
+  extractBlenderGeometry,
+} from "@/scene/models/blenderAssets";
 import {
   createMucilageUniforms,
   mucilageFragmentShader,
@@ -49,10 +56,6 @@ export function ProcessScene() {
   const stemGroupRef = useRef<THREE.Group>(null);
   const leafMeshRef = useRef<THREE.Mesh>(null);
 
-  const skinMatLeftRef = useRef<THREE.MeshPhysicalMaterial>(null);
-  const skinMatRightRef = useRef<THREE.MeshPhysicalMaterial>(null);
-  const fleshMatLeftRef = useRef<THREE.MeshStandardMaterial>(null);
-  const fleshMatRightRef = useRef<THREE.MeshStandardMaterial>(null);
   const stemMatRef = useRef<THREE.MeshStandardMaterial>(null);
   const leafMatRef = useRef<THREE.MeshPhysicalMaterial>(null);
   const calyxMatRef = useRef<THREE.MeshStandardMaterial>(null);
@@ -63,34 +66,61 @@ export function ProcessScene() {
   const beanMatLeftRef = useRef<THREE.MeshPhysicalMaterial>(null);
   const beanMatRightRef = useRef<THREE.MeshPhysicalMaterial>(null);
   const particlesRef = useRef<THREE.Points>(null);
+  const skinOpacityRef = useRef(1);
 
-  // Procedural anatomical geometries & organic bump textures (zero network requests)
-  const geometries = useMemo(
-    () => ({
-      bean: createCoffeeBeanGeometry(),
-      silverskin: createSilverskinVeilGeometry(),
-      parchment: createParchmentHalfGeometry(),
-      cherryLeft: createCherryHalfGeometry("left"),
-      cherryRight: createCherryHalfGeometry("right"),
-      stem: createCherryStemGeometry(),
-      leaf: createCoffeeLeafGeometry(),
-    }),
-    [],
-  );
+  const botanicalGltf = useGLTF(BOTANICAL_GLB_URL);
   const textures = useMemo(() => createOrganicTextures(), []);
+
+  // Blender-sculpted anatomical meshes (with deterministic procedural fallbacks)
+  const { geometries, fallbackDisposables } = useMemo(() => {
+    const disposables: THREE.BufferGeometry[] = [];
+    const pick = (nodeName: string, fallbackFn: () => THREE.BufferGeometry) => {
+      const fromBlender = extractBlenderGeometry(botanicalGltf.scene, nodeName);
+      if (fromBlender) return fromBlender;
+      const fb = fallbackFn();
+      disposables.push(fb);
+      return fb;
+    };
+    const silverskin = createSilverskinVeilGeometry();
+    disposables.push(silverskin);
+    const calyxFallback = new THREE.TorusGeometry(0.095, 0.024, 8, 16);
+    const calyx =
+      extractBlenderGeometry(botanicalGltf.scene, "CherryCalyx_Crown") ?? calyxFallback;
+    if (calyx === calyxFallback) disposables.push(calyxFallback);
+    else calyxFallback.dispose();
+
+    return {
+      geometries: {
+        bean: pick("CoffeeBean_Sculpt", createCoffeeBeanGeometry),
+        silverskin,
+        parchment: pick("ParchmentHalf_Sculpt", createParchmentHalfGeometry),
+        stem: pick("CherryStem_Pedicel", createCherryStemGeometry),
+        leaf: pick("CoffeeLeaf_Sculpt", createCoffeeLeafGeometry),
+        calyx,
+      },
+      fallbackDisposables: disposables,
+    };
+  }, [botanicalGltf.scene]);
+
+  // Blender solidified 2-material cherry halves (glossy crimson exocarp + thick juicy amber mesocarp)
+  const cherrySubtrees = useMemo(
+    () => ({
+      left: cloneBlenderSubtree(botanicalGltf.scene, "CherryHalf_Left", textures),
+      right: cloneBlenderSubtree(botanicalGltf.scene, "CherryHalf_Right", textures),
+    }),
+    [botanicalGltf.scene, textures],
+  );
 
   useEffect(() => {
     return () => {
-      geometries.bean.dispose();
-      geometries.silverskin.dispose();
-      geometries.parchment.dispose();
-      geometries.cherryLeft.dispose();
-      geometries.cherryRight.dispose();
-      geometries.stem.dispose();
-      geometries.leaf.dispose();
+      for (const geo of fallbackDisposables) {
+        geo.dispose();
+      }
+      disposeClonedSubtree(cherrySubtrees.left);
+      disposeClonedSubtree(cherrySubtrees.right);
       disposeOrganicTextures(textures);
     };
-  }, [geometries, textures]);
+  }, [fallbackDisposables, cherrySubtrees, textures]);
 
   const mucilageUniforms = useMemo(() => createMucilageUniforms(), []);
   const darkRoomUniforms = useMemo(() => createDarkRoomUniforms(), []);
@@ -170,17 +200,9 @@ export function ProcessScene() {
       skinRightGroupRef.current.visible = showSkin;
     }
 
-    if (
-      skinMatLeftRef.current &&
-      skinMatRightRef.current &&
-      fleshMatLeftRef.current &&
-      fleshMatRightRef.current
-    ) {
-      easing.damp(skinMatLeftRef.current, "opacity", interp.skinOpacity, 0.14, dt);
-      easing.damp(skinMatRightRef.current, "opacity", interp.skinOpacity, 0.14, dt);
-      easing.damp(fleshMatLeftRef.current, "opacity", interp.skinOpacity * 0.9, 0.14, dt);
-      easing.damp(fleshMatRightRef.current, "opacity", interp.skinOpacity * 0.9, 0.14, dt);
-    }
+    easing.damp(skinOpacityRef, "current", interp.skinOpacity, 0.14, dt);
+    applySubtreeOpacity(cherrySubtrees.left, skinOpacityRef.current);
+    applySubtreeOpacity(cherrySubtrees.right, skinOpacityRef.current);
 
     // Stem, botanical Arabica leaf & calyx lift and tilt away gently as cherry skin peels
     if (
@@ -453,70 +475,22 @@ export function ProcessScene() {
         />
       </mesh>
 
-      {/* Outer Crimson Cherry Exocarp + Inner Fleshy Mesocarp Pulp (Two Botanical Halves) */}
+      {/* Blender Solidified Crimson Cherry Exocarp + Thick Juicy Mesocarp Pulp (Two Botanical Halves) */}
       <group ref={skinLeftGroupRef}>
-        <mesh geometry={geometries.cherryLeft} castShadow>
-          <meshPhysicalMaterial
-            ref={skinMatLeftRef}
-            color="#9e202a"
-            bumpMap={textures.cherryBump}
-            bumpScale={0.012}
-            roughness={0.24}
-            clearcoat={0.72}
-            clearcoatRoughness={0.18}
-            transparent
-            opacity={1}
-            side={THREE.FrontSide}
-          />
-        </mesh>
-        <mesh geometry={geometries.cherryLeft} scale={[0.94, 0.95, 0.94]}>
-          <meshStandardMaterial
-            ref={fleshMatLeftRef}
-            color="#e7a874"
-            roughness={0.42}
-            metalness={0.02}
-            transparent
-            opacity={0.9}
-            side={THREE.BackSide}
-          />
-        </mesh>
+        {cherrySubtrees.left && <primitive object={cherrySubtrees.left.group} />}
       </group>
 
       <group ref={skinRightGroupRef}>
-        <mesh geometry={geometries.cherryRight} castShadow>
-          <meshPhysicalMaterial
-            ref={skinMatRightRef}
-            color="#8e1b24"
-            bumpMap={textures.cherryBump}
-            bumpScale={0.012}
-            roughness={0.24}
-            clearcoat={0.72}
-            clearcoatRoughness={0.18}
-            transparent
-            opacity={1}
-            side={THREE.FrontSide}
-          />
-        </mesh>
-        <mesh geometry={geometries.cherryRight} scale={[0.94, 0.95, 0.94]}>
-          <meshStandardMaterial
-            ref={fleshMatRightRef}
-            color="#e7a874"
-            roughness={0.42}
-            metalness={0.02}
-            transparent
-            opacity={0.9}
-            side={THREE.BackSide}
-          />
-        </mesh>
+        {cherrySubtrees.right && <primitive object={cherrySubtrees.right.group} />}
       </group>
 
-      {/* Botanical Pedicel Stem, Glossy Arabica Leaf & Bottom Calyx Crown */}
+      {/* Botanical Pedicel Stem, Blender 3D-Veined Arabica Leaf & 5-Lobed Calyx Crown */}
       <group ref={stemGroupRef}>
         <mesh geometry={geometries.stem} castShadow>
           <meshStandardMaterial
             ref={stemMatRef}
             color="#5a6838"
-            roughness={0.78}
+            roughness={0.72}
             metalness={0.02}
             transparent
             opacity={1}
@@ -528,29 +502,28 @@ export function ProcessScene() {
           geometry={geometries.leaf}
           position={[0.08, 1.16, 0.03]}
           rotation={[0.45, 0.28, -1.06]}
-          scale={0.82}
+          scale={0.86}
           castShadow
         >
           <meshPhysicalMaterial
             ref={leafMatRef}
-            color="#2b573b"
+            color="#265638"
             bumpMap={textures.leafBump}
-            bumpScale={0.016}
-            roughness={0.32}
+            bumpScale={0.012}
+            roughness={0.28}
             metalness={0.04}
-            clearcoat={0.52}
-            clearcoatRoughness={0.26}
+            clearcoat={0.62}
+            clearcoatRoughness={0.22}
             transparent
             opacity={1}
             side={THREE.DoubleSide}
           />
         </mesh>
-        <mesh position={[0, -1.07, 0]} rotation={[Math.PI / 2, 0, 0]}>
-          <torusGeometry args={[0.095, 0.024, 8, 16]} />
+        <mesh geometry={geometries.calyx} castShadow>
           <meshStandardMaterial
             ref={calyxMatRef}
             color="#5c3624"
-            roughness={0.85}
+            roughness={0.84}
             transparent
             opacity={1}
           />

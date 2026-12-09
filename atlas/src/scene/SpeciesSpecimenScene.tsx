@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef } from "react";
 import { useFrame } from "@react-three/fiber";
+import { useGLTF } from "@react-three/drei";
 import * as THREE from "three";
 import { easing } from "maath";
 import { COFFEE_SPECIES } from "@/data/catalog";
@@ -14,6 +15,10 @@ import {
   createOrganicTextures,
   disposeOrganicTextures,
 } from "@/scene/geometry/coffeeAnatomy";
+import {
+  BOTANICAL_GLB_URL,
+  extractBlenderGeometry,
+} from "@/scene/models/blenderAssets";
 import { useStageStore } from "@/store/stageStore";
 
 // Ordered by botanical seed/leaf scale from smallest coastal diploid to giant-leaf Excelsa & giant-seed Liberica
@@ -64,28 +69,41 @@ export function SpeciesSpecimenScene() {
     [],
   );
 
-  const geometries = useMemo(
-    () => ({
-      bean: createCoffeeBeanGeometry(),
-      cherryLeft: createCherryHalfGeometry("left"),
-      cherryRight: createCherryHalfGeometry("right"),
-      stem: createCherryStemGeometry(),
-      leaf: createCoffeeLeafGeometry(),
-    }),
-    [],
-  );
+  const botanicalGltf = useGLTF(BOTANICAL_GLB_URL);
+
+  const { geometries, fallbackDisposables } = useMemo(() => {
+    const disposables: THREE.BufferGeometry[] = [];
+    const pick = (nodeName: string, fallbackFn: () => THREE.BufferGeometry) => {
+      const fromBlender = extractBlenderGeometry(botanicalGltf.scene, nodeName);
+      if (fromBlender) return fromBlender;
+      const fb = fallbackFn();
+      disposables.push(fb);
+      return fb;
+    };
+    const cherryLeft = createCherryHalfGeometry("left");
+    const cherryRight = createCherryHalfGeometry("right");
+    disposables.push(cherryLeft, cherryRight);
+    return {
+      geometries: {
+        bean: pick("CoffeeBean_Sculpt", createCoffeeBeanGeometry),
+        cherryLeft,
+        cherryRight,
+        stem: pick("CherryStem_Pedicel", createCherryStemGeometry),
+        leaf: pick("CoffeeLeaf_Sculpt", createCoffeeLeafGeometry),
+      },
+      fallbackDisposables: disposables,
+    };
+  }, [botanicalGltf.scene]);
   const textures = useMemo(() => createOrganicTextures(), []);
 
   useEffect(() => {
     return () => {
-      geometries.bean.dispose();
-      geometries.cherryLeft.dispose();
-      geometries.cherryRight.dispose();
-      geometries.stem.dispose();
-      geometries.leaf.dispose();
+      for (const geo of fallbackDisposables) {
+        geo.dispose();
+      }
       disposeOrganicTextures(textures);
     };
-  }, [geometries, textures]);
+  }, [fallbackDisposables, textures]);
 
   useFrame((state, delta) => {
     const {
