@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef } from "react";
 import { useFrame } from "@react-three/fiber";
+import { useGLTF } from "@react-three/drei";
 import * as THREE from "three";
 import { easing } from "maath";
 import { getProcessById, PROCESSES } from "@/data/catalog";
@@ -10,6 +11,12 @@ import {
   createOrganicTextures,
   disposeOrganicTextures,
 } from "@/scene/geometry/coffeeAnatomy";
+import {
+  applySubtreeOpacity,
+  cloneBlenderSubtree,
+  disposeClonedSubtree,
+  VESSELS_GLB_URL,
+} from "@/scene/models/blenderAssets";
 import { useStageStore } from "@/store/stageStore";
 
 const CRYSTAL_COUNT = 22;
@@ -66,32 +73,26 @@ export function ThermalFieldModule() {
   const warmRingInnerMatRef = useRef<THREE.MeshStandardMaterial>(null);
   const warmRingOuterMatRef = useRef<THREE.MeshStandardMaterial>(null);
 
-  // Raised African Drying Bed + Solar Beams + Rising Moisture Vapor Wisps (Stages 4-5)
+  // Blender-Modeled Raised African Drying Bed + Solar Beams + Rising Moisture Vapor Wisps (Stages 4-5)
   const dryingBedGroupRef = useRef<THREE.Group>(null);
-  const dryingFrameMatRef = useRef<THREE.MeshStandardMaterial>(null);
-  const dryingTimberMat = useMemo(
-    () =>
-      new THREE.MeshStandardMaterial({
-        color: "#785733",
-        roughness: 0.86,
-        transparent: true,
-        opacity: 0,
-        depthWrite: false,
-      }),
-    [],
-  );
-  const dryingMeshMatRef = useRef<THREE.MeshStandardMaterial>(null);
+  const dryingBedOpacityRef = useRef(0);
   const sunBeamMatRef = useRef<THREE.MeshBasicMaterial>(null);
   const vaporWispsRef = useRef<THREE.InstancedMesh>(null);
   const vaporWispMatRef = useRef<THREE.MeshBasicMaterial>(null);
 
+  const vesselsGltf = useGLTF(VESSELS_GLB_URL);
   const textures = useMemo(() => createOrganicTextures(), []);
+  const dryingBedSubtree = useMemo(
+    () => cloneBlenderSubtree(vesselsGltf.scene, "Vessel_DryingBed", textures),
+    [vesselsGltf.scene, textures],
+  );
+
   useEffect(() => {
     return () => {
-      dryingTimberMat.dispose();
+      disposeClonedSubtree(dryingBedSubtree);
       disposeOrganicTextures(textures);
     };
-  }, [dryingTimberMat, textures]);
+  }, [dryingBedSubtree, textures]);
 
   const shimmerUniforms = useMemo(
     () => ({
@@ -227,16 +228,11 @@ export function ThermalFieldModule() {
         warmRingInnerMatRef.current.opacity > 0.01;
     }
 
-    // 3. Raised Bamboo/Mesh Drying Bed, Solar Rays & Rising Moisture Evaporation Wisps (Stages 4-5)
-    if (
-      dryingBedGroupRef.current &&
-      dryingFrameMatRef.current &&
-      dryingMeshMatRef.current
-    ) {
-      easing.damp(dryingFrameMatRef.current, "opacity", isOpenAirDrying ? 0.86 : 0, 0.18, dt);
-      easing.damp(dryingTimberMat, "opacity", isOpenAirDrying ? 0.78 : 0, 0.18, dt);
-      easing.damp(dryingMeshMatRef.current, "opacity", isOpenAirDrying ? 0.68 : 0, 0.18, dt);
-      const bedVisible = dryingFrameMatRef.current.opacity > 0.015;
+    // 3. Blender-Modeled Raised African Drying Bed, Solar Rays & Rising Moisture Evaporation Wisps (Stages 4-5)
+    if (dryingBedGroupRef.current) {
+      easing.damp(dryingBedOpacityRef, "current", isOpenAirDrying ? 1 : 0, 0.18, dt);
+      applySubtreeOpacity(dryingBedSubtree, dryingBedOpacityRef.current);
+      const bedVisible = dryingBedOpacityRef.current > 0.015;
       dryingBedGroupRef.current.visible = bedVisible;
 
       const isActiveSolarDry = isOpenAirDrying && activeStage.index === 4;
@@ -386,62 +382,9 @@ export function ThermalFieldModule() {
         </mesh>
       </group>
 
-      {/* Raised African Solar Drying Bed (Natural, Honey & Parchment Drying Stages 4-5) */}
+      {/* Blender-Modeled Raised African Solar Drying Bed + Handcrafted Turning Rake (Stages 4-5) */}
       <group ref={dryingBedGroupRef} position={[0, -1.16, 0]} visible={false}>
-        {/* Bamboo / Timber Rim Frame */}
-        <mesh rotation={[Math.PI / 2, 0, 0]}>
-          <torusGeometry args={[1.5, 0.048, 12, 48]} />
-          <meshStandardMaterial
-            ref={dryingFrameMatRef}
-            color="#8e6a41"
-            bumpMap={textures.woodBump}
-            bumpScale={0.02}
-            roughness={0.82}
-            metalness={0.04}
-            transparent
-            opacity={0}
-            depthWrite={false}
-          />
-        </mesh>
-        {/* Woven Shade-Mesh Drying Screen */}
-        <mesh rotation={[-Math.PI / 2, 0, 0]}>
-          <circleGeometry args={[1.47, 40]} />
-          <meshStandardMaterial
-            ref={dryingMeshMatRef}
-            color="#c4a678"
-            bumpMap={textures.wovenMeshBump}
-            bumpScale={0.032}
-            roughness={0.88}
-            transparent
-            opacity={0}
-            depthWrite={false}
-            side={THREE.DoubleSide}
-          />
-        </mesh>
-        {/* Cross-Support Timber Slats Underneath the Mesh */}
-        {[0, Math.PI / 2].map((rotY) => (
-          <mesh
-            key={rotY}
-            position={[0, -0.045, 0]}
-            rotation={[0, rotY, 0]}
-            material={dryingTimberMat}
-          >
-            <boxGeometry args={[2.86, 0.04, 0.06]} />
-          </mesh>
-        ))}
-        {/* 4 Angled Timber Table Legs */}
-        {[0, 1, 2, 3].map((idx) => {
-          const theta = (idx / 4) * Math.PI * 2 + Math.PI / 4;
-          return (
-            <mesh
-              key={`leg-${idx}`}
-              position={[Math.cos(theta) * 1.24, -0.44, Math.sin(theta) * 1.24]}
-              material={dryingTimberMat}
-            >
-              <cylinderGeometry args={[0.036, 0.028, 0.84, 8]} />
-            </mesh>
-          );
-        })}
+        {dryingBedSubtree && <primitive object={dryingBedSubtree.group} />}
         {/* Soft Angled Golden Volumetric Sunbeam Shaft */}
         <mesh position={[0.35, 1.85, 0.18]} rotation={[0.08, 0, -0.22]}>
           <cylinderGeometry args={[0.68, 1.48, 3.3, 24, 1, true]} />

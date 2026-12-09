@@ -1,8 +1,8 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { Suspense, useEffect, useMemo, useRef, useState } from "react";
 import { Canvas, useFrame } from "@react-three/fiber";
-import { OrbitControls } from "@react-three/drei";
+import { Environment, Lightformer, OrbitControls } from "@react-three/drei";
 import * as THREE from "three";
 import { easing } from "maath";
 import { getProcessById, PROCESSES } from "@/data/catalog";
@@ -13,6 +13,7 @@ import { GlobeScene } from "@/scene/GlobeScene";
 import { PerfMonitor } from "@/scene/PerfMonitor";
 import { ProcessScene } from "@/scene/ProcessScene";
 import { SpeciesSpecimenScene } from "@/scene/SpeciesSpecimenScene";
+import { preloadBlenderAssets } from "@/scene/models/blenderAssets";
 
 export function isWebGLAvailable(): boolean {
   if (typeof window === "undefined" || typeof document === "undefined") {
@@ -114,9 +115,63 @@ function SceneAtmosphere() {
     } else if (state.scene.background instanceof THREE.Color) {
       easing.dampC(state.scene.background, targetBg, 0.22, Math.min(delta, 0.05));
     }
+    const targetEnvIntensity = 0.95 - darkMix * 0.65;
+    state.scene.environmentIntensity = THREE.MathUtils.lerp(
+      state.scene.environmentIntensity ?? 0.95,
+      targetEnvIntensity,
+      Math.min(1, delta * 5),
+    );
   });
 
   return null;
+}
+
+/**
+ * Procedural Studio IBL Environment (zero external HDRI download, baked once on mount).
+ * Gives Blender PBR stainless steel, turned brass, forged iron, glossy cherry clearcoat,
+ * and waxy Arabica foliage museum-grade studio reflections at 60 FPS.
+ */
+function StudioEnvironmentIBL() {
+  return (
+    <Environment resolution={256} frames={1}>
+      {/* Warm Editorial Key Softbox */}
+      <Lightformer
+        form="rect"
+        intensity={2.2}
+        color="#fff7ea"
+        position={[3, 6, 4]}
+        scale={[8, 4, 1]}
+        target={[0, 0, 0]}
+      />
+      {/* Cool Botanical Rim Strip */}
+      <Lightformer
+        form="rect"
+        intensity={1.55}
+        color="#cce5dd"
+        position={[-6, 2.5, -2.5]}
+        scale={[2.5, 6, 1]}
+        target={[0, 0, 0]}
+      />
+      {/* Warm Amber Metallic Kicker */}
+      <Lightformer
+        form="ring"
+        intensity={1.2}
+        color="#f3d5a5"
+        position={[6, 1.2, -2]}
+        scale={3.5}
+        target={[0, 0, 0]}
+      />
+      {/* Warm Parchment Bounce Floor */}
+      <Lightformer
+        form="rect"
+        intensity={0.85}
+        color="#e8dcc8"
+        position={[0, -5, 0]}
+        rotation={[-Math.PI / 2, 0, 0]}
+        scale={[12, 12, 1]}
+      />
+    </Environment>
+  );
 }
 
 export function PersistentStageCanvas() {
@@ -139,6 +194,7 @@ export function PersistentStageCanvas() {
       setRenderTier("lite-2d");
       return;
     }
+    preloadBlenderAssets();
     setWebglReady(true);
   }, [renderTier, webglReady, setRenderTier]);
 
@@ -186,12 +242,17 @@ export function PersistentStageCanvas() {
         }}
       >
         <PerfMonitor />
+        <StudioEnvironmentIBL />
         <SceneAtmosphere />
         <CameraDirector />
         <SceneLighting />
-        <ProcessScene />
+        <Suspense fallback={null}>
+          <ProcessScene />
+        </Suspense>
         <GlobeScene />
-        <SpeciesSpecimenScene />
+        <Suspense fallback={null}>
+          <SpeciesSpecimenScene />
+        </Suspense>
         <OrbitControls
           enablePan={false}
           enableZoom

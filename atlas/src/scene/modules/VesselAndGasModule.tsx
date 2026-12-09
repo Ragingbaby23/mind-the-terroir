@@ -2,20 +2,25 @@
 
 import { useEffect, useMemo, useRef } from "react";
 import { useFrame } from "@react-three/fiber";
+import { useGLTF } from "@react-three/drei";
 import * as THREE from "three";
 import { easing } from "maath";
 import { getProcessById, PROCESSES } from "@/data/catalog";
 import { interpolateProcessStage } from "@/domain/stageInterpolation";
 import type { StageVisualConfig } from "@/domain/types";
 import {
-  createBarrelLatheGeometry,
   createOrganicTextures,
   disposeOrganicTextures,
 } from "@/scene/geometry/coffeeAnatomy";
+import {
+  applySubtreeOpacity,
+  cloneBlenderSubtree,
+  disposeClonedSubtree,
+  VESSELS_GLB_URL,
+} from "@/scene/models/blenderAssets";
 import { useStageStore } from "@/store/stageStore";
 
 const BUBBLE_COUNT = 56;
-const BOLT_COUNT = 12;
 const VENT_PLUME_COUNT = 14;
 
 interface GasStyle {
@@ -53,7 +58,6 @@ export function VesselAndGasModule() {
   const ventPlumeRef = useRef<THREE.InstancedMesh>(null);
   const ventPlumeMatRef = useRef<THREE.MeshBasicMaterial>(null);
   const spargeMatRef = useRef<THREE.MeshStandardMaterial>(null);
-  const boltsRef = useRef<THREE.InstancedMesh>(null);
   const gaugeNeedleRef = useRef<THREE.Group>(null);
   const darkScanRingRef = useRef<THREE.Mesh>(null);
   const darkScanMatRef = useRef<THREE.MeshBasicMaterial>(null);
@@ -66,30 +70,29 @@ export function VesselAndGasModule() {
     dark: 0,
   });
 
-  const barrelGeo = useMemo(() => createBarrelLatheGeometry(), []);
+  const vesselsGltf = useGLTF(VESSELS_GLB_URL);
   const textures = useMemo(() => createOrganicTextures(), []);
+
+  // Clone Blender-modeled industrial & artisanal coffee vessels with isolated PBR materials
+  const blenderVessels = useMemo(
+    () => ({
+      steel: cloneBlenderSubtree(vesselsGltf.scene, "Vessel_Bioreactor", textures),
+      barrel: cloneBlenderSubtree(vesselsGltf.scene, "Vessel_OakBarrel", textures),
+      concrete: cloneBlenderSubtree(vesselsGltf.scene, "Vessel_ConcreteTank", textures),
+      dark: cloneBlenderSubtree(vesselsGltf.scene, "Vessel_DarkRoom", textures),
+    }),
+    [vesselsGltf.scene, textures],
+  );
 
   useEffect(() => {
     return () => {
-      barrelGeo.dispose();
+      disposeClonedSubtree(blenderVessels.steel);
+      disposeClonedSubtree(blenderVessels.barrel);
+      disposeClonedSubtree(blenderVessels.concrete);
+      disposeClonedSubtree(blenderVessels.dark);
       disposeOrganicTextures(textures);
     };
-  }, [barrelGeo, textures]);
-
-  // Pre-position the 12 stainless flange bolts around the bioreactor lid
-  useEffect(() => {
-    if (!boltsRef.current) return;
-    const dummy = new THREE.Object3D();
-    for (let i = 0; i < BOLT_COUNT; i += 1) {
-      const theta = (i / BOLT_COUNT) * Math.PI * 2;
-      dummy.position.set(Math.cos(theta) * 1.54, 1.15, Math.sin(theta) * 1.54);
-      dummy.rotation.set(0, -theta, 0);
-      dummy.scale.setScalar(1);
-      dummy.updateMatrix();
-      boltsRef.current.setMatrixAt(i, dummy.matrix);
-    }
-    boltsRef.current.instanceMatrix.needsUpdate = true;
-  }, []);
+  }, [blenderVessels, textures]);
 
   const bubbleSeeds = useMemo<BubbleSeed[]>(() => {
     const seeds: BubbleSeed[] = [];
@@ -130,6 +133,11 @@ export function VesselAndGasModule() {
     applyGroupPresence(barrelGroupRef.current, vesselOpacities.current.barrel);
     applyGroupPresence(concreteGroupRef.current, vesselOpacities.current.concrete);
     applyGroupPresence(darkChamberGroupRef.current, vesselOpacities.current.dark);
+
+    applySubtreeOpacity(blenderVessels.steel, vesselOpacities.current.steel);
+    applySubtreeOpacity(blenderVessels.barrel, vesselOpacities.current.barrel);
+    applySubtreeOpacity(blenderVessels.concrete, vesselOpacities.current.concrete);
+    applySubtreeOpacity(blenderVessels.dark, vesselOpacities.current.dark);
 
     // Rising CO2 / N2 / Anoxic gas bubbles & bottom diffuser sparge ring
     const gasStyle = isProcess
@@ -241,107 +249,20 @@ export function VesselAndGasModule() {
 
   return (
     <group>
-      {/* 1. Sealed Stainless Steel Bioreactor (Carbonic Maceration, Anaerobic, Anoxic, Thermal Shock) */}
+      {/* 1. Blender-Modeled Sealed Stainless Steel Bioreactor + Live Pressure Needle & CO2 Plume */}
       <group ref={steelGroupRef} visible={false}>
-        <mesh>
-          <cylinderGeometry args={[1.5, 1.5, 2.3, 44, 1, true]} />
-          <meshStandardMaterial
-            color="#b9c8d2"
-            bumpMap={textures.steelBump}
-            bumpScale={0.012}
-            roughness={0.26}
-            metalness={0.82}
-            transparent
-            opacity={0.22}
-            depthWrite={false}
-            side={THREE.DoubleSide}
-          />
-        </mesh>
-        {/* Conical stainless bioreactor dome */}
-        <mesh position={[0, 1.33, 0]}>
-          <cylinderGeometry args={[0.38, 1.5, 0.36, 44, 1, true]} />
-          <meshStandardMaterial
-            color="#cad6de"
-            roughness={0.24}
-            metalness={0.85}
-            transparent
-            opacity={0.34}
-            depthWrite={false}
-            side={THREE.DoubleSide}
-          />
-        </mesh>
-        {/* Clamped top & bottom flange rings + cooling jacket bands */}
-        {[1.15, 0.42, -0.42, -1.15].map((y, idx) => (
-          <mesh key={y} position={[0, y, 0]} rotation={[Math.PI / 2, 0, 0]}>
-            <torusGeometry args={[1.52, idx === 0 || idx === 3 ? 0.036 : 0.018, 10, 48]} />
-            <meshStandardMaterial
-              color="#dce6ed"
-              roughness={0.22}
-              metalness={0.88}
-              transparent
-              opacity={0.76}
-              depthWrite={false}
-            />
+        {blenderVessels.steel && <primitive object={blenderVessels.steel.group} />}
+        {/* Live Animated Pressure Gauge Needle aligned onto the Blender Gauge Dial Face */}
+        <group ref={gaugeNeedleRef} position={[0.456, 1.6, 0]}>
+          <mesh position={[0, 0.036, 0]}>
+            <boxGeometry args={[0.008, 0.075, 0.012]} />
+            <meshStandardMaterial color="#9e2a2b" roughness={0.3} metalness={0.2} />
           </mesh>
-        ))}
-        {/* 12 Instanced Flange Bolts */}
-        <instancedMesh ref={boltsRef} args={[undefined, undefined, BOLT_COUNT]}>
-          <cylinderGeometry args={[0.024, 0.024, 0.08, 6]} />
-          <meshStandardMaterial color="#e6eef4" roughness={0.25} metalness={0.9} />
-        </instancedMesh>
-        {/* One-way CO2 Airlock & Pressure Relief Valve on Dome */}
-        <group position={[0, 1.56, 0]}>
-          <mesh>
-            <cylinderGeometry args={[0.07, 0.09, 0.16, 16]} />
-            <meshStandardMaterial color="#d4e0e8" roughness={0.2} metalness={0.9} />
-          </mesh>
-          <mesh position={[0.24, 0.04, 0]} rotation={[0, 0, Math.PI / 2]}>
-            <cylinderGeometry args={[0.02, 0.02, 0.32, 10]} />
-            <meshStandardMaterial color="#c4d3dd" roughness={0.24} metalness={0.88} />
-          </mesh>
-          {/* Pressure Gauge Bezel, Face & Live Animated Needle */}
-          <group position={[0.42, 0.04, 0]}>
-            <mesh rotation={[0, Math.PI / 2, 0]}>
-              <cylinderGeometry args={[0.125, 0.125, 0.048, 24]} />
-              <meshStandardMaterial color="#3c464f" roughness={0.3} metalness={0.86} />
-            </mesh>
-            <mesh position={[0.026, 0, 0]} rotation={[0, Math.PI / 2, 0]}>
-              <circleGeometry args={[0.105, 24]} />
-              <meshStandardMaterial color="#f5f1e7" roughness={0.4} metalness={0.08} />
-            </mesh>
-            <group ref={gaugeNeedleRef} position={[0.032, 0, 0]}>
-              <mesh position={[0, 0.036, 0]}>
-                <boxGeometry args={[0.008, 0.075, 0.012]} />
-                <meshStandardMaterial color="#9e2a2b" roughness={0.3} metalness={0.2} />
-              </mesh>
-              <mesh rotation={[0, Math.PI / 2, 0]}>
-                <cylinderGeometry args={[0.016, 0.016, 0.014, 12]} />
-                <meshStandardMaterial color="#2a2f35" roughness={0.35} metalness={0.8} />
-              </mesh>
-            </group>
-          </group>
-          {/* Brass Airlock Valve Handwheel */}
-          <mesh position={[-0.22, 0.04, 0]} rotation={[0, 0, Math.PI / 2]}>
-            <cylinderGeometry args={[0.018, 0.018, 0.24, 10]} />
-            <meshStandardMaterial color="#b48a46" roughness={0.32} metalness={0.82} />
-          </mesh>
-          <mesh position={[-0.34, 0.04, 0]} rotation={[0, Math.PI / 2, 0]}>
-            <torusGeometry args={[0.085, 0.014, 8, 20]} />
-            <meshStandardMaterial color="#c4984e" roughness={0.3} metalness={0.85} />
+          <mesh rotation={[0, Math.PI / 2, 0]}>
+            <cylinderGeometry args={[0.016, 0.016, 0.014, 12]} />
+            <meshStandardMaterial color="#2a2f35" roughness={0.35} metalness={0.8} />
           </mesh>
         </group>
-        {/* Front Circular Sight-Glass Port Frame */}
-        <mesh position={[0, 0.05, 1.505]}>
-          <torusGeometry args={[0.28, 0.024, 10, 28]} />
-          <meshStandardMaterial
-            color="#d8e3eb"
-            roughness={0.22}
-            metalness={0.9}
-            transparent
-            opacity={0.74}
-            depthWrite={false}
-          />
-        </mesh>
         {/* Airlock Micro-Venting CO2/N2 Plume */}
         <instancedMesh
           ref={ventPlumeRef}
@@ -359,132 +280,19 @@ export function VesselAndGasModule() {
         </instancedMesh>
       </group>
 
-      {/* 2. Curved Oak Aging Barrel (Barrel-Aged Whiskey / Rum Processes) */}
+      {/* 2. Blender-Modeled Artisanal 24-Stave Oak Aging Barrel + Riveted Forged-Iron Hoops */}
       <group ref={barrelGroupRef} visible={false}>
-        <mesh geometry={barrelGeo}>
-          <meshStandardMaterial
-            color="#8a5a36"
-            bumpMap={textures.woodBump}
-            bumpScale={0.035}
-            roughness={0.78}
-            metalness={0.06}
-            transparent
-            opacity={0.28}
-            depthWrite={false}
-            side={THREE.DoubleSide}
-          />
-        </mesh>
-        {/* Recessed Oak Bung Plug at Bilge */}
-        <mesh position={[0, 0, 1.62]} rotation={[Math.PI / 2, 0, 0]}>
-          <cylinderGeometry args={[0.085, 0.072, 0.09, 16]} />
-          <meshStandardMaterial color="#684024" roughness={0.82} metalness={0.04} />
-        </mesh>
-        {/* 4 Forged-Iron Barrel Hoops following barrel bulge */}
-        {[
-          { y: 1.02, r: 1.43 },
-          { y: 0.44, r: 1.58 },
-          { y: -0.44, r: 1.58 },
-          { y: -1.02, r: 1.43 },
-        ].map((hoop) => (
-          <mesh key={hoop.y} position={[0, hoop.y, 0]} rotation={[Math.PI / 2, 0, 0]}>
-            <torusGeometry args={[hoop.r, 0.032, 10, 44]} />
-            <meshStandardMaterial
-              color="#3a332d"
-              roughness={0.55}
-              metalness={0.72}
-              transparent
-              opacity={0.82}
-              depthWrite={false}
-            />
-          </mesh>
-        ))}
+        {blenderVessels.barrel && <primitive object={blenderVessels.barrel.group} />}
       </group>
 
-      {/* 3. Octagonal Tiled Concrete Fermentation Basin (Washed, Kenyan Double-Washed, Wet-Hulled) */}
+      {/* 3. Blender-Modeled Octagonal Tiled Concrete Fermentation Tank + Cast-Bronze Sluice Valve */}
       <group ref={concreteGroupRef} visible={false}>
-        <mesh>
-          <cylinderGeometry args={[1.56, 1.56, 2.15, 8, 1, true]} />
-          <meshStandardMaterial
-            color="#b4aca0"
-            roughness={0.88}
-            metalness={0.04}
-            transparent
-            opacity={0.2}
-            depthWrite={false}
-            side={THREE.DoubleSide}
-          />
-        </mesh>
-        <mesh position={[0, 1.08, 0]} rotation={[Math.PI / 2, 0, 0]}>
-          <torusGeometry args={[1.56, 0.045, 6, 8]} />
-          <meshStandardMaterial
-            color="#cfc8bc"
-            roughness={0.82}
-            metalness={0.05}
-            transparent
-            opacity={0.68}
-            depthWrite={false}
-          />
-        </mesh>
-        <mesh position={[0, -1.08, 0]} rotation={[Math.PI / 2, 0, 0]}>
-          <torusGeometry args={[1.56, 0.045, 6, 8]} />
-          <meshStandardMaterial
-            color="#a9a194"
-            roughness={0.85}
-            metalness={0.05}
-            transparent
-            opacity={0.64}
-            depthWrite={false}
-          />
-        </mesh>
+        {blenderVessels.concrete && <primitive object={blenderVessels.concrete.group} />}
       </group>
 
-      {/* 4. Dark Room / UV-Zero Anoxic Chamber (Dark Room Fermentation) */}
+      {/* 4. Blender-Modeled Dark Room UV-Zero Anoxic Telemetry Chamber + Live Optical Scan Ring */}
       <group ref={darkChamberGroupRef} visible={false}>
-        <mesh>
-          <cylinderGeometry args={[1.6, 1.6, 2.38, 36, 1, true]} />
-          <meshStandardMaterial
-            color="#242636"
-            roughness={0.6}
-            metalness={0.32}
-            transparent
-            opacity={0.22}
-            depthWrite={false}
-            side={THREE.DoubleSide}
-          />
-        </mesh>
-        {/* 4 Vertical Light-Baffle Telemetry Pillars */}
-        {[0, 1, 2, 3].map((idx) => {
-          const theta = (idx / 4) * Math.PI * 2 + Math.PI / 4;
-          return (
-            <mesh
-              key={idx}
-              position={[Math.cos(theta) * 1.61, 0, Math.sin(theta) * 1.61]}
-            >
-              <boxGeometry args={[0.055, 2.4, 0.055]} />
-              <meshStandardMaterial
-                color="#4d7a69"
-                roughness={0.42}
-                metalness={0.45}
-                transparent
-                opacity={0.65}
-                depthWrite={false}
-              />
-            </mesh>
-          );
-        })}
-        {[1.18, -1.18].map((y) => (
-          <mesh key={y} position={[0, y, 0]} rotation={[Math.PI / 2, 0, 0]}>
-            <torusGeometry args={[1.6, 0.028, 10, 48]} />
-            <meshStandardMaterial
-              color="#79b09a"
-              roughness={0.35}
-              metalness={0.4}
-              transparent
-              opacity={0.62}
-              depthWrite={false}
-            />
-          </mesh>
-        ))}
+        {blenderVessels.dark && <primitive object={blenderVessels.dark.group} />}
         {/* Live Sweeping UV-Zero Telemetry Scan Ring */}
         <mesh ref={darkScanRingRef} rotation={[Math.PI / 2, 0, 0]} visible={false}>
           <torusGeometry args={[1.57, 0.012, 8, 48]} />

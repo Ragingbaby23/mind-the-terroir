@@ -267,6 +267,76 @@
       }
     },
     {
+      "id": "happyana-2021",
+      "sourceType": "peer-reviewed-journal",
+      "authors": "Happyana, N., Pratiwi, A., & Hakim, E. H.",
+      "year": 2021,
+      "title": "Metabolite Profiles of the Green Beans of Indonesian Arabica Coffee Varieties",
+      "journal": "International Journal of Food Science, 2021, 5782578",
+      "doi": "10.1155/2021/5782578",
+      "url": "https://doi.org/10.1155/2021/5782578",
+      "keyFinding": {
+        "en": "1H-NMR metabolomics and multivariate cluster analysis of Indonesian Arabica varieties grown under identical conditions showed Sigarar Utang is discriminated by high quinic acid and sucrose, Ateng by trigonelline, 5-CQA, sucrose, and acetic acid, and confirmed a close lineage relationship between Ateng and Sigarar Utang.",
+        "id": "Metabolomika 1H-NMR dan analisis klaster multivariat varietas Arabika Indonesia pada lingkungan identik membuktikan Sigarar Utang berciri asam kuinat dan sukrosa tinggi, Ateng berciri trigonelin, 5-CQA, sukrosa, serta asam asetat, sekaligus mengonfirmasi kedekatan garis keturunan Ateng dan Sigarar Utang."
+      }
+    },
+    {
+      "id": "andini-2025",
+      "sourceType": "peer-reviewed-journal",
+      "authors": "Andini, R., Zaelani, A., Sulaiman, M. I., Sembiring, E. R., Jaya, R., Gusain, M., Bhanot, D., Morghade, R. S., Gaafar, A.-R. Z., Azis, A., & Widayat, H. P.",
+      "year": 2025,
+      "title": "Genetic diversity of cultivated Gayo Arabica Coffee (Coffea arabica L.) based on morphological and microsatellite markers",
+      "journal": "BMC Plant Biology, 25",
+      "doi": "10.1186/s12870-025-06768-4",
+      "url": "https://doi.org/10.1186/s12870-025-06768-4",
+      "keyFinding": {
+        "en": "Combined morphological and SSR microsatellite profiling across Aceh's Gayo Highlands to quantify genetic diversity and population structure among local cultivated Arabica varieties, including Catimor-introgressed Ateng Super (Gayo 3), Timtim (Gayo 1), and Borbor (Gayo 2).",
+        "id": "Menggabungkan karakterisasi morfologis dan marka mikrosatelit SSR di Dataran Tinggi Gayo Aceh untuk memetakan keragaman genetik dan struktur populasi kultivar lokal seperti Ateng Super (Gayo 3) turunan Catimor, Timtim (Gayo 1), dan Borbor (Gayo 2)."
+      }
+    },
+    {
+      "id": "hulupi-2013",
+      "sourceType": "peer-reviewed-journal",
+      "authors": "Hulupi, R., Nugroho, D., & Yusianto",
+      "year": 2013,
+      "title": "Performance of Some Arabica Coffee Local Varieties from Gayo Highland",
+      "journal": "Pelita Perkebunan (a Coffee and Cocoa Research Journal), 29(2), 69–81",
+      "doi": "10.22302/iccri.jur.pelitaperkebunan.v29i2.55",
+      "url": "https://doi.org/10.22302/iccri.jur.pelitaperkebunan.v29i2.55",
+      "keyFinding": {
+        "en": "ICCRI field evaluation of Gayo Highland local Arabica cultivars including Ateng Super, Timtim, and Borbor—documenting Ateng Super's compact stature, early high productivity, yield stability parameters, and highland sensory profile.",
+        "id": "Evaluasi lapangan Puslitkoka (ICCRI) terhadap varietas lokal Arabika Dataran Tinggi Gayo termasuk Ateng Super, Timtim, dan Borbor—mendokumentasikan perawakan kompak Ateng Super, produktivitas awal tinggi, stabilitas hasil, dan mutu seduhan dataran tinggi."
+      }
+    },
+    {
+      "id": "cahyono-2024",
+      "sourceType": "peer-reviewed-journal",
+      "authors": "Cahyono, A. A., Ardie, S. W., Rubiyo, & Sudarsono",
+      "year": 2024,
+      "title": "Genetic Diversity of Yellow and Red Berries Arabica Coffee Populations Grown in a Mix Populations in Garut, West Java, Indonesia, Based on SSR Markers",
+      "journal": "Journal of Tropical Crop Science, 11(3), 207–216",
+      "doi": "10.29244/jtcs.11.03.207-216",
+      "url": "https://doi.org/10.29244/jtcs.11.03.207-216",
+      "keyFinding": {
+        "en": "SSR molecular marker genotyping of mixed West Java Indonesian Arabica populations—including the red-berried Sigarar Utang cultivar—quantifying intra-population allelic diversity across smallholder highland plots.",
+        "id": "Genotiping marka molekuler SSR pada populasi campuran kopi Arabika di Garut, Jawa Barat—termasuk kultivar Sigarar Utang berbuah merah—yang mengukur keragaman alel intra-populasi di kebun rakyat dataran tinggi."
+      }
+    },
+    {
+      "id": "masumbuko-2006",
+      "sourceType": "peer-reviewed-journal",
+      "authors": "Masumbuko, L. I., & Bryngelsson, T.",
+      "year": 2006,
+      "title": "Inter simple sequence repeat (ISSR) analysis of diploid coffee species and cultivated Coffea arabica L. from Tanzania",
+      "journal": "Genetic Resources and Crop Evolution, 53(2), 357–366",
+      "doi": "10.1007/s10722-004-0577-x",
+      "url": "https://doi.org/10.1007/s10722-004-0577-x",
+      "keyFinding": {
+        "en": "ISSR molecular profiling of Tanzanian C. arabica provenances including Arusha and Kilimanjaro confirmed tight geographic sub-clustering and a narrow genetic base within the heritage East African Bourbon–Typica complex.",
+        "id": "Profil molekuler ISSR terhadap provenans C. arabica Tanzania termasuk Arusha dan Kilimanjaro mengonfirmasi pengelompokan geografis ketat dan basis genetik sempit dalam kompleks warisan Bourbon–Typica Afrika Timur."
+      }
+    },
+    {
       "id": "feran-2024",
       "sourceType": "dna-field-monograph",
       "authors": "Feran, C.",
@@ -1652,6 +1722,87 @@
       "droughtTolerance": "very-high",
       "relatedTerroirIds": ["id-jambi-kerinci", "id-java-highlands"],
       "citationIds": ["davis-2026", "davis-2025", "davis-2022"]
+    },
+    {
+      "id": "sigarar-utang",
+      "speciesId": "coffea-arabica",
+      "parentId": "timor-hybrid",
+      "kind": "cultivar",
+      "name": {
+        "en": "Sigarar Utang (Sumatra)",
+        "id": "Sigarar Utang (Sumatra)"
+      },
+      "scientificLabel": "Catimor / Timor × Typica · 2005",
+      "originRegion": {
+        "en": "Paranginan & Lintong, North Tapanuli (North Sumatra) → Sumatra & West Java (Indonesia)",
+        "id": "Paranginan & Lintong, Tapanuli Utara (Sumatra Utara) → Sumatra & Jawa Barat (Indonesia)"
+      },
+      "notableTraits": {
+        "en": "Indonesian National Superior Variety (SK Mentan 2005) whose Batak name means 'the debt payer' for its precocious, nearly year-round fruiting. Compact semi-dwarf tree with sweet herbal spice, bright citrus-stone fruit acidity, and lush syrupy body.",
+        "id": "Varietas Unggul Nasional Indonesia (SK Mentan 2005) yang dalam bahasa Batak berarti 'pembayar utang' karena cepat berbuah dan panen hampir sepanjang tahun. Pohon semi-kerdil kompak dengan rasa rempah herbal manis, keasaman sitrus-buah batu cerah, dan body sirup."
+      },
+      "labGeneticNote": {
+        "en": "Derived from a natural farmer-selected cross in North Sumatra within the Catimor (Caturra × Híbrido de Timor) introgression pool (widely linked to Catimor × local Typica/Blawan Pasumah). Happyana et al. (2021, Int. J. Food Sci.) showed 1H-NMR green-bean metabolomics cluster Sigarar Utang closely with Ateng while discriminating it via elevated quinic acid and sucrose; SSR diversity in West Java mixed plots was mapped by Cahyono et al. (2024, JTCS).",
+        "id": "Berasal dari persilangan alami seleksi petani di Sumatra Utara dalam kolam introgresi Catimor (Caturra × Híbrido de Timor, banyak dikaitkan dengan Catimor × Typica lokal/Blawan Pasumah). Happyana et al. (2021, Int. J. Food Sci.) membuktikan metabolomika 1H-NMR mengelompokkan Sigarar Utang erat dengan Ateng dengan ciri asam kuinat dan sukrosa tinggi; keragaman SSR di kebun campuran Jawa Barat dipetakan oleh Cahyono et al. (2024, JTCS)."
+      },
+      "rustResistance": "high",
+      "droughtTolerance": "moderate",
+      "relatedTerroirIds": ["id-aceh-gayo", "id-jambi-kerinci", "id-java-highlands"],
+      "citationIds": ["happyana-2021", "cahyono-2024", "salojarvi-2024"]
+    },
+    {
+      "id": "ateng-super",
+      "speciesId": "coffea-arabica",
+      "parentId": "timor-hybrid",
+      "kind": "cultivar",
+      "name": {
+        "en": "Ateng Super (Gayo 3)",
+        "id": "Ateng Super (Gayo 3)"
+      },
+      "scientificLabel": "Gayo Catimor Pool · SK 2022",
+      "originRegion": {
+        "en": "Gayo Highlands — Aceh Tengah & Bener Meriah (Aceh, Indonesia)",
+        "id": "Dataran Tinggi Gayo — Aceh Tengah & Bener Meriah (Aceh, Indonesia)"
+      },
+      "notableTraits": {
+        "en": "Iconic smallholder cultivar of Aceh Gayo officially released as Gayo 3 (SK Mentan 122/Kpts/KB.020/12/2022). Selected from open-pollinated single mother trees in the Catimor / Ateng Jaluk dwarf pool—delivering rapid early harvests, high altitude adaptability, and sweet cedar-spice, cocoa, and ripe tropical fruit clarity.",
+        "id": "Kultivar rakyat ikonik Aceh Gayo yang resmi dilepas sebagai Varietas Unggul Nasional Gayo 3 (SK Mentan 122/Kpts/KB.020/12/2022). Diseleksi dari pohon induk tunggal penyerbukan bebas kelompok kerdil Catimor / Ateng Jaluk—unggul dalam panen dini, adaptasi dataran tinggi, serta rasa rempah cedar manis, kakao, dan buah tropis matang."
+      },
+      "labGeneticNote": {
+        "en": "Carries Híbrido de Timor rust-resistance introgression via the Catimor (Ateng) dwarf lineage. Hulupi et al. (2013, Pelita Perkebunan / ICCRI) evaluated its agronomic yield stability and cup quality in Gayo; Happyana et al. (2021) identified higher trigonelline, 5-CQA, sucrose, and acetic acid markers; Andini et al. (2025, BMC Plant Biology) profiled Gayo Arabica genetic structure using morphological and SSR microsatellite markers.",
+        "id": "Membawa introgresi ketahanan karat daun Híbrido de Timor melalui garis kerdil Catimor (Ateng). Hulupi et al. (2013, Pelita Perkebunan / ICCRI) menguji keragaan agronomi, stabilitas hasil, dan mutu cangkirnya di Gayo; Happyana et al. (2021) memetakan marka trigonelin, 5-CQA, sukrosa, dan asam asetat tinggi; Andini et al. (2025, BMC Plant Biology) memetakan keragaman genetik Arabika Gayo dengan morfologi dan mikrosatelit SSR."
+      },
+      "rustResistance": "high",
+      "droughtTolerance": "moderate",
+      "relatedTerroirIds": ["id-aceh-gayo", "id-jambi-kerinci"],
+      "citationIds": ["andini-2025", "hulupi-2013", "happyana-2021", "salojarvi-2024"]
+    },
+    {
+      "id": "arusha",
+      "speciesId": "coffea-arabica",
+      "parentId": "bourbon-lineage",
+      "kind": "cultivar",
+      "name": {
+        "en": "Arusha (Tanzania · PNG)",
+        "id": "Arusha (Tanzania · PNG)"
+      },
+      "scientificLabel": "Bourbon–Typica · Mt. Meru/PNG",
+      "originRegion": {
+        "en": "Mt. Meru & Arusha (Tanzania) → Papua New Guinea Highlands & Eastern Indonesia (Papua/Nusantara)",
+        "id": "Gn. Meru & Arusha (Tanzania) → Dataran Tinggi Papua Nugini & Indonesia Timur (Papua/Nusantara)"
+      },
+      "notableTraits": {
+        "en": "Heritage Bourbon–Typica cultivar originally named after Arusha/Mount Meru (Tanzania) and widely naturalized across Papua New Guinea and neighboring Papuan/Indonesian highland farms. Shows Bourbon-like round cherries with Typica-like elongated dark/bronze-tipped foliage, yielding clean bright citrus, red plum, and floral-honey sweetness.",
+        "id": "Kultivar warisan kelompok Bourbon–Typica yang aslinya berasal dari Arusha/Gunung Meru (Tanzania) lalu berkembang luas di dataran tinggi Papua Nugini serta dibudidayakan di pegunungan Papua/Nusantara. Memadukan buah ceri bulat ala Bourbon dengan daun gelap lonjong berpucuk perunggu ala Typica, menghasilkan sitrus cerah bersih, plum merah, dan manis madu floral."
+      },
+      "labGeneticNote": {
+        "en": "Historically attributed either to a Tanzanian French Mission (Bourbon) selection or a Typica-like mutation within the narrow Bourbon–Typica complex. Masumbuko & Bryngelsson (2006, Genetic Resources and Crop Evolution) used ISSR markers across Tanzanian C. arabica provenances and confirmed tight Arusha–Kilimanjaro geographic clustering within a narrow genetic base; introduced mid-20th century into PNG (Wahgi/Aiyura) and adopted across Melanesian/Indonesian highland specialty plots.",
+        "id": "Secara historis dikaitkan dengan seleksi French Mission (Bourbon) Tanzania maupun mutasi bertipe Typica di dalam kompleks sempit Bourbon–Typica. Masumbuko & Bryngelsson (2006, Genetic Resources and Crop Evolution) memakai marka ISSR pada provenans C. arabica Tanzania dan mengonfirmasi klaster geografis ketat Arusha–Kilimanjaro dengan basis genetik sempit; masuk pada pertengahan abad ke-20 ke PNG (Wahgi/Aiyura) dan ditanam di kebun spesialti pegunungan Melanesia/Indonesia."
+      },
+      "rustResistance": "low",
+      "droughtTolerance": "moderate",
+      "relatedTerroirIds": ["tz-kilimanjaro-mbeya", "pg-wahgi-eastern-highlands", "id-java-highlands"],
+      "citationIds": ["masumbuko-2006", "anthony-2002", "scalabrin-2020"]
     }
   ]
 }
