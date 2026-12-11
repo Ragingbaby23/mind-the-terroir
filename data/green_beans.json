@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-10T15:06:39",
+  "updated_at": "2026-12-11T16:08:34",
   "note": "Green beans: beans mentah, untuk roaster. Shrub/C2C per lb USD; Ecofarm per pack CNY",
   "sources": [
    "sweetmarias.com (Coffee Shrub)",
@@ -4769,12 +4769,12 @@
    "url_verified": false
   },
   {
-   "lot": "Alex Perez, Caturra Washed",
+   "lot": "Alex Perez, Caturra Washed &#8211; PBO260526",
    "roaster": "Crop to Cup",
    "origin": null,
    "process": "Washed",
    "tasting_notes": [],
-   "price_per_lb": 7.43,
+   "price_per_lb": 7.73,
    "currency": "USD",
    "url": "https://www.croptocup.com/product/alex-perez-caturra-washed/",
    "sku": "INV05588",
@@ -5804,21 +5804,6 @@
    "url_verified": false
   },
   {
-   "lot": "2026空运埃塞西达摩 科拉莫法塞尔甄选批次74110&74158日晒G1",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Ethiopia",
-   "process": "74158 · Natural",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥198 / pack",
-   "price_cny": 198.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/ZmMweVRTSVZUTSsrWk0zd05iMW9GQT09.htm",
-   "url_verified": false
-  },
-  {
    "lot": "2026空运巴拿马 达拉曼卡庄园 红宝石 瑰夏水洗SHB",
    "roaster": "Ecofarm 意可坊",
    "origin": "Panama",
@@ -5831,6 +5816,21 @@
    "price_cny": 740.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/UERQc2RTR0I2Z2w0TzAva25WOUF6QT09.htm",
+   "url_verified": false
+  },
+  {
+   "lot": "2026肯尼亚 多多莫 SL28&鲁伊鲁 11&巴蒂安 水洗AB",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Kenya",
+   "process": "SL28 · Washed",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥125 / pack",
+   "price_cny": 125.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/NElBbmVXbnExVDh5T011eTJzZmFVQT09.htm",
    "url_verified": false
   },
   {
@@ -5894,7 +5894,7 @@
    "url_verified": false
   },
   {
-   "lot": "2026空运 埃塞俄比亚 西达摩 埃托 伯纳 74158 蜜处理 G1",
+   "lot": "2026空运 埃塞俄比亚 西达摩 埃托 伯\u0000纳 74158 蜜处理 G1",
    "roaster": "Ecofarm 意可坊",
    "origin": "Ethiopia",
    "process": "74158 · Honey",
@@ -5906,6 +5906,21 @@
    "price_cny": 250.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/RXBkVU5tMnFpL0dVWjk3dGNjUGZYQT09.htm",
+   "url_verified": false
+  },
+  {
+   "lot": "2026 肯尼亚 小红莓 水洗 AB FAQ",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Kenya",
+   "process": "Washed",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥82 / pack",
+   "price_cny": 82.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/S3ozYjE4dHVndkNZYTBEbTZmZ2xmdz09.htm",
    "url_verified": false
   },
   {
@@ -6104,7 +6119,7 @@
    "url_verified": false
   },
   {
-   "lot": "2026哥斯达黎加 唐梅奥庄园 雪松地块 瑰夏 \u0000日晒 SHB",
+   "lot": "2026哥斯达黎加 唐梅奥庄园 雪松地块 瑰夏 日晒 SHB",
    "roaster": "Ecofarm 意可坊",
    "origin": "Costa Rica",
    "process": "Geisha · Natural",
@@ -6191,6 +6206,21 @@
    "price_cny": 1040.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/ZG4rU21IakFXNEdXSDB4bmZMSXc3dz09.htm",
+   "url_verified": false
+  },
+  {
+   "lot": "2026 洪都拉斯 甜橙庄园 红卡杜艾 日晒 SHG",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Honduras",
+   "process": "Catuai · Natural",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥130 / pack",
+   "price_cny": 130.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/Rml6bnEvNWN6c1lxYXF5WG4wY0hxQT09.htm",
    "url_verified": false
   },
   {
@@ -6299,21 +6329,6 @@
    "url_verified": false
   },
   {
-   "lot": "2026 巴拿马 哈特曼庄园 卡杜拉 日晒 SHB",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Panama",
-   "process": "Caturra · Natural",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥140 / pack",
-   "price_cny": 140.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/RnFxYlJkbUF5a3lxUVBabCtWRXNJUT09.htm",
-   "url_verified": false
-  },
-  {
    "lot": "2026空运哥斯达黎加圣马丁庄园M-1056 瑰夏 双重水洗 SHB",
    "roaster": "Ecofarm 意可坊",
    "origin": "Costa Rica",
@@ -6329,7 +6344,7 @@
    "url_verified": false
   },
   {
-   "lot": "2026 巴拿马 哈特曼庄园 卡杜拉 水洗 SHB",
+   "lot": "2026 巴拿马 哈特\u0000\u0000曼庄园 卡杜拉 水洗 SHB",
    "roaster": "Ecofarm 意可坊",
    "origin": "Panama",
    "process": "Caturra · Washed",
