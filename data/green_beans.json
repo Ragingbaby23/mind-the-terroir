@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-11T16:08:34",
+  "updated_at": "2026-12-12T15:25:23",
   "note": "Green beans: beans mentah, untuk roaster. Shrub/C2C per lb USD; Ecofarm per pack CNY",
   "sources": [
    "sweetmarias.com (Coffee Shrub)",
@@ -388,13 +388,31 @@
     "Salted Caramel",
     "Black Tea",
     "Citrus Rind",
-    "Berry Compote"
+    "Dark Chocolate"
    ],
    "score": 86.5,
    "arrival": "Dec 2024",
    "price_per_lb": 9.35,
    "currency": "USD",
    "url": "https://www.sweetmarias.com/products/colombia-buesaco-rio-juanambu-8599",
+   "url_verified": false
+  },
+  {
+   "lot": "Colombia Buesaco Veredas Vecinas",
+   "roaster": "Coffee Shrub",
+   "origin": "Colombia",
+   "process": "Wet Process (Washed)",
+   "tasting_notes": [
+    "Dark Chocolate",
+    "Almond",
+    "Toasted Coconut",
+    "Berry Compote"
+   ],
+   "score": 86.7,
+   "arrival": "Dec 2026",
+   "price_per_lb": 8.65,
+   "currency": "USD",
+   "url": "https://www.sweetmarias.com/products/colombia-buesaco-veredas-vecinas-8939",
    "url_verified": false
   },
   {
@@ -689,8 +707,7 @@
    "tasting_notes": [
     "Caramel",
     "Clove Spices",
-    "Baking Cocoa",
-    "Unsulfured Apricot"
+    "Baking Cocoa"
    ],
    "score": 87.5,
    "arrival": "Jul 2025",
@@ -707,13 +724,32 @@
    "tasting_notes": [
     "Unsulfured Apricot",
     "Pungent Bittersweetness",
-    "Winey Accents"
+    "Winey Accents",
+    "Caramel"
    ],
    "score": 87.5,
    "arrival": "Jul 2026",
    "price_per_lb": 9.45,
    "currency": "USD",
    "url": "https://www.sweetmarias.com/products/costa-rica-honey-process-hacienda-sonora-8741",
+   "url_verified": false
+  },
+  {
+   "lot": "Costa Rica Lourdes Sumava",
+   "roaster": "Coffee Shrub",
+   "origin": "Costa Rica",
+   "process": "Machine Washed",
+   "tasting_notes": [
+    "Caramel",
+    "Ginger Snaps",
+    "Cocoa",
+    "Corn Syrup"
+   ],
+   "score": 87.2,
+   "arrival": "Aug 2026",
+   "price_per_lb": 9.85,
+   "currency": "USD",
+   "url": "https://www.sweetmarias.com/products/costa-rica-lourdes-sumava-8753",
    "url_verified": false
   },
   {
@@ -1028,8 +1064,7 @@
    "tasting_notes": [
     "Milk Chocolate",
     "Hazelnut",
-    "Versatile",
-    "Milk Chocolate"
+    "Versatile"
    ],
    "score": 86.9,
    "arrival": "Jun 2026",
@@ -1375,8 +1410,7 @@
    "tasting_notes": [
     "Tropical Fruits",
     "Rue Herb",
-    "Bergamot Citrus",
-    "Citrus"
+    "Bergamot Citrus"
    ],
    "score": 94.0,
    "arrival": "Sep 2025",
@@ -1411,6 +1445,7 @@
    "tasting_notes": [
     "Peach",
     "Red Honey",
+    "Floral",
     "Floral"
    ],
    "score": 91.7,
@@ -1686,33 +1721,12 @@
    "roaster": "Coffee Shrub",
    "origin": "Ethiopia",
    "process": "Wet Process (Washed)",
-   "tasting_notes": [
-    "Lively Cup",
-    "Simple Syrup",
-    "Lemongrass"
-   ],
+   "tasting_notes": [],
    "score": 92.7,
    "arrival": "Sep 2025",
    "price_per_lb": 9.75,
    "currency": "USD",
    "url": "https://www.sweetmarias.com/products/ethiopia-uraga-siko-8461",
-   "url_verified": false
-  },
-  {
-   "lot": "Ethiopia Uraga SWP Decaf",
-   "roaster": "Coffee Shrub",
-   "origin": "Ethiopia",
-   "process": "Swiss Water Decaf",
-   "tasting_notes": [
-    "Lively Cup",
-    "Simple Syrup",
-    "Lemongrass"
-   ],
-   "score": 88.0,
-   "arrival": "Jul 2026",
-   "price_per_lb": 9.95,
-   "currency": "USD",
-   "url": "https://www.sweetmarias.com/products/ethiopia-uraga-swp-decaf-8709",
    "url_verified": false
   },
   {
@@ -1740,8 +1754,7 @@
    "tasting_notes": [
     "Fragrant Honey",
     "Cherry Blossom",
-    "Ginger",
-    "Honey"
+    "Ginger"
    ],
    "score": 92.2,
    "arrival": "Jul 2026",
@@ -1758,7 +1771,8 @@
    "tasting_notes": [
     "Honey",
     "Peach",
-    "Gum Drop Candy"
+    "Gum Drop Candy",
+    "Sorghum"
    ],
    "score": 90.5,
    "arrival": "Nov 2024",
@@ -2113,7 +2127,11 @@
    "roaster": "Coffee Shrub",
    "origin": "Guatemala",
    "process": "Wet Process (Washed)",
-   "tasting_notes": [],
+   "tasting_notes": [
+    "Cinnamon",
+    "Cocoa",
+    "Juicy"
+   ],
    "score": 86.5,
    "arrival": "May 2026",
    "price_per_lb": 8.35,
@@ -2327,13 +2345,31 @@
    "tasting_notes": [
     "Chocolate",
     "Cinnamon",
-    "Almond"
+    "Almond",
+    "Chocolate"
    ],
    "score": 88.3,
    "arrival": "Aug 2025",
    "price_per_lb": 9.3,
    "currency": "USD",
    "url": "https://www.sweetmarias.com/products/guatemala-xinabajul-bojonalito-8431",
+   "url_verified": false
+  },
+  {
+   "lot": "Guatemala Xinabajul Donaldo Villatoro",
+   "roaster": "Coffee Shrub",
+   "origin": "Guatemala",
+   "process": "Wet Process (Washed)",
+   "tasting_notes": [
+    "Chocolate",
+    "Brazil Nut",
+    "Low Acidity"
+   ],
+   "score": 86.5,
+   "arrival": "Aug 2026",
+   "price_per_lb": 9.75,
+   "currency": "USD",
+   "url": "https://www.sweetmarias.com/products/guatemala-xinabajul-donaldo-villatoro-8788",
    "url_verified": false
   },
   {
@@ -2424,11 +2460,7 @@
    "roaster": "Coffee Shrub",
    "origin": "Honduras",
    "process": "Wet Process (Washed)",
-   "tasting_notes": [
-    "Wild Berry",
-    "Dark Cocoa",
-    "Thick Body"
-   ],
+   "tasting_notes": [],
    "score": 86.5,
    "arrival": "Dec 2025",
    "price_per_lb": 9.45,
@@ -2462,7 +2494,8 @@
    "tasting_notes": [
     "Malted Chocolate",
     "Pistachio",
-    "Balanced"
+    "Balanced",
+    "Bittersweet"
    ],
    "score": 86.5,
    "arrival": "Nov 2026",
@@ -2815,7 +2848,8 @@
    "tasting_notes": [
     "Black Currant",
     "Grapefruit",
-    "Cinnamon Stick"
+    "Cinnamon Stick",
+    "Candied Sweetness"
    ],
    "score": 92.2,
    "arrival": "Jul 2025",
@@ -3131,8 +3165,7 @@
    "tasting_notes": [
     "Cocoa",
     "Walnut",
-    "Burnt Sugar",
-    "Dried Berry"
+    "Burnt Sugar"
    ],
    "score": 86.5,
    "arrival": "Jul 2026",
@@ -3167,7 +3200,8 @@
    "tasting_notes": [
     "Brown Sugar",
     "Dark Spice",
-    "Bittersweet"
+    "Bittersweet",
+    "Caramel"
    ],
    "score": 87.8,
    "arrival": "Jul 2026",
@@ -3488,8 +3522,7 @@
    "tasting_notes": [
     "Butterscotch",
     "Black Tea",
-    "All Spice",
-    "Stout Beer"
+    "All Spice"
    ],
    "score": 90.2,
    "arrival": "Nov 2024",
@@ -3520,7 +3553,11 @@
    "roaster": "Coffee Shrub",
    "origin": "Indonesia",
    "process": "Wet Hulled (Giling Basah)",
-   "tasting_notes": [],
+   "tasting_notes": [
+    "Pungent Spices",
+    "Stewed Fruits",
+    "Big Body"
+   ],
    "score": 87.7,
    "arrival": "Dec 2025",
    "price_per_lb": 8.45,
@@ -3842,8 +3879,7 @@
    "tasting_notes": [
     "Classic Balance",
     "Opaque Body",
-    "Chocolate Almond",
-    "Chocolate Orange"
+    "Chocolate Almond"
    ],
    "score": 88.7,
    "arrival": null,
@@ -3878,7 +3914,8 @@
    "tasting_notes": [
     "Balanced Bittersweets",
     "Baked Goods",
-    "Molasses"
+    "Molasses",
+    "Syrupy Sweet"
    ],
    "score": 87.5,
    "arrival": null,
@@ -4769,7 +4806,7 @@
    "url_verified": false
   },
   {
-   "lot": "Alex Perez, Caturra Washed &#8211; PBO260526",
+   "lot": "Alex Perez, Caturra Washed",
    "roaster": "Crop to Cup",
    "origin": null,
    "process": "Washed",
@@ -5774,10 +5811,10 @@
    "url_verified": false
   },
   {
-   "lot": "2025巴西Cocarive竞拍公平贸易组第一名丘麓庄园黄卡杜艾日晒",
+   "lot": "2025巴西Cocarive竞拍公平贸易组第一名丘麓庄园黄卡杜艾日\u0000\u0000晒",
    "roaster": "Ecofarm 意可坊",
    "origin": "Brazil",
-   "process": "Catuai · Natural",
+   "process": "Catuai",
    "tasting_notes": [],
    "score": null,
    "arrival": null,
@@ -5816,21 +5853,6 @@
    "price_cny": 740.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/UERQc2RTR0I2Z2w0TzAva25WOUF6QT09.htm",
-   "url_verified": false
-  },
-  {
-   "lot": "2026肯尼亚 多多莫 SL28&鲁伊鲁 11&巴蒂安 水洗AB",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Kenya",
-   "process": "SL28 · Washed",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥125 / pack",
-   "price_cny": 125.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/NElBbmVXbnExVDh5T011eTJzZmFVQT09.htm",
    "url_verified": false
   },
   {
@@ -5894,7 +5916,7 @@
    "url_verified": false
   },
   {
-   "lot": "2026空运 埃塞俄比亚 西达摩 埃托 伯\u0000纳 74158 蜜处理 G1",
+   "lot": "2026空运 埃塞俄比亚 西达摩 埃托 伯纳 74158 蜜处理 G1",
    "roaster": "Ecofarm 意可坊",
    "origin": "Ethiopia",
    "process": "74158 · Honey",
@@ -6164,7 +6186,7 @@
    "url_verified": false
   },
   {
-   "lot": "2026空运 巴拿马 飞豹庄园 捷豹/豹猫/小狮 瑰夏",
+   "lot": "2026空运 巴拿马 飞豹庄园 捷豹/豹猫/小狮 瑰夏 意可\u0000\u0000坊",
    "roaster": "Ecofarm 意可坊",
    "origin": "Panama",
    "process": "Geisha",
@@ -6344,7 +6366,7 @@
    "url_verified": false
   },
   {
-   "lot": "2026 巴拿马 哈特\u0000\u0000曼庄园 卡杜拉 水洗 SHB",
+   "lot": "2026 巴拿马 哈特曼庄园 卡杜拉 水洗 SHB",
    "roaster": "Ecofarm 意可坊",
    "origin": "Panama",
    "process": "Caturra · Washed",
@@ -6386,6 +6408,21 @@
    "price_cny": 2250.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/ZnlSYWV0NW1Wdkwrb2o5TzViK0k0UT09.htm",
+   "url_verified": false
+  },
+  {
+   "lot": "2026 哥斯达黎加 波西米亚庄园 M-0941 H-10 红蜜",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Costa Rica",
+   "process": "Red honey",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥112 / pack",
+   "price_cny": 112.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/SGwxcXk1OWxzajR5c2Z1RnB2a2tjZz09.htm",
    "url_verified": false
   },
   {

@@ -2,8 +2,8 @@
  "meta": {
   "project": "Mind the Terroir",
   "version": "0.3",
-  "updated_at": "2026-12-11T16:07:28+00:00",
-  "note": "beans per roaster: Archers 200, Aviary 1, Prodigal 12, Sey 8, Tanat 66"
+  "updated_at": "2026-12-12T15:24:18+00:00",
+  "note": "beans per roaster: Archers 200, Aviary 1, Prodigal 10, Sey 8, Tanat 65"
  },
  "roasters": [
   {
@@ -68,7 +68,7 @@
    "is_new": true,
    "url": "https://getprodigal.com/products/nido-del-aguila",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0648/2604/8751/files/WEBNidoDelAguila.jpg?v=1796857908"
   },
   {
@@ -87,27 +87,8 @@
    "is_new": true,
    "url": "https://getprodigal.com/products/el-espejo-lot-1",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0648/2604/8751/files/WEBEspejoLot_1.jpg?v=1796853529"
-  },
-  {
-   "id": "prodigal-finca-la-roca-v",
-   "roaster": "Prodigal",
-   "name": "Finca La Roca V",
-   "origin": "Colombia",
-   "process_variety": "White Honey Geisha",
-   "tasting_notes": [],
-   "price": {
-    "amount": 37.0,
-    "currency": "USD",
-    "from": false
-   },
-   "availability": "available",
-   "is_new": true,
-   "url": "https://getprodigal.com/products/finca-la-roca-v",
-   "url_verified": true,
-   "last_updated": "2026-12-11",
-   "image": "https://cdn.shopify.com/s/files/1/0648/2604/8751/files/WEBJorgeLaRocaV_4827904f-1b13-4c6c-acd8-4ce020208b54.jpg?v=1796253646"
   },
   {
    "id": "prodigal-holiday-gift-set",
@@ -125,7 +106,7 @@
    "is_new": true,
    "url": "https://getprodigal.com/products/holiday-gift-set",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0648/2604/8751/files/WEB_HolidayBoxSet_warm_cropped.jpg?v=1796252832"
   },
   {
@@ -148,7 +129,7 @@
    "is_new": true,
    "url": "https://getprodigal.com/products/trinidad",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0648/2604/8751/files/WEBTrinidadPB.jpg?v=1795667245"
   },
   {
@@ -164,10 +145,10 @@
     "from": false
    },
    "availability": "available",
-   "is_new": true,
+   "is_new": false,
    "url": "https://getprodigal.com/products/las-perlitas-chiroso-espresso",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0648/2604/8751/files/WEBPerlitasChirosoESPRESSO.jpg?v=1794437716"
   },
   {
@@ -183,10 +164,10 @@
     "from": true
    },
    "availability": "available",
-   "is_new": true,
+   "is_new": false,
    "url": "https://getprodigal.com/products/las-perlitas-chiroso",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0648/2604/8751/files/WEBPerlitasChirosoAzureBag.jpg?v=1794436894"
   },
   {
@@ -205,7 +186,7 @@
    "is_new": false,
    "url": "https://getprodigal.com/products/las-virginias-2026-cup-of-excellence-honduras-4",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0648/2604/8751/files/WEBLasVirginias.jpg?v=1788386873"
   },
   {
@@ -224,30 +205,8 @@
    "is_new": false,
    "url": "https://getprodigal.com/products/taste-of-prodigal-samplers",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0648/2604/8751/files/WEB_Cafe_Sampler_5a37abb2-17c9-4907-8b3c-8aea41d88beb.jpg?v=1772663998"
-  },
-  {
-   "id": "prodigal-o-night-divine",
-   "roaster": "Prodigal",
-   "name": "O Night Divine - Holiday Blend",
-   "origin": "Ethiopia & Colombia",
-   "process_variety": "Washed",
-   "tasting_notes": [
-    "coffees from ethiopia",
-    "colombia"
-   ],
-   "price": {
-    "amount": 23.0,
-    "currency": "USD",
-    "from": true
-   },
-   "availability": "available",
-   "is_new": true,
-   "url": "https://getprodigal.com/products/o-night-divine",
-   "url_verified": true,
-   "last_updated": "2026-12-11",
-   "image": "https://cdn.shopify.com/s/files/1/0648/2604/8751/files/WEBONightDivine2026.jpg?v=1796251131"
   },
   {
    "id": "prodigal-milk-blend-espresso",
@@ -265,7 +224,7 @@
    "is_new": false,
    "url": "https://getprodigal.com/products/milk-blend-espresso",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0648/2604/8751/files/WEB_Milk_Blend_e83f437e-2eca-4c40-92b0-b897e2f154ce.jpg?v=1720671336"
   },
   {
@@ -284,7 +243,7 @@
    "is_new": false,
    "url": "https://getprodigal.com/products/boulder-blend-1",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0648/2604/8751/files/WEB_Boulder_Flatirons_67cd4507-a00a-48be-ad41-96fb51e12a81.jpg?v=1767902986"
   },
   {
@@ -307,7 +266,7 @@
    "is_new": true,
    "url": "https://www.seycoffee.com/products/2026-ricardo-velandia-santa-helena-2nd-harvest-colombia",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0002/6352/0281/files/2026RicardoVelandia_SantaHelena_2ndHarvest-Colombia.png?v=1796859280"
   },
   {
@@ -330,7 +289,7 @@
    "is_new": true,
    "url": "https://www.seycoffee.com/products/2026-umoco-busambo-hill-2026-harvest-burundi",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0002/6352/0281/files/2026Umoco_BusamboHill-Burundi_9a529b62-9aee-4e5f-904a-0b65679b1997.png?v=1796859061"
   },
   {
@@ -354,7 +313,7 @@
    "is_new": true,
    "url": "https://www.seycoffee.com/products/2026-nicanor-reyes-finca-cebadillas-ecuador",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0002/6352/0281/files/2026NicanorReyes_FincaCebadillas-Ecuador.png?v=1796858302"
   },
   {
@@ -377,7 +336,7 @@
    "is_new": true,
    "url": "https://www.seycoffee.com/products/2026-agena-honey-ethiopia",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0002/6352/0281/files/2026Agena_Honey-Ethiopia.png?v=1796857681"
   },
   {
@@ -400,7 +359,7 @@
    "is_new": true,
    "url": "https://www.seycoffee.com/products/2026-banko-gotiti-second-selection-ethiopia",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0002/6352/0281/files/2026BankoGotiti_SecondSelection-Ethiopia.png?v=1795051481"
   },
   {
@@ -423,7 +382,7 @@
    "is_new": true,
    "url": "https://www.seycoffee.com/products/2026-keramo-ethiopia",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0002/6352/0281/files/2026Keramo-Ethiopia.png?v=1795053362"
   },
   {
@@ -446,7 +405,7 @@
    "is_new": true,
    "url": "https://www.seycoffee.com/products/2026-juan-carlos-gomez-finca-la-esperanza-first-harvest-colombia",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0002/6352/0281/files/2026JuanCarlosGomez_FincaLaEsperanza_FirstHarvest-Colombia.png?v=1795053312"
   },
   {
@@ -469,7 +428,7 @@
    "is_new": false,
    "url": "https://www.seycoffee.com/products/huila-decaffeinated",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0002/6352/0281/products/Huila.png?v=1656557473"
   },
   {
@@ -495,7 +454,7 @@
    "is_new": false,
    "url": "https://aviary.coffee/products/2026-000a",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0849/8305/4640/files/2026000atile.png?v=1788274544"
   },
   {
@@ -517,7 +476,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/las-palmas-caturra-yeast-fermentation/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/12/PAQUETWEB-palmas-caturra-yeast.webp"
   },
   {
@@ -536,7 +495,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/bop-gn-02-hacienda-la-esmeralda-geisha-natural/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/12/2026_BOX_MOCKUP-BOPGN2-HLE-GN.webp"
   },
   {
@@ -555,7 +514,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/bop-gn-16-bambito-moon-valley/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/12/2026_BOX_MOCKUP-BOPGN16-Bambito-MoonValley.webp"
   },
   {
@@ -579,7 +538,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/bop-gn-12-black-moon-stellium/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/12/2026_BOX_MOCKUP-BlackMoon-STellium-GN12-BOP.webp"
   },
   {
@@ -598,7 +557,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/bop-gn-07-totumas-friendship-geisha-natural/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/12/2026_BOX_MOCKUP-BOPGN07-TotumasFriendship.webp"
   },
   {
@@ -617,7 +576,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/cgle-potosi-red-bourbon-honey/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/12/PAQUETWEB-cglepotosi-redbourbonhoney.webp"
   },
   {
@@ -636,7 +595,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/nestor-lasso-ombligon/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/12/PAQUET-WEB_NestorLassoOmbligon.webp"
   },
   {
@@ -655,7 +614,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/hachi-tena-biru-washed/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/12/PAQUETWEB-hachitenabiru.webp"
   },
   {
@@ -674,7 +633,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/abu-gn6270/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/12/PAQUETWEB-abu6270.webp"
   },
   {
@@ -693,7 +652,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/los-lajones-bambu-geisha-natural-8027/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/12/PAQUETWEB-LAJONES-GN8027.webp"
   },
   {
@@ -714,7 +673,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/la-hueca-gw-lot-63/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/12/PAQUETWEB-Black-Moon-_La-Hueca-GW-_63_-100g.webp"
   },
   {
@@ -733,7 +692,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/guarumo-geisha-natural/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/12/PAQUETWEB-GUARUMOGN.webp"
   },
   {
@@ -757,7 +716,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/elida-loma-egn-asd-rf2d-2803/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/12/PAQUETWEB-Panama_Elida_Loma_EGN_ASD_RF2D_2803_.webp"
   },
   {
@@ -779,7 +738,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/hacienda-la-esmeralda-buenos-aires-3banc/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/12/PAQUETWEB-BuenosAires3BANC-HLE-.webp"
   },
   {
@@ -802,7 +761,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/edinson-argote-marageisha-washed/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/12/PAQUETWEB-EdinsonArgoteMarageishaWashed.webp"
   },
   {
@@ -827,7 +786,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/nestor-lasso-yellow-papayo/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/12/PAQUETWEB-YPNL.webp"
   },
   {
@@ -846,7 +805,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/cafe-nestor-lasso-colombie/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/12/PAQUETWEB-NLEstateWashed1.webp"
   },
   {
@@ -869,7 +828,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/nestor-lasso-sidra-natural/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/11/PAQUETWEB-sidranatexteNL.webp"
   },
   {
@@ -891,7 +850,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/alo-anaerobic-washed/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/11/PAQUETWEB-aloanaerobicwashed.webp"
   },
   {
@@ -913,7 +872,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/las-flores-pink-bourbon-decaf/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/11/PAQUETWEB-laflorespbdecaf.webp"
   },
   {
@@ -932,7 +891,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/keramo-washed/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/11/PAQUETWEB-keramowashed.webp"
   },
   {
@@ -954,7 +913,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/adaura-finca-lorayne-geisha-natural-oxydation-drd/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/11/PaquetWEB-Adaura-_Finca-Lorayne-Natural-Oxydation-DRD_-.webp"
   },
   {
@@ -973,7 +932,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/don-juan-meza-caturra-washed/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/11/PAQUETWEB-DonJuan.webp"
   },
   {
@@ -995,7 +954,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/aristobulo-rayo-mendes-geisha-washed-tolima-auction-lot-1/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/11/PAQUETWEB-tolimaauction1-aristobulo.webp"
   },
   {
@@ -1014,7 +973,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/alto-bambito-geisha-honey-lot-2/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/11/2026_BOX_MOCKUP-AltoBambito-geishaHoney2.webp"
   },
   {
@@ -1036,7 +995,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/lamastus-auction-1600-egw-aguacate-drd-washed/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/11/2026_BOX_MOCKUPauctionaguacate-lamastus.png"
   },
   {
@@ -1057,7 +1016,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/chevas-gn-orion-007/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/11/PAQUETWEB-Chevas007.webp"
   },
   {
@@ -1076,7 +1035,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/finca-1890-geisha-traditionnal-washed/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/11/2026_BOX_MOCKUP-GeishaTraditionalW.jpg"
   },
   {
@@ -1095,7 +1054,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/gesha-village-gva-rsv-3-oma-g31-natural-an/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/11/2026_BOX_MOCKUP-geshavillage-gva-rsv3-omag31.jpg"
   },
   {
@@ -1116,7 +1075,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/los-mendoza-geisha-2f-washed/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/11/PAQUETWEB-losmendoza2f.webp"
   },
   {
@@ -1135,7 +1094,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/alo-bekele-bute-140h-fermentation-washed/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/11/PAQUETWEB-alobekelebute240hfermentation.webp"
   },
   {
@@ -1158,7 +1117,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/finca-milan-chocolate-process/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/11/PAQUETWEB-chocoprocess.webp"
   },
   {
@@ -1177,7 +1136,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/lost-origin-las-nubes-lot-321/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/11/PAQUETWEB-lasnubes321.webp"
   },
   {
@@ -1199,7 +1158,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/adaura-finca-lorayne-geisha-natural-rh/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/11/PAQUETWEB-loraynegnrh.webp"
   },
   {
@@ -1223,7 +1182,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/finca-el-destino-duende-gw6/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/11/PAQUETWEB-duende-gw6.png"
   },
   {
@@ -1245,7 +1204,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/finca-milan-spice-kaza-triple-process/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/11/PAQUETWEB-Fincamilan-spicekaza.webp"
   },
   {
@@ -1264,7 +1223,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/arara-farm-natural-lot-30/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/11/PAQUETWEB-araralot30.webp"
   },
   {
@@ -1287,7 +1246,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/alo-digs-project-submerged-72h-natural/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/11/PAQUETWEB-alodigssubmerged72h.webp"
   },
   {
@@ -1309,7 +1268,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/elto-elora-dark-room-honey-24h/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/11/PAQUETWEB-eltoeloradrhoney24.webp"
   },
   {
@@ -1328,7 +1287,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/raro-washed/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/11/PAQUETWEB-rarowashed.webp"
   },
   {
@@ -1350,27 +1309,8 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/elto-elora-rf8-washed/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/09/PAQUETWEB-ELORARF8WASH.png"
-  },
-  {
-   "id": "tanat-finca-la-riviera-pink-bourbon",
-   "roaster": "Tanat",
-   "name": "Finca la Riviera [Pink Bourbon]",
-   "origin": "Colombia",
-   "process_variety": "Bioreactor Inoculation / Washed · Pink Bourbon",
-   "tasting_notes": [],
-   "price": {
-    "amount": 16.9,
-    "currency": "EUR",
-    "from": true
-   },
-   "availability": "available",
-   "is_new": false,
-   "url": "https://tanat.coffee/en/boutique/finca-la-riviera-pink-bourbon/",
-   "url_verified": true,
-   "last_updated": "2026-12-11",
-   "image": "https://tanat.coffee/wp-content/uploads/2026/10/PAQUETWEB-PBUBA-ESP.png"
   },
   {
    "id": "tanat-finca-capri-chiroso-washed",
@@ -1392,7 +1332,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/finca-capri-chiroso-washed/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/10/PAQUETWEB-CAPRI-CHIROSO.png"
   },
   {
@@ -1411,7 +1351,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/gicherori-aa-washed/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/10/PAQUETWEB-GicheroriAAWashed.webp"
   },
   {
@@ -1434,7 +1374,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/cafe-el-injerto-geisha-guatemala/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2025/02/PAQUETWEBMICROLOT_InjertoGW.png"
   },
   {
@@ -1457,7 +1397,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/la-serenata-aa-washed/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/10/PAQUETWEB-Serenataaa.webp"
   },
   {
@@ -1481,7 +1421,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/elida-catuai-asd-td4-1304/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/10/PAQUETWEB-elidacatuaitd41304-1.webp"
   },
   {
@@ -1500,7 +1440,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/elto-hamasho-72h/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/10/PAQUETWEB-Elto-Hamasho-72h.png"
   },
   {
@@ -1522,7 +1462,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/rancho-gomez-caturra-washed/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/10/PAQUETWEB-RanchoGomezCaturraW.webp"
   },
   {
@@ -1541,7 +1481,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/hacienda-la-esmeralda-porton-5nb/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/06/PAQUETWEB-Porton5NB.png"
   },
   {
@@ -1560,7 +1500,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/suke-quto-kurume-honey/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/10/PAQUETWEB-SukeQuoto-Honey.png"
   },
   {
@@ -1581,7 +1521,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/janson-hacienda-gw190/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/07/PAQUETWEB-JansonHaciendaGW190.png"
   },
   {
@@ -1600,7 +1540,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/alo-sky-project-fl/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/09/PAQUETWEB-AloSPFL.webp"
   },
   {
@@ -1619,7 +1559,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/alo-zero-fermentation-washed/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/09/PAQUETWEB-alozerofermentationwashed.png"
   },
   {
@@ -1638,7 +1578,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/jamison-savage-caturra-washed/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/09/PAQUETWEB-jamisonsavage-caturrawashed-esp.png"
   },
   {
@@ -1657,7 +1597,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/alo-digs-project-anaerobic-honey-48h/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/07/PAQUETWEB-aloxdigsanaerohoney48.png"
   },
   {
@@ -1676,7 +1616,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/gesha-village-oma-anaerobic-natural-26-e-24/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/07/PAQUETWEB-oma26e24.png"
   },
   {
@@ -1695,7 +1635,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/alobore-washed/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2026/07/Ethiopie-ALO-Bore-600x600-2.png"
   },
   {
@@ -1717,7 +1657,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/cafe-decafeine-el-sueno-mexique/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2025/02/PAQUETWEB_DECA.png"
   },
   {
@@ -1736,7 +1676,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/cafe-moka-lekempti-ethiopie/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2025/02/PAQUETWEB_MOKA.png"
   },
   {
@@ -1755,7 +1695,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/cafe-todosantarita-guatemala/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2025/02/PAQUETWEB_TODOSANTARITA.png"
   },
   {
@@ -1774,7 +1714,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/cafe-blend-kawa-espresso/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2025/02/PAQUETWEB_BLENDKAWA.png"
   },
   {
@@ -1796,7 +1736,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/blend-espresso-bio/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2025/02/PAQUETWEB_Blend-Espresso-Bio.png"
   },
   {
@@ -1817,7 +1757,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/cafe-rosa-blend-bio-espresso/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2025/02/PAQUETWEB_ROSA_800.png"
   },
   {
@@ -1839,7 +1779,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/cafe-blend-189-bio-espresso/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2025/01/PAQUETWEB_Blend_189.png"
   },
   {
@@ -1861,7 +1801,7 @@
    "is_new": false,
    "url": "https://tanat.coffee/en/boutique/cafe-boa-esperanca-bresil/",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://tanat.coffee/wp-content/uploads/2025/01/PAQUETWEB_BOA.png"
   },
   {
@@ -1880,7 +1820,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/benchmark",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Archers-Coffee-Blends-Benchmark.png?v=1682934294"
   },
   {
@@ -1899,7 +1839,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/best-of-panama-santamaria-coffee-estate-mr-luis-gn-12",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/BestOfPanama-SantamariaGN-12UPBox-01_8008053a-076e-4421-a621-18cf673aa038.png?v=1764400473"
   },
   {
@@ -1918,7 +1858,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/bittersweet",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Bittersweet.png?v=1683704863"
   },
   {
@@ -1937,7 +1877,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/brazil-fazenda-ip-natural",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Archers-Coffee-BrazilFazendaIP.png?v=1715758626"
   },
   {
@@ -1956,7 +1896,7 @@
    "is_new": true,
    "url": "https://archerscoffee.com/products/brazil-fazenda-um-yellow-bourbon",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/BrazilFAzundaUMYellowBourbonWhiteBag.png?v=1794641237"
   },
   {
@@ -1975,7 +1915,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/brazil-santa-ines",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Archers-Coffee-BrazilSantaInes.png?v=1715758890"
   },
   {
@@ -1994,7 +1934,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/brazil-santuario-sul-sudan-rume-washed",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Brazil-SantuarioSulSundanRumeWashedBag.png?v=1765550277"
   },
   {
@@ -2013,7 +1953,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/colombia-aroma-nativo-pink-bouron-efm-lot-1289",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/ColombiaAromaNativoEFMLot1289BlackBag.png?v=1779970741"
   },
   {
@@ -2032,7 +1972,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/colombia-aroma-nativo-bourbon-aji-hydro-honey-lot-396",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Colombia_Aji_HH_Lot_396_Black_Bag.png?v=1779967131"
   },
   {
@@ -2051,7 +1991,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/colombia-cafe-granja-la-esperanza-cerro-azul-geisha-hybrid-washed",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/CGLE_Cerro_Azul_Hybrid_Washed_Box_1.png?v=1778330399"
   },
   {
@@ -2070,7 +2010,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/colombia-caturra-chiroso-finca-el-paraiso",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Archers-Coffee-Caturra-Chiroso-Finca-El-Paraiso.png?v=1684499802"
   },
   {
@@ -2089,7 +2029,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/colombia-clearpath-coffee-finca-capilla-de-rosario-lychee-cf",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Clearpath-LycheeBlackbag_1.png?v=1783517078"
   },
   {
@@ -2108,7 +2048,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/colombia-condor-decaf",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/ColombiaCondorDecaf.png?v=1715671033"
   },
   {
@@ -2127,7 +2067,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/colombia-cota-coffee-finca-anaya-watermelon-cf",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/CotaCoffee-Co-fermentWatermelonBlackBag.png?v=1787988014"
   },
   {
@@ -2146,7 +2086,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/colombia-cota-coffee-finca-kodu-coconut-cf",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Cota_Coffee_-_Co-ferment_Coconut_Black_Bag.png?v=1784017635"
   },
   {
@@ -2165,7 +2105,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/colombia-cota-coffee-finca-rio-negro-pink-bourbon-zest-life",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Cota_Coffee_-_Pink_bourbon_Zest_Life_Black_Bag.png?v=1788163500"
   },
   {
@@ -2184,7 +2124,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/colombia-cota-coffee-finca-rio-negro-tropical-popsicle",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/CotaCoffee-TropicalPopsicleBlackbag_1.png?v=1783498126"
   },
   {
@@ -2203,7 +2143,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/colombia-finca-el-paraiso-villa-rosita",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Villa_Rosita_Black_Bag_2026.png?v=1771580560"
   },
   {
@@ -2222,7 +2162,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/colombia-finca-el-porvenir-geisha-washed",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/El_Porvenir_-_Geisha_Washed_Box.png?v=1782380588"
   },
   {
@@ -2241,7 +2181,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/colombia-inmaculada-coffee-sudan-rume-signature-lot-t895",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/InmaculadaT895Box-01_b7327496-46c3-425d-ac0d-e66fc4328a9a.png?v=1755332722"
   },
   {
@@ -2260,7 +2200,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/colombia-letty-finca-el-paraiso",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Archers-Coffee-Colombia-Finca-El-Paraiso-Letty.png?v=1719815345"
   },
   {
@@ -2279,7 +2219,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/colombia-luna-finca-el-paraiso",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Archers-Coffee-Colombia-Finca-El-Paraiso-Luna.png?v=1719815554"
   },
   {
@@ -2298,7 +2238,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/colombia-mandela-vieux",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/CGLE_Mandela_La_Esperanza_Box.png?v=1728570826"
   },
   {
@@ -2317,7 +2257,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/colombia-nogales-coffee-farm-typica-low-caffeine",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Colombia_Typica_Nogales_Coffee_Farm_Black_Bag.png?v=1767684720"
   },
   {
@@ -2336,7 +2276,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/filter-bundle-d-1",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/CompetitionBundle-D.png?v=1773741400"
   },
   {
@@ -2355,7 +2295,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/costa-rica-cafe-rivense-black-honey",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/CafeRivenseBlackHoneyBag.png?v=1758026235"
   },
   {
@@ -2374,7 +2314,7 @@
    "is_new": true,
    "url": "https://archerscoffee.com/products/costa-rica-cafe-solis-cuatro-vientos-natural-anaerobic-sp-02",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/CAUTRO_VIENTOS_NATURAL_ANAEROBIC_SP-02_Black_Bag.png?v=1794901237"
   },
   {
@@ -2393,7 +2333,7 @@
    "is_new": true,
    "url": "https://archerscoffee.com/products/costa-rica-cafe-solis-cuatro-vientos-red-catuai-natural-lot-02n",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/CAUTRO_VIENTOS_RED_CATUAI_NATURAL_02N_Black_Bag.png?v=1794901294"
   },
   {
@@ -2412,7 +2352,7 @@
    "is_new": true,
    "url": "https://archerscoffee.com/products/costa-rica-cafe-solis-finca-voo-red-catuai-natural",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Finca_Voo_Black_Bag.png?v=1794901759"
   },
   {
@@ -2431,7 +2371,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/costa-rica-el-jardin-anaerobic",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Artboard_2_1.png?v=1718275452"
   },
   {
@@ -2450,7 +2390,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/costa-rica-hacienda-copey-itadaki-geisha-honey-lot-182",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/HaciendaCopey-Honey182Box.png?v=1780126423"
   },
   {
@@ -2469,7 +2409,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/costa-rica-hacienda-copey-itadaki-geisha-washed-lot-177",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Hacienda_Copey_-_Washed_177_Box.png?v=1780126777"
   },
   {
@@ -2488,7 +2428,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ecuador-sidra-wave-washed-finca-soledad",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/FincaSoledadSidraWave200g.png?v=1715673410"
   },
   {
@@ -2507,7 +2447,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ecuador-typica-mejorado-wave-natural-finca-soledad",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/TypicaMejorado200g.png?v=1719040185"
   },
   {
@@ -2526,7 +2466,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/el-salvador-finca-el-cerro-pacas-washed",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/FincaelCerroPacasWashedWhiteBag.png?v=1749221445"
   },
   {
@@ -2545,7 +2485,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-alo-coffee-mewa-village",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/EthiopiaAloMewaVillageWhiteBag.png?v=1758366586"
   },
   {
@@ -2564,7 +2504,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-alo-chilaka-station-natural-anaerobic-cool-dry-archers-lot",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/AloVillage_AloChilakaStationNaturalAnaerobicBox.png?v=1793349315"
   },
   {
@@ -2583,7 +2523,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-alo-coffee-dume-station-natural-mini",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/AloVillage_DumeNaturalMiniBox.png?v=1792998463"
   },
   {
@@ -2602,7 +2542,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-alo-coffee-rf8-archers-ep-cold-ferment-natural",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/AloVillage_RF8NaturalColdFermentBox-01.png?v=1771407136"
   },
   {
@@ -2621,7 +2561,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-alo-coffee-safo-station-washed-zero-mini",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/AloVillage_SafoStationWashedZerominiBox.png?v=1792995945"
   },
   {
@@ -2640,7 +2580,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-alo-coffee-wrf8-archers-ep-cold-ferment-washed",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/AloVillage_WRF8WashedColdFermentBox-01.png?v=1771408208"
   },
   {
@@ -2659,7 +2599,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-alo-village-archers-lot-1-sfw",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/AloChilakastationArchersLot1-SFWBox-01.png?v=1771581646"
   },
   {
@@ -2678,7 +2618,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-alo-village-archers-lot-2-dfw",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/AloChilakastationArchersLot2-DFWBox-01.png?v=1771585298"
   },
   {
@@ -2697,7 +2637,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-alo-village-washed-peaberry",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/AloPeaberryWashed-01_c.png?v=1740578867"
   },
   {
@@ -2716,7 +2656,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-banko-chelchele-chelbesa-natural-1",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/EDNChelbesa2025WhiteBag.png?v=1754999618"
   },
   {
@@ -2735,7 +2675,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-benti-nenka-guji-hambela",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/BentiNenkaBlackBag.png?v=1788418059"
   },
   {
@@ -2754,7 +2694,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-daye-bensa-cold-ferment-honey-archers-lot-ep",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/DayeBensaColdFermentHoneyBox_eecaf67b-f87f-4196-9568-291bbb595717.png?v=1775208441"
   },
   {
@@ -2773,7 +2713,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-daye-bensa-cold-ferment-hybrid-washed-archers-lot-ep",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/DayeBensaColdFermentHybridWashedBox.png?v=1775542865"
   },
   {
@@ -2792,7 +2732,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-daye-bensa-cold-ferment-natural-archers-lot-ep",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/DayeBensaColdFermentNaturalBox.png?v=1775039093"
   },
   {
@@ -2811,7 +2751,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-daye-bensa-hamasho-natural-archers-lot-0126",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/HamashoNaturalLot0126BlackBag.png?v=1790363058"
   },
   {
@@ -2830,7 +2770,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-daye-bensa-korma-kontoma-murago-natural-mini",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/kormaKontomaNaturalMiniBlackBag.png?v=1790333372"
   },
   {
@@ -2849,7 +2789,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-daye-bensa-rumudamo-dfw-archers-lot",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/RumadamoDFW-ArchersLotBlackBAg.png?v=1775543330"
   },
   {
@@ -2868,7 +2808,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-elora-station-natural-cold-ferment-archers-ep",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/EloraStation_NaturalColdFermentBox-01.png?v=1765792004"
   },
   {
@@ -2887,7 +2827,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-elora-station-washed-cold-ferment-archers-ep",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/EthiopiaEltoEloraStationBox-01_aeafa7be-2ccf-4b60-afa1-73567ab3d3a4.png?v=1765790959"
   },
   {
@@ -2906,7 +2846,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-elto-elora-station-cold-ferment-natural-cf8",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/EloraColdFermentNaturalCF8-DRDBox.png?v=1788849183"
   },
   {
@@ -2925,7 +2865,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-elto-elora-station-honey-mosto-ferment-drd",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/EloraMostoFerment-DRDBox_74a67d0a-301d-4ac4-bf13-55584664e13f.png?v=1788850467"
   },
   {
@@ -2944,7 +2884,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-elto-elora-station-river-flow-honey-cf5",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Elto_EloraRiverFlowHoneyCF5Box-01.png?v=1765627986"
   },
   {
@@ -2963,7 +2903,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-elto-elora-station-river-flow-natural-cf8",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Elto_EloraRiverFlowNaturalCF8Box-01.png?v=1765626437"
   },
   {
@@ -2982,7 +2922,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-elto-elora-station-river-flow-natural-rf10",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/EloraRiverflowNaturalRF10-DRDBox.png?v=1788848052"
   },
   {
@@ -3001,7 +2941,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-elto-elora-station-river-flow-washed-cf10",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Elto_EloraRiverFlowWashedCF10Box-01.png?v=1765610040"
   },
   {
@@ -3020,7 +2960,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-elto-elora-station-river-flow-washed-wrf8",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/EloraRiverflowWashedWRF8-DRDBox.png?v=1788849528"
   },
   {
@@ -3039,7 +2979,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-elto-coffee-elora-station-classic-washed",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Elto_EloraClassicWashedBlackBag_c7da58e6-2472-4838-8dc3-f10ef74426e0.png?v=1765696254"
   },
   {
@@ -3058,7 +2998,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-elto-coffee-kokose-natural",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/EltoKokoseLot2BlackBag.png?v=1789996861"
   },
   {
@@ -3077,7 +3017,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-elto-coffee-sama-honey",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Elto_SamaHoneyBlackBag.png?v=1765630062"
   },
   {
@@ -3096,7 +3036,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-elto-coffee-sama-washed",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Elto_SamaWashedBlackBag.png?v=1765628644"
   },
   {
@@ -3115,7 +3055,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-hamasho-village-asefa-dukamo-station-honey-archers-lot",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Honey_89.png?v=1759301676"
   },
   {
@@ -3134,7 +3074,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-hamasho-village-natural-archers-lot-2025",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Natural_89.png?v=1759301676"
   },
   {
@@ -3153,7 +3093,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-hamasho-village-washed-archers-lot-2025",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Washed89.png?v=1759301791"
   },
   {
@@ -3172,7 +3112,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopian-oboleyan-coffee-hambela-benti-nenka-classic-natural-lot-2",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Hambella_Benti_Nenka_Natural_Black_Bag.png?v=1787209325"
   },
   {
@@ -3191,7 +3131,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-oboleyan-coffee-hambela-dimtu-haro-highborn-project-classic-natural",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Hambela_Dimtu_Haro_-_Highborn_Natural_Black_Bag.png?v=1787209326"
   },
   {
@@ -3210,7 +3150,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-oboleyan-coffee-hambela-dimtu-haro-highborn-project-natural-anaerobic",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/HambellaDimtuHaro-HighbornNaturalAnaerobicBox.png?v=1787209344"
   },
   {
@@ -3229,7 +3169,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/ethiopia-rumudamo-anaerobic-mini-archers-lot-0102-26",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/RumudamoNaturalanaerobicminiBox.png?v=1790362095"
   },
   {
@@ -3248,7 +3188,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/finca-la-pradera-cf-lychee-copy",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/FincaElInjertoMalawiGeishaBlackBag.png?v=1741769807"
   },
   {
@@ -3267,7 +3207,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/guatemala-finca-la-serrania-kimono-natural",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Kimono_natural_black_bag.png?v=1778848739"
   },
   {
@@ -3286,7 +3226,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/guatemala-guatemala-finca-santa-rita",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Guatemala_FInca_Santa_Rita_White_Bag_2.png?v=1772959273"
   },
   {
@@ -3305,7 +3245,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/honduras-finca-cascaritas-lot-19",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/HondurasCascaritasLot19.png?v=1721027381"
   },
   {
@@ -3324,7 +3264,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/honduras-finca-mira-flores-lot-22",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/HondurasMiraFloresLot22.png?v=1721027384"
   },
   {
@@ -3343,7 +3283,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/indonesia-central-sumatera-bener-kelipah-natural",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/IndonesiaBenerKelipahWhiteBag.png?v=1740407105"
   },
   {
@@ -3362,7 +3302,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/kenya-karimikui-aa",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/karimikuiwhitebag.png?v=1719297403"
   },
   {
@@ -3381,7 +3321,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/kenya-rui-ruiru-aa-natural-anaerobic",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/KenyaRuiruiruBlackBag.png?v=1779178520"
   },
   {
@@ -3400,7 +3340,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/milk-based",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/IMG_4309.png?v=1795210635"
   },
   {
@@ -3419,7 +3359,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-finca-auromar-malla-geisha-washed-peaberry",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/FincaAuromarGWPeaberryBox-01.png?v=1751022113"
   },
   {
@@ -3438,7 +3378,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-mil-cumbres-claus-gn-lot-2702",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/MilCumbresClausGNLot2702Box-01.png?v=1750946983"
   },
   {
@@ -3457,7 +3397,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-abu-coffee-geisha-washed-lot-2690",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Abucoffee_Abu2690.png?v=1740577786"
   },
   {
@@ -3476,7 +3416,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-abu-coffee-gw-lot-2610",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Abu2610Box-01.png?v=1751187055"
   },
   {
@@ -3495,7 +3435,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-abu-coffee-geisha-washed-lot-3365",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Abu3365box-01_91634088-219f-4cfe-99cb-87ffda3b6db7.png?v=1769608736"
   },
   {
@@ -3514,7 +3454,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-adaura-coffee-finca-lorayne-geisha-washed",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/AdauraFincaLorayneGWBox-01.png?v=1751969538"
   },
   {
@@ -3533,7 +3473,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-adaura-coffee-geisha-washed-jer-drd",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Adaura_Finca_Lorayne_Geisha_Washed_Jer_Box.png?v=1779107869"
   },
   {
@@ -3552,7 +3492,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-adaura-coffee-geisha-washed-peaberry",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/AdauraFincaLorayneGeishaPeaberryWashedBox.png?v=1776944396"
   },
   {
@@ -3571,7 +3511,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-altieri-coffee-alessa-020425",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/AltieriCoffee-GN-DFM-ALESSA-020425Box-01_ea0017fc-4f1b-48fb-aba9-357172e9a09f.png?v=1768135532"
   },
   {
@@ -3590,7 +3530,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-altieri-coffee-alessa-190325-cold-dry-ferment",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/AltieriCoffee-GN-DFC-ALESSA-190325Box-01.png?v=1768112358"
   },
   {
@@ -3609,7 +3549,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-ale-241223-gw-altieri-coffee",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/AltieriCoffeeALE241223GWBox.png?v=1729783220"
   },
   {
@@ -3628,7 +3568,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-auction-lot-finca-sophia-estacion-sfa-10-geisha-natural",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/EstacionSFA10_6225845f-4cef-4dd1-a642-93f9dd038f9c.png?v=1774167940"
   },
   {
@@ -3647,7 +3587,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-sakura-geisha-washed-bambito-estate",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/BambitoSakuraBox.png?v=1729784296"
   },
   {
@@ -3666,7 +3606,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-black-moon-farm-geisha-washed-lot-26",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Blackmoon-GeishaWashedLot26Box-01.png?v=1768909480"
   },
   {
@@ -3685,7 +3625,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-carmen-estate-geisha-washed-lot-6",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/CarmenEstateLot6Box.png?v=1774763878"
   },
   {
@@ -3704,7 +3644,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/chevas-coffee-estate-geisha-choclo-lot-128",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/ChevasCoffeeChocloLot128Box-01.png?v=1740579843"
   },
   {
@@ -3723,7 +3663,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-chevas-limited-el-choclo-gw-venus",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/ChevasVenusBox.png?v=1777045988"
   },
   {
@@ -3742,7 +3682,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-chevas-limited-choclo-lot-3045-geisha-honey-cold-room",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/ChevasChoclo3045Box-01.png?v=1755180810"
   },
   {
@@ -3761,7 +3701,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-chevas-limited-geisha-washed-drd-lot-5250",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/ChevasLimited5250Box-01.png?v=1756911406"
   },
   {
@@ -3780,7 +3720,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-chevas-limited-gn-plano-lot-0712",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Chevas0712Box-01.png?v=1755182102"
   },
   {
@@ -3799,7 +3739,7 @@
    "is_new": true,
    "url": "https://archerscoffee.com/products/panama-cuatro-caminos-catuai-rojo",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/CuatroCaminos-CatuaiRojoBlackBag.png?v=1794466350"
   },
   {
@@ -3818,7 +3758,7 @@
    "is_new": true,
    "url": "https://archerscoffee.com/products/panama-cuatro-caminos-geisha-horqueta-2",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/CuatroCaminos-Geisha-Horqueta2Box.png?v=1794467466"
   },
   {
@@ -3837,7 +3777,7 @@
    "is_new": true,
    "url": "https://archerscoffee.com/products/panama-cuatro-caminos-geisha-jaramillo",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/CuatroCaminos-Geisha-JaramilloBox.png?v=1794465594"
   },
   {
@@ -3856,7 +3796,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-el-burro-geisha-0402-natural-lot-16",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/LamastusElBurroGW0402Lot16Box-01_7c658efd-ac5c-4b79-b41a-f7b8c33ccdb4.png?v=1750957906"
   },
   {
@@ -3875,7 +3815,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-elida-estate-geisha-loma-2501",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/ElidaGeishaLoma2501.png?v=1694785451"
   },
   {
@@ -3894,7 +3834,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-elida-estate-geisha-plano-2801",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/ElidaGeishaPlano2801.png?v=1694595649"
   },
   {
@@ -3913,7 +3853,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-emporio-geisha-popo-natural-lot-22a",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/EmporioEstateLot22ABox-01_b148c111-f019-4b06-a2c8-a3358971d94b.png?v=1740035229"
   },
   {
@@ -3932,7 +3872,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-finca-alto-bambito-geisha-honey",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Alto_Bambito_-_Geisha_Honey.png?v=1783837948"
   },
   {
@@ -3951,7 +3891,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-finca-alto-bambito-geisha-washed",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/AltoBambito-GeishaWashedUP.png?v=1783779331"
   },
   {
@@ -3970,7 +3910,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/finca-auromar-catalina-geisha-natural",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/CatalinaGeishaBox-01.png?v=1740057503"
   },
   {
@@ -3989,7 +3929,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-finca-auromar-firestone-geisha-washed-copy",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/FirestoneBox-01.png?v=1740058300"
   },
   {
@@ -4008,7 +3948,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-chrysalis-archers-exclusive-lot",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/FincaDeborahChrysalisMockUp-01_1.png?v=1736524194"
   },
   {
@@ -4027,7 +3967,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-synergy-archers-lot",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/FincaDeborahSynergyMockUp-01_1.png?v=1736524355"
   },
   {
@@ -4046,7 +3986,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-enigma-finca-deborah",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/FincaDeborahEnigmaBox-01.png?v=1772631653"
   },
   {
@@ -4065,7 +4005,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-interstellar-finca-deborah",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/FincaDeborahInterstellarBox.png?v=1729783568"
   },
   {
@@ -4084,7 +4024,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-nirvana",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/FincaDeborahNirvanaBox-01.png?v=1772630793"
   },
   {
@@ -4103,7 +4043,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-terroir-finca-deborah",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Terroir_1.png?v=1742549870"
   },
   {
@@ -4122,7 +4062,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-finca-el-pergamino-geisha-natural-lot-2425",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Finca_El_Pergamino_GN_Lot_2425_Box.png?v=1774444747"
   },
   {
@@ -4141,7 +4081,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-finca-el-pergamino-geisha-washed-lot-31325",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/FincaElPergaminoGWLot31325Box.png?v=1774445395"
   },
   {
@@ -4160,7 +4100,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-finca-lorayne-adaura-absolu",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/AdauraAbsolu-01.png?v=1759841317"
   },
   {
@@ -4179,7 +4119,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-finca-los-cenizos-geisha-washed-gw208",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/FincaLosCenizos-GeishaWashedGW208Belt-01.png?v=1761649606"
   },
   {
@@ -4198,7 +4138,7 @@
    "is_new": true,
    "url": "https://archerscoffee.com/products/panama-finca-los-cenizos-gnf-281-niko-lot",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Finca_Los_Cenizos_-_GNF_281_-_Niko_Lot_UP_Box.png?v=1786445926"
   },
   {
@@ -4217,7 +4157,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-finca-los-cenizos-gn-060-planta-lot-10",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/FincaLosCenizosPlantaLot10Box-01.png?v=1750924253"
   },
   {
@@ -4236,7 +4176,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-finca-los-cenizos-gnf-261-lulu-lot",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Finca_Los_Cenizos_-_GNF261_-_Lulu_lot_UP_Box.png?v=1786445926"
   },
   {
@@ -4255,7 +4195,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-finca-los-cenizos-gw268-malagutetto-lot",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Finca_Los_Cenizos_-_GW268_-_Malaguetto_Lot_UP_Box.png?v=1786445926"
   },
   {
@@ -4274,7 +4214,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-finca-nahaliel-geisha-washed-lot-030425",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/UltraPremiumFincaNahaliel-GeishaLot030425-01.png?v=1764494526"
   },
   {
@@ -4293,7 +4233,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-finca-nuguo-geisha-washed-lot-841",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Finca_Nuguo_-_Geisha_Washed_lot_841_Box.png?v=1785312742"
   },
   {
@@ -4312,7 +4252,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-finca-ponderosa-geisha-natural-ox-lactic",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Finca_Ponderosa_OX_Lactic_Box-19.png?v=1741338892"
   },
   {
@@ -4331,7 +4271,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-finca-ponderosa-geisha-natural-ox-lactic-copy",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/FincaPonderosaSFDRDBox-01.png?v=1740053287"
   },
   {
@@ -4350,7 +4290,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-finca-sophia-gn-lot-fs135a25-heritage-collection",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Finca_Sophia_Geisha_Natural_-_FS135A25_Box_0633a7ae-58e3-4f4c-bdb2-3fbd416930fa.png?v=1782976918"
   },
   {
@@ -4369,7 +4309,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-flying-pumas-geisha-honey-anaerobic-lot-26-059",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/FPNLG26059_Box.png?v=1791881848"
   },
   {
@@ -4388,7 +4328,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-flying-pumas-geisha-honey-lot-25064",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Flying_Puma_-_Geisha_Honey_FPNLG25064-01.png?v=1772270159"
   },
   {
@@ -4407,7 +4347,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-flying-pumas-geisha-hybrid-washed-lot-26-018",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/FPNLG26018_Box.png?v=1791879297"
   },
   {
@@ -4426,7 +4366,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-flying-pumas-geisha-hybrid-washed-lot-26-049",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/FPNLG26049_Box.png?v=1791881349"
   },
   {
@@ -4445,7 +4385,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-flying-pumas-geisha-natural-cold-ferment-lot-26-051",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/FPNLG26051_Box.png?v=1791882371"
   },
   {
@@ -4464,7 +4404,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-flying-pumas-natural-cold-ferment-lot-25059",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Flying_Puma_-GEISHA_COLD_FERMENT_FPNL_G25059-01.png?v=1772270826"
   },
   {
@@ -4483,7 +4423,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-gato-grande-cold-ferment-natural",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/gatograndenaturalbox-01_1.png?v=1758287923"
   },
   {
@@ -4502,7 +4442,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-guarumo-coffee-farm-geisha-natural-lot-17125",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Guarumolot07125Box.png?v=1776084295"
   },
   {
@@ -4521,7 +4461,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-hacienda-la-esmeralda-mario-arriba-4-nb",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Hacienda_La_Esmeralda_-_Mario_Arriba_4_NB_Box.png?v=1785510019"
   },
   {
@@ -4540,7 +4480,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/hacienda-la-esmeralda-tomaco-4-anc",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/EsmeraldaTumaco.png?v=1740581126"
   },
   {
@@ -4559,7 +4499,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-hacienda-la-esmeralda-buenos-aires-4nc",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/HLEBenosAires4NCBox.png?v=1784017785"
   },
   {
@@ -4578,7 +4518,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-hacienda-la-esmeralda-cabana-arriba-8nb",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Hacienda_La_Esmeralda_-_Cabana_Arriba_8_NB_Box.png?v=1785509760"
   },
   {
@@ -4597,7 +4537,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-hacienda-la-esmeralda-el-velo-farm-higo-4fb",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Hacienda_La_Esmeralda_-_Higo_4_FB_Box_9bdb3ad8-d391-4e27-baae-e9c0c8cb582c.png?v=1785508914"
   },
   {
@@ -4616,7 +4556,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-hacienda-la-esmeralda-fundador-8-nb",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Hacienda_La_Esmeralda_-_Fundador_8_NB_Box.png?v=1785510360"
   },
   {
@@ -4635,7 +4575,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-hacienda-la-esmeralda-porton-5-anb",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Hacienda_La_Esmeralda_-_Porton_5_ANB_Box.png?v=1785510434"
   },
   {
@@ -4654,7 +4594,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/hartmann-reserve-geisha-washed-2224",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Hartmann2224Box-01_8553b175-a422-4f54-88d0-a7d54f478c53.png?v=1741698282"
   },
   {
@@ -4673,7 +4613,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/hartmann-reserve-geisha-washed-31124",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Hartmann31124Box-01_70f37d35-8ff2-46e3-b0a8-ad53d2ce9281.png?v=1741698424"
   },
   {
@@ -4692,7 +4632,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-janson-family-hacienda-lot-26-127",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/JansonGeishaNatural26-127Box.png?v=1789388938"
   },
   {
@@ -4711,7 +4651,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-janson-family-los-alpes-lot-26-20",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/JansonGeishaNatural26-20Box.png?v=1789476908"
   },
   {
@@ -4730,7 +4670,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-janson-family-lot-alpes-lot-26-68",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/JansonGeishaNatural26-68Box.png?v=1789389532"
   },
   {
@@ -4749,7 +4689,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-janson-family-geisha-washed-los-alpes-lot-407",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Losalpes407BoxMockUp-01_6a664e84-55a7-4cdf-b4b8-2b0a423b1a3b.png?v=1739021491"
   },
   {
@@ -4768,7 +4708,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-janson-family-geisha-honey-los-alpes-lot-503",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Losalpes503BoxMockUp-01_9cb0ea2d-959d-401a-ba0d-f037b47d9a0c.png?v=1739021532"
   },
   {
@@ -4787,7 +4727,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-janson-x-gw-26-191",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/JansonXGW26-191Box.png?v=1789370037"
   },
   {
@@ -4806,7 +4746,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-janson-x-los-alpes-gn-lot-4",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/JansonXLot4Box.png?v=1776583694"
   },
   {
@@ -4825,7 +4765,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-janson-x-geisha-lot-815",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/JansonXLot815Box.png?v=1776583202"
   },
   {
@@ -4844,7 +4784,7 @@
    "is_new": true,
    "url": "https://archerscoffee.com/products/panama-kotowa-coffee-finca-las-brujas-gn-lot-26-4258",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Las_Brujas_Geisha_Natural_Lot_26-4258_Box.png?v=1795429516"
   },
   {
@@ -4863,7 +4803,7 @@
    "is_new": true,
    "url": "https://archerscoffee.com/products/panama-kotowa-coffee-finca-las-brujas-gn-lot-26-4384",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/LasBrujasGeishaNaturalLot_26-4384Box.png?v=1795434668"
   },
   {
@@ -4882,7 +4822,7 @@
    "is_new": true,
    "url": "https://archerscoffee.com/products/panama-kotowa-coffee-finca-las-brujas-gn-lot-26-4399",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/LasBrujasGeishaNaturalLot_26-4399Box.png?v=1795435417"
   },
   {
@@ -4901,7 +4841,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-kotowa-coffee-las-brujas-lot-6934",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/KotowaLasBrujasLot6934Box.png?v=1773819129"
   },
   {
@@ -4920,7 +4860,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-elida-geisha-natural-loma-centro-0124",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Elidageisha_ElidaGeisha0124.png?v=1740580001"
   },
   {
@@ -4939,7 +4879,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-elida-geisha-washed-torre-0324",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Elidageisha_ElidaGeisha0324.png?v=1740580310"
   },
   {
@@ -4958,7 +4898,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-lamastus-family-elida-geisha-vuelta-gn-lot-0325",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Vuelta_Box-01.png?v=1770538176"
   },
   {
@@ -4977,7 +4917,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-lerida-coffee-esplendorosa-estate-geisha-natural-lot-0690",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Lerida_-_Geisha_Natural_0690_Box.png?v=1787571976"
   },
   {
@@ -4996,7 +4936,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-lerida-coffee-estate-geisha-honey-lot-07901-cold-room-drying",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Lerida-_Geisha_Honey_07901_Box.png?v=1787571977"
   },
   {
@@ -5015,7 +4955,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-lerida-coffee-estate-geisha-natural-lot-0746-cold-room-drying",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Lerida_-_Geisha_Natural_0746_Box.png?v=1787571977"
   },
   {
@@ -5034,7 +4974,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-lerida-coffee-estate-geisha-natural-waterfall-lot-0486",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Lerida_Estate_-_Geisha_Waterfall_Natural_Lot_0486_Box.png?v=1778162618"
   },
   {
@@ -5053,7 +4993,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-lerida-coffee-estate-geisha-washed-lot-0774-cold-room-drying",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Lerida_-_Geisha_Washed_0774_Box.png?v=1787571977"
   },
   {
@@ -5072,7 +5012,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-los-lajones-bambu-geisha-washed-lot-20c",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/LosLajonesBambu20CBox-01.png?v=1740037324"
   },
   {
@@ -5091,7 +5031,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-los-lajones-bambu-geisha-washed-lot-26c",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/LosLajonesBambu26CBox-01.png?v=1740038672"
   },
   {
@@ -5110,7 +5050,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-los-lajones-bambo-geisha-washed-lot-8-ab",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/HiUCoffee-LosLajonesGW-lot8ABBox-01.png?v=1772960094"
   },
   {
@@ -5129,7 +5069,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-lost-origin-altieri-coffee-chombi-yeast-inoculation-for-release",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Lost_Origin_Chombi_UP_Box-01_1.png?v=1762349221"
   },
   {
@@ -5148,7 +5088,7 @@
    "is_new": true,
    "url": "https://archerscoffee.com/products/panama-lost-origin-finca-talamanca-washed-yeast-inoculation",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/LostOriginDINU_GEIS_180_313Box.png?v=1796995023"
   },
   {
@@ -5167,7 +5107,7 @@
    "is_new": true,
    "url": "https://archerscoffee.com/products/panama-lost-origin-finca-gales-natural-yeast-inoculation",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/LostOriginMOES_GEIS_205_363UPBox.png?v=1796996186"
   },
   {
@@ -5186,7 +5126,7 @@
    "is_new": true,
    "url": "https://archerscoffee.com/products/panama-lost-origin-finca-talamanca-natural-yeast-inoculation",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/LostOriginDINU_GEIS_210_376UPBox.png?v=1796998638"
   },
   {
@@ -5205,7 +5145,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-lost-origin-la-estrella-yeast-inoculation-for-release",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/LostOriginLaEstrellaBox-01.png?v=1762348411"
   },
   {
@@ -5224,7 +5164,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-mi-finquita-hartman-reserve-gn-wineglobe-lot-10325",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/MiFinquitaWineglobe10325Box.png?v=1776148769"
   },
   {
@@ -5243,7 +5183,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/mi-finquita-lot-cima",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/MiFInquitaCIMABox-01.png?v=1740053660"
   },
   {
@@ -5262,7 +5202,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-michella-estate-typica-washed-finca-lerida",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Archers-Coffee-Panama-Michella-Estate-Typica-Lerida.png?v=1716895836"
   },
   {
@@ -5281,7 +5221,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-mil-cumbres-gil-gw-lot-2",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/MilCumbresGILGWLot2Box-01.png?v=1750948900"
   },
   {
@@ -5300,7 +5240,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-mil-cumbres-lot-omo-0702-geisha-washed",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/MilCumbresLotOMO0702Box.png?v=1729784144"
   },
   {
@@ -5319,7 +5259,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-mil-cumbres-omo-gn-lot-1201",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/MilCumbres1201Box-01.png?v=1750944052"
   },
   {
@@ -5338,7 +5278,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-project-hachi-rocky-mountain-hatsuko",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/ProjectHachiHatsukoBox-01.png?v=1751179344"
   },
   {
@@ -5357,7 +5297,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-santamaria-estate-geisha-df-washed",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/SantamariaGeishaDFWashedBlackBox-01.png?v=1750928256"
   },
   {
@@ -5376,7 +5316,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-santamaria-estate-geisha-honey",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Santamaria_Geisha_Honey_Box-01.png?v=1752229907"
   },
   {
@@ -5395,7 +5335,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-santamaria-estate-geisha-washed-lot-7",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/SantamariaGWBox.png?v=1773751171"
   },
   {
@@ -5414,7 +5354,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-spectrum",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/ArchersCoffeeSavageCoffeesSpectrum.png?v=1695978195"
   },
   {
@@ -5433,7 +5373,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-symbiosis",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/ArchersCoffeeIrisEstateSymbiosis.png?v=1695978186"
   },
   {
@@ -5452,7 +5392,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-symmetry",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/ArchersCoffeeIrisEstateSymmetry.png?v=1695978151"
   },
   {
@@ -5471,7 +5411,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/panama-teirra-blanca-c2-geisha-washed",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/TierraC5WashedBox-01.png?v=1756472771"
   },
   {
@@ -5490,7 +5430,7 @@
    "is_new": true,
    "url": "https://archerscoffee.com/products/philippines-boy-javier-bukidnon-liberica",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/PhilippinesBukidnon-LibericaBlackBag.png?v=1794580444"
   },
   {
@@ -5509,7 +5449,7 @@
    "is_new": true,
    "url": "https://archerscoffee.com/products/south-africa-sukkot-coffee-coffea-racemosa",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/South_Africa_UP_50g_Box_b69f7917-947a-4af7-b545-ff766533926c.png?v=1796223330"
   },
   {
@@ -5528,7 +5468,7 @@
    "is_new": true,
    "url": "https://archerscoffee.com/products/usa-california-frinj-coffee-condor-ridge-ranch-catisic-yeast-washed",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/CondorRidgeRanch-CA_Catisic50gBox.png?v=1796796077"
   },
   {
@@ -5547,7 +5487,7 @@
    "is_new": true,
    "url": "https://archerscoffee.com/products/usa-california-frinj-coffee-condor-ridge-ranch-geisha-classic-washed",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/CondorRidgeRanch-CA_GeishaClassicWashed50gBox.png?v=1796795121"
   },
   {
@@ -5566,7 +5506,7 @@
    "is_new": true,
    "url": "https://archerscoffee.com/products/usa-california-frinj-coffee-condor-ridge-ranch-laurina-yeast-washed",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/CondorRidgeRanch-CA_Laurina50gBox.png?v=1796795497"
   },
   {
@@ -5585,7 +5525,7 @@
    "is_new": true,
    "url": "https://archerscoffee.com/products/usa-california-frinj-coffee-jk-ranch-caturra",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/JKRanch-CA_Caturra50gBox.png?v=1796795726"
   },
   {
@@ -5604,7 +5544,7 @@
    "is_new": true,
    "url": "https://archerscoffee.com/products/usa-california-frinj-coffee-silent-springs-geisha-yeast-washed",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/SilentSprings-CA_GeishaYeastWashed50gBox.png?v=1796794792"
   },
   {
@@ -5623,7 +5563,7 @@
    "is_new": true,
    "url": "https://archerscoffee.com/products/usa-california-frinj-coffee-silent-springs-laurina-yeast-washed",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/SilentSprings-CA_Laurina50gBox.png?v=1796796381"
   },
   {
@@ -5642,7 +5582,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/usa-california-frinj-coffee-vedder-ranch-geisha-classic-washed",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Ultra_Premium_Vedder_Ranch_-_CA_Geisha_Box.png?v=1781334483"
   },
   {
@@ -5661,7 +5601,7 @@
    "is_new": false,
    "url": "https://archerscoffee.com/products/yemen-east-haraz-wadi-al-salon",
    "url_verified": true,
-   "last_updated": "2026-12-11",
+   "last_updated": "2026-12-12",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Yemen_Wadi_Al_Sallol_Box_1.png?v=1784020365"
   }
  ]
