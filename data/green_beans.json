@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-15T20:03:48",
+  "updated_at": "2026-12-16T12:07:43",
   "note": "Green beans: beans mentah, untuk roaster. Shrub/C2C per lb USD; Ecofarm per pack CNY",
   "sources": [
    "sweetmarias.com (Coffee Shrub)",
@@ -6244,6 +6244,21 @@
    "url_verified": false
   },
   {
+   "lot": "2026空运 巴拿马 烈焰庄园 Malaguetto BW156波旁水洗SHB",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Panama",
+   "process": "Bourbon · Washed",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥720 / pack",
+   "price_cny": 720.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/MVpvUkZYa1p2M05HM0pxZWJZdStYUT09.htm",
+   "url_verified": false
+  },
+  {
    "lot": "2026海运埃塞 西尔西 加拉科尼 埃塞原生种日晒 G1",
    "roaster": "Ecofarm 意可坊",
    "origin": "Ethiopia",
@@ -6361,21 +6376,6 @@
    "price_cny": 2250.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/ZnlSYWV0NW1Wdkwrb2o5TzViK0k0UT09.htm",
-   "url_verified": false
-  },
-  {
-   "lot": "2026 哥斯达黎加 波西米亚庄园 M-0941 H-10 红蜜",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Costa Rica",
-   "process": "Red honey",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥112 / pack",
-   "price_cny": 112.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/SGwxcXk1OWxzajR5c2Z1RnB2a2tjZz09.htm",
    "url_verified": false
   },
   {
