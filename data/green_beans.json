@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-16T12:07:43",
+  "updated_at": "2026-12-17T06:55:16",
   "note": "Green beans: beans mentah, untuk roaster. Shrub/C2C per lb USD; Ecofarm per pack CNY",
   "sources": [
    "sweetmarias.com (Coffee Shrub)",
@@ -1095,12 +1095,33 @@
    "roaster": "Coffee Shrub",
    "origin": "Ethiopia",
    "process": "Wet Process (Washed)",
-   "tasting_notes": [],
+   "tasting_notes": [
+    "Floral",
+    "Honey",
+    "Passion Fruit"
+   ],
    "score": 88.0,
    "arrival": "Sep 2024",
    "price_per_lb": 7.95,
    "currency": "USD",
    "url": "https://www.sweetmarias.com/products/ethiopia-agaro-kenisa-8062",
+   "url_verified": false
+  },
+  {
+   "lot": "Ethiopia Birhan Cosmetics Gedeb Sike",
+   "roaster": "Coffee Shrub",
+   "origin": "Ethiopia",
+   "process": "Wet Process (Washed)",
+   "tasting_notes": [
+    "Floral",
+    "Honey",
+    "Passion Fruit"
+   ],
+   "score": 93.0,
+   "arrival": "Oct 2026",
+   "price_per_lb": 9.75,
+   "currency": "USD",
+   "url": "https://www.sweetmarias.com/products/ethiopia-birhan-cosmetics-gedeb-sike-8825",
    "url_verified": false
   },
   {
@@ -1392,8 +1413,7 @@
    "tasting_notes": [
     "Dark Berries",
     "Dried Peach",
-    "Chocolate Truffle",
-    "Tropical Fruits"
+    "Chocolate Truffle"
    ],
    "score": 91.8,
    "arrival": "Aug 2026",
@@ -1410,7 +1430,8 @@
    "tasting_notes": [
     "Tropical Fruits",
     "Rue Herb",
-    "Bergamot Citrus"
+    "Bergamot Citrus",
+    "Citrus"
    ],
    "score": 94.0,
    "arrival": "Sep 2025",
@@ -1734,11 +1755,7 @@
    "roaster": "Coffee Shrub",
    "origin": "Ethiopia",
    "process": "Wet Process (Washed)",
-   "tasting_notes": [
-    "Fragrant Honey",
-    "Cherry Blossom",
-    "Ginger"
-   ],
+   "tasting_notes": [],
    "score": 93.5,
    "arrival": "Sep 2025",
    "price_per_lb": 9.85,
@@ -1754,7 +1771,8 @@
    "tasting_notes": [
     "Fragrant Honey",
     "Cherry Blossom",
-    "Ginger"
+    "Ginger",
+    "Honey"
    ],
    "score": 92.2,
    "arrival": "Jul 2026",
@@ -2095,8 +2113,7 @@
    "tasting_notes": [
     "Vanilla Caramel",
     "Milk Chocolate",
-    "Golden Raisin",
-    "Snickerdoodle"
+    "Golden Raisin"
    ],
    "score": 87.8,
    "arrival": "Jun 2026",
@@ -2460,7 +2477,11 @@
    "roaster": "Coffee Shrub",
    "origin": "Honduras",
    "process": "Wet Process (Washed)",
-   "tasting_notes": [],
+   "tasting_notes": [
+    "Wild Berry",
+    "Dark Cocoa",
+    "Thick Body"
+   ],
    "score": 86.5,
    "arrival": "Dec 2025",
    "price_per_lb": 9.45,
@@ -2796,8 +2817,7 @@
    "tasting_notes": [
     "Date Sugar",
     "Canned Plum",
-    "Moderate Acidity",
-    "Black Currant"
+    "Moderate Acidity"
    ],
    "score": 88.5,
    "arrival": "Jul 2026",
@@ -3022,13 +3042,31 @@
     "Citrus",
     "Raw Sugar",
     "Darjeeling Tea",
-    "Grape"
+    "Rapadura Sugar"
    ],
    "score": 90.5,
    "arrival": "Aug 2026",
    "price_per_lb": 10.15,
    "currency": "USD",
    "url": "https://www.sweetmarias.com/products/kenya-nyeri-mahiga-aa-8767",
+   "url_verified": false
+  },
+  {
+   "lot": "Kenya Nyeri Rukira AB",
+   "roaster": "Coffee Shrub",
+   "origin": "Kenya",
+   "process": "Wet Process Kenya Type",
+   "tasting_notes": [
+    "Rapadura Sugar",
+    "Blackberry Tea",
+    "Tannic Finish",
+    "Grape"
+   ],
+   "score": 89.1,
+   "arrival": "Aug 2026",
+   "price_per_lb": 9.65,
+   "currency": "USD",
+   "url": "https://www.sweetmarias.com/products/kenya-nyeri-rukira-ab-8771",
    "url_verified": false
   },
   {
@@ -3129,8 +3167,7 @@
    "tasting_notes": [
     "Raw Sugar",
     "Dark Cocoa",
-    "Walnut Oil",
-    "Cocoa"
+    "Walnut Oil"
    ],
    "score": 86.8,
    "arrival": "Sep 2026",
@@ -3165,7 +3202,8 @@
    "tasting_notes": [
     "Dried Berry",
     "Fermented Fruit",
-    "Tannic"
+    "Tannic",
+    "Brown Sugar"
    ],
    "score": 88.0,
    "arrival": "Aug 2025",
@@ -3486,8 +3524,7 @@
    "tasting_notes": [
     "Maple",
     "Buckwheat",
-    "Lemon Juice",
-    "Butterscotch"
+    "Lemon Juice"
    ],
    "score": 89.1,
    "arrival": "Dec 2024",
@@ -3844,8 +3881,7 @@
    "tasting_notes": [
     "Bittersweet Cocoa",
     "Rustic Sweetness",
-    "Dried Fruit",
-    "Classic Balance"
+    "Dried Fruit"
    ],
    "score": 88.2,
    "arrival": null,
@@ -3880,7 +3916,8 @@
    "tasting_notes": [
     "Chocolate Orange",
     "Berry-toned",
-    "Creamy Texture"
+    "Creamy Texture",
+    "Balanced Bittersweets"
    ],
    "score": 90.6,
    "arrival": null,
@@ -6079,21 +6116,6 @@
    "url_verified": false
   },
   {
-   "lot": "2026空运 哥斯达黎加 沃庄园 Lot 61 瑰夏 黑蜜处理 SHB",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Costa Rica",
-   "process": "Geisha · Black honey",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥430 / pack",
-   "price_cny": 430.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/T2pabXN6R1M1VzE4QVFUMndzSHVCQT09.htm",
-   "url_verified": false
-  },
-  {
    "lot": "2026空运 巴拿马 萨维奇 伊利斯/摩根 瑰夏",
    "roaster": "Ecofarm 意可坊",
    "origin": "Panama",
@@ -6229,6 +6251,21 @@
    "url_verified": false
   },
   {
+   "lot": "2026 洪都拉斯 甜橙庄园 红卡杜艾 日晒 SHG",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Honduras",
+   "process": "Catuai · Natural",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥130 / pack",
+   "price_cny": 130.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/Rml6bnEvNWN6c1lxYXF5WG4wY0hxQT09.htm",
+   "url_verified": false
+  },
+  {
    "lot": "2026空运 巴拿马 芭芭拉庄园 薄雾 Lot11 瑰夏 水洗 SHB",
    "roaster": "Ecofarm 意可坊",
    "origin": "Panama",
@@ -6289,7 +6326,7 @@
    "url_verified": false
   },
   {
-   "lot": "2026 洪都拉斯 花园庄园 Ihcafe 90 日晒 SHG",
+   "lot": "2026 洪都拉斯 花园庄园 Ihcafe 90 \u0000日晒 SHG",
    "roaster": "Ecofarm 意可坊",
    "origin": "Honduras",
    "process": "Ihcafe 90 · Natural",
