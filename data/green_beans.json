@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-18T06:18:13",
+  "updated_at": "2026-12-19T05:57:39",
   "note": "Green beans: beans mentah, untuk roaster. Shrub/C2C per lb USD; Ecofarm per pack CNY",
   "sources": [
    "sweetmarias.com (Coffee Shrub)",
@@ -546,13 +546,31 @@
     "Honey",
     "Tangy Citrus",
     "Dutch Cocoa",
-    "Chocolate Malt"
+    "Caramel"
    ],
    "score": 88.6,
    "arrival": "Nov 2025",
    "price_per_lb": 9.75,
    "currency": "USD",
    "url": "https://www.sweetmarias.com/products/colombia-inza-veredas-vecinas-8526",
+   "url_verified": false
+  },
+  {
+   "lot": "Colombia Loma Verde EA Decaf",
+   "roaster": "Coffee Shrub",
+   "origin": "Colombia",
+   "process": "EA Decaf",
+   "tasting_notes": [
+    "Caramel",
+    "Molasses Bread",
+    "Dark Cocoa",
+    "Chocolate Malt"
+   ],
+   "score": 87.2,
+   "arrival": "Dec 2026",
+   "price_per_lb": 9.25,
+   "currency": "USD",
+   "url": "https://www.sweetmarias.com/products/colombia-loma-verde-ea-decaf-8922",
    "url_verified": false
   },
   {
@@ -689,8 +707,7 @@
    "tasting_notes": [
     "Intensely Fruited",
     "Peach Brandy",
-    "Pomegranate Molasses",
-    "Caramel"
+    "Pomegranate Molasses"
    ],
    "score": 87.3,
    "arrival": "Aug 2026",
@@ -707,7 +724,8 @@
    "tasting_notes": [
     "Caramel",
     "Clove Spices",
-    "Baking Cocoa"
+    "Baking Cocoa",
+    "Unsulfured Apricot"
    ],
    "score": 87.5,
    "arrival": "Jul 2025",
@@ -928,24 +946,6 @@
    "price_per_lb": 9.25,
    "currency": "USD",
    "url": "https://www.sweetmarias.com/products/el-salvador-dry-process-el-carmen-pacamara-8993",
-   "url_verified": false
-  },
-  {
-   "lot": "El Salvador Dry Process Miravalles Pacamara",
-   "roaster": "Coffee Shrub",
-   "origin": "El Salvador",
-   "process": "Dry Process (Natural)",
-   "tasting_notes": [
-    "Burnt Sugar",
-    "Dried Date",
-    "Cocoa",
-    "Burnt Sugar"
-   ],
-   "score": 87.7,
-   "arrival": "Jun 2026",
-   "price_per_lb": 8.75,
-   "currency": "USD",
-   "url": "https://www.sweetmarias.com/products/el-salvador-dry-process-miravalles-pacamara-8667",
    "url_verified": false
   },
   {
@@ -3574,15 +3574,33 @@
    "origin": "Indonesia",
    "process": "Wet Hulled (Giling Basah)",
    "tasting_notes": [
-    "Pungent Spices",
-    "Stewed Fruits",
-    "Big Body"
+    "Chocolate Muffin",
+    "Stewed Plum",
+    "Dried Herb"
    ],
    "score": 87.7,
    "arrival": "Dec 2025",
    "price_per_lb": 8.45,
    "currency": "USD",
    "url": "https://www.sweetmarias.com/products/sulawesi-wet-hulled-toraja-pango-pango-8568",
+   "url_verified": false
+  },
+  {
+   "lot": "Sumatra Anaerobic Honey Sesongot",
+   "roaster": "Coffee Shrub",
+   "origin": "Indonesia",
+   "process": "Anaerobic",
+   "tasting_notes": [
+    "Chocolate Muffin",
+    "Stewed Plum",
+    "Dried Herb",
+    "Pungent Spices"
+   ],
+   "score": 87.5,
+   "arrival": "Oct 2026",
+   "price_per_lb": 9.85,
+   "currency": "USD",
+   "url": "https://www.sweetmarias.com/products/sumatra-anaerobic-honey-sesongot-8834",
    "url_verified": false
   },
   {
@@ -3863,8 +3881,7 @@
    "tasting_notes": [
     "Creamy Body",
     "Pungent Cocoa",
-    "Caramel",
-    "Bittersweet Cocoa"
+    "Caramel"
    ],
    "score": 86.6,
    "arrival": null,
@@ -3881,7 +3898,8 @@
    "tasting_notes": [
     "Bittersweet Cocoa",
     "Rustic Sweetness",
-    "Dried Fruit"
+    "Dried Fruit",
+    "Classic Balance"
    ],
    "score": 88.2,
    "arrival": null,
@@ -5824,8 +5842,8 @@
    "score": null,
    "arrival": null,
    "price_per_lb": null,
-   "price_display": "¥320 / pack",
-   "price_cny": 320.0,
+   "price_display": "¥390 / pack",
+   "price_cny": 390.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/WnU1blNFejl6bUtqWGszNGZWdnF0QT09.htm",
    "url_verified": false
@@ -5951,6 +5969,21 @@
    "url_verified": false
   },
   {
+   "lot": "2026空运埃塞西达摩埃托伯乐 74110&74158 72h厌氧日晒G1",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Ethiopia",
+   "process": "74158 · Anaerobic natural",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥285 / pack",
+   "price_cny": 285.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/SEpzVmltV3VvMjFESTVuYUY0ZHBaZz09.htm",
+   "url_verified": false
+  },
+  {
    "lot": "2026空运 埃塞俄比亚 西达摩 埃托 伯纳 74158 蜜处理 G1",
    "roaster": "Ecofarm 意可坊",
    "origin": "Ethiopia",
@@ -6071,7 +6104,7 @@
    "url_verified": false
   },
   {
-   "lot": "2026巴拿马Lamastus艾力达庄园 #060226 卡杜艾 日晒 SHB",
+   "lot": "2026巴拿马Lamastus艾力达庄\u0000\u0000园 #060226 卡杜艾 日晒 SHB",
    "roaster": "Ecofarm 意可坊",
    "origin": "Panama",
    "process": "Catuai · Natural",
@@ -6113,6 +6146,21 @@
    "price_cny": 420.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/am5PRGxwUS9LUm0zbUcrUUVGUEZHQT09.htm",
+   "url_verified": false
+  },
+  {
+   "lot": "2026空运 哥斯达黎加 沃庄园 Lot 61 瑰夏 黑蜜处理 SHB",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Costa Rica",
+   "process": "Geisha · Black honey",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥430 / pack",
+   "price_cny": 430.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/T2pabXN6R1M1VzE4QVFUMndzSHVCQT09.htm",
    "url_verified": false
   },
   {
@@ -6191,21 +6239,6 @@
    "url_verified": false
   },
   {
-   "lot": "2026巴拿马 圣特蕾莎庄园 卡杜拉&卡杜艾 水洗 SHB",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Panama",
-   "process": "Catuai · Washed",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥135 / pack",
-   "price_cny": 135.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/RzRPY3NCVWZnUFRCd0JwcXdOa0w4UT09.htm",
-   "url_verified": false
-  },
-  {
    "lot": "2026空运 巴拿马 飞豹庄园 捷豹/豹猫/小狮 瑰夏",
    "roaster": "Ecofarm 意可坊",
    "origin": "Panama",
@@ -6248,21 +6281,6 @@
    "price_cny": 1040.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/ZG4rU21IakFXNEdXSDB4bmZMSXc3dz09.htm",
-   "url_verified": false
-  },
-  {
-   "lot": "2026 洪都拉斯 甜橙庄园 红卡杜艾 日晒 SHG",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Honduras",
-   "process": "Catuai · Natural",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥130 / pack",
-   "price_cny": 130.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/Rml6bnEvNWN6c1lxYXF5WG4wY0hxQT09.htm",
    "url_verified": false
   },
   {
@@ -6326,7 +6344,7 @@
    "url_verified": false
   },
   {
-   "lot": "2026 洪都拉斯 花园庄园 Ihcafe 90 \u0000日晒 SHG",
+   "lot": "2026 洪都拉斯 花园庄园 Ihcafe 90 日晒 SHG",
    "roaster": "Ecofarm 意可坊",
    "origin": "Honduras",
    "process": "Ihcafe 90 · Natural",

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-18T06:17:39",
+  "updated_at": "2026-12-19T05:57:07",
   "seller": "Nanjing Eco Farm Trading Co., Ltd. (南京意可坊进出口贸易有限公司)",
   "note": "Green beans per pack (bukan per lb) — harga Taobao apa adanya, CNY",
   "sources": [
@@ -227,8 +227,8 @@
    "score": null,
    "arrival": null,
    "price_per_lb": null,
-   "price_display": "¥320 / pack",
-   "price_cny": 320.0,
+   "price_display": "¥390 / pack",
+   "price_cny": 390.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/WnU1blNFejl6bUtqWGszNGZWdnF0QT09.htm",
    "url_verified": false
@@ -354,6 +354,21 @@
    "url_verified": false
   },
   {
+   "lot": "2026空运埃塞西达摩埃托伯乐 74110&74158 72h厌氧日晒G1",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Ethiopia",
+   "process": "74158 · Anaerobic natural",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥285 / pack",
+   "price_cny": 285.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/SEpzVmltV3VvMjFESTVuYUY0ZHBaZz09.htm",
+   "url_verified": false
+  },
+  {
    "lot": "2026空运 埃塞俄比亚 西达摩 埃托 伯纳 74158 蜜处理 G1",
    "roaster": "Ecofarm 意可坊",
    "origin": "Ethiopia",
@@ -474,7 +489,7 @@
    "url_verified": false
   },
   {
-   "lot": "2026巴拿马Lamastus艾力达庄园 #060226 卡杜艾 日晒 SHB",
+   "lot": "2026巴拿马Lamastus艾力达庄\u0000\u0000园 #060226 卡杜艾 日晒 SHB",
    "roaster": "Ecofarm 意可坊",
    "origin": "Panama",
    "process": "Catuai · Natural",
@@ -516,6 +531,21 @@
    "price_cny": 420.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/am5PRGxwUS9LUm0zbUcrUUVGUEZHQT09.htm",
+   "url_verified": false
+  },
+  {
+   "lot": "2026空运 哥斯达黎加 沃庄园 Lot 61 瑰夏 黑蜜处理 SHB",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Costa Rica",
+   "process": "Geisha · Black honey",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥430 / pack",
+   "price_cny": 430.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/T2pabXN6R1M1VzE4QVFUMndzSHVCQT09.htm",
    "url_verified": false
   },
   {
@@ -594,21 +624,6 @@
    "url_verified": false
   },
   {
-   "lot": "2026巴拿马 圣特蕾莎庄园 卡杜拉&卡杜艾 水洗 SHB",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Panama",
-   "process": "Catuai · Washed",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥135 / pack",
-   "price_cny": 135.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/RzRPY3NCVWZnUFRCd0JwcXdOa0w4UT09.htm",
-   "url_verified": false
-  },
-  {
    "lot": "2026空运 巴拿马 飞豹庄园 捷豹/豹猫/小狮 瑰夏",
    "roaster": "Ecofarm 意可坊",
    "origin": "Panama",
@@ -651,21 +666,6 @@
    "price_cny": 1040.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/ZG4rU21IakFXNEdXSDB4bmZMSXc3dz09.htm",
-   "url_verified": false
-  },
-  {
-   "lot": "2026 洪都拉斯 甜橙庄园 红卡杜艾 日晒 SHG",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Honduras",
-   "process": "Catuai · Natural",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥130 / pack",
-   "price_cny": 130.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/Rml6bnEvNWN6c1lxYXF5WG4wY0hxQT09.htm",
    "url_verified": false
   },
   {
@@ -729,7 +729,7 @@
    "url_verified": false
   },
   {
-   "lot": "2026 洪都拉斯 花园庄园 Ihcafe 90 \u0000日晒 SHG",
+   "lot": "2026 洪都拉斯 花园庄园 Ihcafe 90 日晒 SHG",
    "roaster": "Ecofarm 意可坊",
    "origin": "Honduras",
    "process": "Ihcafe 90 · Natural",
