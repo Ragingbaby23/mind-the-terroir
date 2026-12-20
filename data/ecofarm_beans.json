@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-19T05:57:07",
+  "updated_at": "2026-12-20T05:56:40",
   "seller": "Nanjing Eco Farm Trading Co., Ltd. (南京意可坊进出口贸易有限公司)",
   "note": "Green beans per pack (bukan per lb) — harga Taobao apa adanya, CNY",
   "sources": [
@@ -444,6 +444,21 @@
    "url_verified": false
   },
   {
+   "lot": "2026 哥伦比亚 西班牙庄园 瑰夏 双重发酵水洗",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Colombia",
+   "process": "Geisha · Double-ferment washed",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥280 / pack",
+   "price_cny": 280.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/K0R5ZnNxekRBSkxzZWh4S29qUjIwdz09.htm",
+   "url_verified": false
+  },
+  {
    "lot": "2026 巴拿马 蕾莉达 米切拉庄园 #0625 卡杜艾 水洗 SHB",
    "roaster": "Ecofarm 意可坊",
    "origin": "Panama",
@@ -489,7 +504,7 @@
    "url_verified": false
   },
   {
-   "lot": "2026巴拿马Lamastus艾力达庄\u0000\u0000园 #060226 卡杜艾 日晒 SHB",
+   "lot": "2026巴拿马Lamastus艾力达庄园 #060226 卡杜艾 日晒 SHB",
    "roaster": "Ecofarm 意可坊",
    "origin": "Panama",
    "process": "Catuai · Natural",
@@ -681,21 +696,6 @@
    "price_cny": 620.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/aTJ2R2JtczR6azBnbjFpTkVuM0lhdz09.htm",
-   "url_verified": false
-  },
-  {
-   "lot": "2026空运 巴拿马 烈焰庄园 Malaguetto BW156波旁水洗SHB",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Panama",
-   "process": "Bourbon · Washed",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥720 / pack",
-   "price_cny": 720.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/MVpvUkZYa1p2M05HM0pxZWJZdStYUT09.htm",
    "url_verified": false
   },
   {
