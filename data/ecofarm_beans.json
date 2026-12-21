@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-20T05:56:40",
+  "updated_at": "2026-12-21T06:56:48",
   "seller": "Nanjing Eco Farm Trading Co., Ltd. (南京意可坊进出口贸易有限公司)",
   "note": "Green beans per pack (bukan per lb) — harga Taobao apa adanya, CNY",
   "sources": [
@@ -339,6 +339,21 @@
    "url_verified": false
   },
   {
+   "lot": "2026肯尼亚 咖穆古 SL28&鲁伊鲁11&巴蒂安 水洗AA",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Kenya",
+   "process": "SL28 · Washed",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥145 / pack",
+   "price_cny": 145.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/NGZCRmtlZXVJT1V2bWZwTU5uYVRtdz09.htm",
+   "url_verified": false
+  },
+  {
    "lot": "2026肯尼亚 佳琪莎 SL28&SL34&鲁伊鲁11 水洗 AA",
    "roaster": "Ecofarm 意可坊",
    "origin": "Kenya",
@@ -636,6 +651,21 @@
    "price_cny": 1590.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/UkR0TGh1dUFLdWxRdzJ4WE5GN29Kdz09.htm",
+   "url_verified": false
+  },
+  {
+   "lot": "2026巴拿马 圣特蕾莎庄园 卡杜拉&卡杜艾 水洗 SHB",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Panama",
+   "process": "Catuai · Washed",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥135 / pack",
+   "price_cny": 135.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/RzRPY3NCVWZnUFRCd0JwcXdOa0w4UT09.htm",
    "url_verified": false
   },
   {
