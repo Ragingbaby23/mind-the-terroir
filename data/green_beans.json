@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-21T06:57:15",
+  "updated_at": "2026-12-22T07:21:55",
   "note": "Green beans: beans mentah, untuk roaster. Shrub/C2C per lb USD; Ecofarm per pack CNY",
   "sources": [
    "sweetmarias.com (Coffee Shrub)",
@@ -3630,31 +3630,13 @@
     "Fermented Banana",
     "Spiced Rum",
     "Burnt Sugars",
-    "Brown Rice Syrup"
+    "Palm Sugar"
    ],
    "score": 89.5,
    "arrival": "Jun 2025",
    "price_per_lb": 9.55,
    "currency": "USD",
    "url": "https://www.sweetmarias.com/products/sumatra-dry-process-ribang-gayo-8331",
-   "url_verified": false
-  },
-  {
-   "lot": "Sumatra Giling Basah Sesongot",
-   "roaster": "Coffee Shrub",
-   "origin": "Indonesia",
-   "process": "Wet Hulled (Giling Basah)",
-   "tasting_notes": [
-    "Brown Rice Syrup",
-    "Bittersweet",
-    "Earth Tones",
-    "Palm Sugar"
-   ],
-   "score": 87.3,
-   "arrival": "Oct 2026",
-   "price_per_lb": 9.45,
-   "currency": "USD",
-   "url": "https://www.sweetmarias.com/products/sumatra-giling-basah-sesongot-8832",
    "url_verified": false
   },
   {
@@ -3881,7 +3863,8 @@
    "tasting_notes": [
     "Creamy Body",
     "Pungent Cocoa",
-    "Caramel"
+    "Caramel",
+    "Bittersweet Cocoa"
    ],
    "score": 86.6,
    "arrival": null,
@@ -3898,8 +3881,7 @@
    "tasting_notes": [
     "Bittersweet Cocoa",
     "Rustic Sweetness",
-    "Dried Fruit",
-    "Classic Balance"
+    "Dried Fruit"
    ],
    "score": 88.2,
    "arrival": null,
@@ -5954,21 +5936,6 @@
    "url_verified": false
   },
   {
-   "lot": "2026肯尼亚 咖穆古 SL28&鲁伊鲁11&巴蒂安 水洗AA",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Kenya",
-   "process": "SL28 · Washed",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥145 / pack",
-   "price_cny": 145.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/NGZCRmtlZXVJT1V2bWZwTU5uYVRtdz09.htm",
-   "url_verified": false
-  },
-  {
    "lot": "2026肯尼亚 佳琪莎 SL28&SL34&鲁伊鲁11 水洗 AA",
    "roaster": "Ecofarm 意可坊",
    "origin": "Kenya",
@@ -6074,21 +6041,6 @@
    "url_verified": false
   },
   {
-   "lot": "2026 哥伦比亚 西班牙庄园 瑰夏 双重发酵水洗",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Colombia",
-   "process": "Geisha · Double-ferment washed",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥280 / pack",
-   "price_cny": 280.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/K0R5ZnNxekRBSkxzZWh4S29qUjIwdz09.htm",
-   "url_verified": false
-  },
-  {
    "lot": "2026 巴拿马 蕾莉达 米切拉庄园 #0625 卡杜艾 水洗 SHB",
    "roaster": "Ecofarm 意可坊",
    "origin": "Panama",
@@ -6134,7 +6086,7 @@
    "url_verified": false
   },
   {
-   "lot": "2026巴拿马Lamastus艾力达庄园 #060226 卡杜艾 日晒 SHB",
+   "lot": "2026巴拿马Lamastus艾力达庄\u0000\u0000园 #060226 卡杜艾 日晒 SHB",
    "roaster": "Ecofarm 意可坊",
    "origin": "Panama",
    "process": "Catuai · Natural",
@@ -6251,21 +6203,6 @@
    "price_cny": 400.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/STlkeUJNblZWK2R5aldqQ3JuMlF6dz09.htm",
-   "url_verified": false
-  },
-  {
-   "lot": "2026空运 巴拿马 阿布庄园 瑰夏",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Panama",
-   "process": "Geisha",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥1590 / pack",
-   "price_cny": 1590.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/UkR0TGh1dUFLdWxRdzJ4WE5GN29Kdz09.htm",
    "url_verified": false
   },
   {
@@ -6416,6 +6353,21 @@
    "price_cny": 510.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/aEJ4c2ZwelV4SmtUbUtPbmFWTEs4dz09.htm",
+   "url_verified": false
+  },
+  {
+   "lot": "26空运哥伦比亚希望庄园单一系列波多西MC4604粉波旁水洗",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Colombia",
+   "process": "Bourbon · Washed",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥420 / pack",
+   "price_cny": 420.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/Uk5Sb0tKa1JIL0ExTzVvRWdTcVVvQT09.htm",
    "url_verified": false
   },
   {
