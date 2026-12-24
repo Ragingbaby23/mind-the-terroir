@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-23T06:55:37",
+  "updated_at": "2026-12-24T07:05:36",
   "seller": "Nanjing Eco Farm Trading Co., Ltd. (南京意可坊进出口贸易有限公司)",
   "note": "Green beans per pack (bukan per lb) — harga Taobao apa adanya, CNY",
   "sources": [
@@ -324,6 +324,21 @@
    "url_verified": false
   },
   {
+   "lot": "2026肯尼亚 多多莫 SL28&鲁伊鲁 11&巴蒂安 水洗AB",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Kenya",
+   "process": "SL28 · Washed",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥125 / pack",
+   "price_cny": 125.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/NElBbmVXbnExVDh5T011eTJzZmFVQT09.htm",
+   "url_verified": false
+  },
+  {
    "lot": "2026肯尼亚 马赛 SL28&SL34&鲁伊鲁 11&巴蒂安 水洗 ABC",
    "roaster": "Ecofarm 意可坊",
    "origin": "Kenya",
@@ -396,6 +411,21 @@
    "price_cny": 250.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/RXBkVU5tMnFpL0dVWjk3dGNjUGZYQT09.htm",
+   "url_verified": false
+  },
+  {
+   "lot": "2026空运埃塞西达摩埃托 魔法森林埃塞原生种72h厌氧日晒G1",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Ethiopia",
+   "process": "Heirloom · Anaerobic natural",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥350 / pack",
+   "price_cny": 350.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/Vy9nVm9wTmp0TDBYM0xHT3UvYVlLQT09.htm",
    "url_verified": false
   },
   {
@@ -579,21 +609,6 @@
    "url_verified": false
   },
   {
-   "lot": "2026空运 埃塞 西达摩 芭沙 果汁杯 埃塞原生种 日晒 G1",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Ethiopia",
-   "process": "Heirloom · Natural",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥240 / pack",
-   "price_cny": 240.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/YlMxZHhOVGhsR2JkV0xZczhvdUFXdz09.htm",
-   "url_verified": false
-  },
-  {
    "lot": "2026 肯尼亚 莓果地 水洗 AA",
    "roaster": "Ecofarm 意可坊",
    "origin": "Kenya",
@@ -621,21 +636,6 @@
    "price_cny": 400.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/STlkeUJNblZWK2R5aldqQ3JuMlF6dz09.htm",
-   "url_verified": false
-  },
-  {
-   "lot": "2026空运 巴拿马 阿布庄园 瑰夏",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Panama",
-   "process": "Geisha",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥1590 / pack",
-   "price_cny": 1590.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/UkR0TGh1dUFLdWxRdzJ4WE5GN29Kdz09.htm",
    "url_verified": false
   },
   {
@@ -696,21 +696,6 @@
    "price_cny": 1040.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/ZG4rU21IakFXNEdXSDB4bmZMSXc3dz09.htm",
-   "url_verified": false
-  },
-  {
-   "lot": "2026空运 巴拿马 芭芭拉庄园 薄雾 Lot11 瑰夏 水洗 SHB",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Panama",
-   "process": "Geisha · Washed",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥620 / pack",
-   "price_cny": 620.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/aTJ2R2JtczR6azBnbjFpTkVuM0lhdz09.htm",
    "url_verified": false
   },
   {
