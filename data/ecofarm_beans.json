@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-25T07:27:31",
+  "updated_at": "2026-12-26T07:00:45",
   "seller": "Nanjing Eco Farm Trading Co., Ltd. (南京意可坊进出口贸易有限公司)",
   "note": "Green beans per pack (bukan per lb) — harga Taobao apa adanya, CNY",
   "sources": [
@@ -204,6 +204,21 @@
    "url_verified": false
   },
   {
+   "lot": "2026空运 埃塞 西达摩 歌塔 74158 厌氧日晒 G1",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Ethiopia",
+   "process": "74158 · Anaerobic natural",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥280 / pack",
+   "price_cny": 280.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/V05ncU5vRnJsb0NUU1pyU2JEM0tFUT09.htm",
+   "url_verified": false
+  },
+  {
    "lot": "2026空运埃塞 瑰夏村 金标 奥马/苏尔玛 瑰夏1931 日晒G1",
    "roaster": "Ecofarm 意可坊",
    "origin": "Ethiopia",
@@ -216,21 +231,6 @@
    "price_cny": 890.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/T1VqUktzSTJ4QUlOaHJjOFF5aWZOUT09.htm",
-   "url_verified": false
-  },
-  {
-   "lot": "2026空运 埃塞 瑰夏村 红标 班吉/盖丽/谢瓦-吉巴布 G1",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Ethiopia",
-   "process": "Geisha",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥390 / pack",
-   "price_cny": 390.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/WnU1blNFejl6bUtqWGszNGZWdnF0QT09.htm",
    "url_verified": false
   },
   {
@@ -279,7 +279,7 @@
    "url_verified": false
   },
   {
-   "lot": "2026空运埃塞西达摩 科拉莫法塞尔甄选批次74110&74158日晒G1",
+   "lot": "2026空运埃塞\u0000\u0000西达摩 科拉莫法塞尔甄选批次74110&74158日晒G1",
    "roaster": "Ecofarm 意可坊",
    "origin": "Ethiopia",
    "process": "74158 · Natural",
@@ -504,7 +504,7 @@
    "url_verified": false
   },
   {
-   "lot": "2026 巴拿马 芭芭拉庄\u0000\u0000园 宝藏地块 Lot1 卡杜艾 水洗 SHB",
+   "lot": "2026 巴拿马 芭芭拉庄园 宝藏地块 Lot1 卡杜艾 水洗 SHB",
    "roaster": "Ecofarm 意可坊",
    "origin": "Panama",
    "process": "Catuai · Washed",
@@ -684,10 +684,10 @@
    "url_verified": false
   },
   {
-   "lot": "2026空运 巴拿马 蕾莉达庄园 瑰夏",
+   "lot": "2026空运 巴拿马 蕾莉达庄园 瑰\u0000\u0000夏",
    "roaster": "Ecofarm 意可坊",
    "origin": "Panama",
-   "process": "Geisha",
+   "process": null,
    "tasting_notes": [],
    "score": null,
    "arrival": null,
@@ -744,7 +744,7 @@
    "url_verified": false
   },
   {
-   "lot": "2026洪都拉斯 喜悦\u0000庄园 Ihcafe 90&卡杜艾 厌氧日晒 SHG",
+   "lot": "2026洪都拉斯 喜悦庄园 Ihcafe 90&卡杜艾 厌氧日晒 SHG",
    "roaster": "Ecofarm 意可坊",
    "origin": "Honduras",
    "process": "Catuai · Anaerobic natural",
