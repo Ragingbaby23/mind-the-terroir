@@ -107,12 +107,13 @@ footer{padding:28px var(--pad) 48px;color:var(--mut);font-size:15px;border-top:1
 /* catalogue */
 .page{padding:64px var(--pad) 104px}
 .page h1{font-size:clamp(40px,5.4vw,68px)}
-#filters{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:14px;margin-top:40px}
+#filters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:40px}
 #filters label{display:block;font-size:15px;color:var(--mut);margin-bottom:6px}
 #filters input,#filters select{width:100%;height:48px;border:1px solid #86868b;border-radius:12px;background:#fff;color:var(--ink);padding:0 14px}
 #filters input::placeholder{color:#6e6e73;opacity:1}
 .status{display:flex;justify-content:space-between;align-items:center;min-height:46px;margin-top:22px}
 #count{font-weight:500}
+#flavour-note{margin:0 0 16px}
 #list{margin-top:6px}
 #none{padding:56px 0}#none h2{font-size:26px;letter-spacing:-.02em}#none p{color:var(--mut);margin-top:8px}
 .page>.fine{margin-top:28px}

@@ -40,7 +40,8 @@ def fetch_with_retry(url, tries=4):
 
 
 def clean(s):
-    return re.sub(r"\s+", " ", s or "").strip()
+    # The shop sometimes sends NUL characters in the middle of a name.
+    return re.sub(r"\s+", " ", (s or "").replace("\x00", "")).strip()
 
 
 # ---------- origin: kata kunci Mandarin di judul ----------
