@@ -126,7 +126,7 @@ def test_untrusted_text_is_escaped_and_bad_urls_dropped():
     evil = "</script><img src=x onerror=alert(1)>"
     out = build([bean(name=evil, tasting_notes=[evil], origin=evil, process_variety=evil, url="javascript:alert(1)")])
     for text in out.values():
-        assert "<img" not in text
+        assert "<img src=x" not in text
         assert "javascript:alert" not in text
 
 
@@ -234,3 +234,20 @@ def test_mostly_unstated_processes_are_not_called_common():
     text = build(beans)["roasters/x/index.html"]
     assert "not stated for 9 of them" in text
     assert "most common process" not in text
+
+
+def test_photos_come_from_the_shop_over_https():
+    shopify = "http://cdn.shopify.com/s/files/a.png?v=3&width=100&height=133&crop=center"
+    assert gen.photo_url(shopify, 160) == "https://cdn.shopify.com/s/files/a.png?v=3&width=160"
+    assert gen.photo_url("https://shop.test/a.png?x=1", 160) == "https://shop.test/a.png?x=1"
+    assert gen.photo_url("data:image/svg+xml,x", 160) == ""
+
+
+def test_photos_load_lazily_and_missing_ones_show_a_letter():
+    out = build([bean(image='https://e.test/a.png?"><script>'), bean(name="Zeta", roaster="Y")],
+                profiles=[profile(), profile(key="Y", slug="y", name="Y")])
+    page = out["coffees/index.html"]
+    assert page.count("<img ") == 1 and "<script>" not in page
+    assert 'loading="lazy"' in page and 'alt=""' in page
+    assert '<span class="ph" aria-hidden="true">Z</span>' in page
+    assert "<img" not in build(lots=[{"lot": "A", "roaster": "I"}])["green/index.html"]

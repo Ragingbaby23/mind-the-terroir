@@ -44,6 +44,16 @@ def safe_url(value: Any) -> str:
     return text if text.lower().startswith(("https://", "http://")) else ""
 
 
+def photo_url(value: Any, width: int) -> str:
+    """HTTPS product photo. Shopify resizes on request; other shops serve the original."""
+    url = re.sub(r"^http://", "https://", safe_url(value), flags=re.I)
+    if not url.startswith("https://cdn.shopify.com/"):
+        return url
+    base, _, query = url.partition("?")
+    keep = [q for q in query.split("&") if q and q.split("=")[0] not in ("width", "height", "crop")]
+    return base + "?" + "&".join([*keep, f"width={width}"])
+
+
 def safe_json_for_script(payload: Any) -> str:
     raw = json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
     for char in "&<>\u2028\u2029":
@@ -167,7 +177,7 @@ def normalize_roasted(beans: list[dict[str, Any]]) -> list[dict[str, Any]]:
             "amount": price.get("amount"), "currency": currency, "from": bool(price.get("from")),
             "usd": to_usd(price.get("amount"), currency), "unit": "", "weight": b.get("weight_g"),
             "new": bool(b.get("is_new")), "sold": b.get("availability") == "sold_out",
-            "url": safe_url(b.get("url")), "score": None, "arrival": "",
+            "url": safe_url(b.get("url")), "score": None, "arrival": "", "image": safe_url(b.get("image")),
         })
     return items
 
@@ -187,6 +197,7 @@ def normalize_green(lots: list[dict[str, Any]]) -> list[dict[str, Any]]:
             "amount": amount, "currency": currency, "from": False, "usd": to_usd(amount, currency),
             "unit": unit if amount is not None else "", "weight": None, "new": False, "sold": False,
             "url": safe_url(g.get("url")), "score": g.get("score"), "arrival": g.get("arrival") or "",
+            "image": safe_url(g.get("image")),
         })
     return items
 
@@ -272,12 +283,42 @@ class Page:
             extra.append(self.t("approx", p=money(round(item["usd"]), "USD", self.lang)))
         return text + (f"<small>{', '.join(extra)}</small>" if extra else "")
 
-    def rows(self, items: list[dict[str, Any]], show_roaster: bool = True) -> str:
+    def photo(self, item: dict[str, Any] | None, width: int, name: str = "") -> str:
+        """Framed product photo. The name is always printed next to it, so alt stays empty."""
+        url = photo_url(item["image"], width) if item else ""
+        if not url:
+            return f'<span class="ph" aria-hidden="true">{esc(name[:1])}</span>'
+        return (
+            f'<span class="ph" aria-hidden="true"><img src="{esc(url)}" alt="" width="{width}" height="{width}" loading="lazy"'
+            f' decoding="async" referrerpolicy="no-referrer" data-letter="{esc(name[:1])}"'
+            ' onerror="this.replaceWith(this.dataset.letter)"></span>'
+        )
+
+    def tags(self, i: dict[str, Any]) -> str:
+        pairs = (("new", i["new"] and not i["sold"]), ("sold", i["sold"]))
+        return "".join(f"<em>{self.t(k)}</em>" for k, on in pairs if on)
+
+    def origin_text(self, i: dict[str, Any]) -> str:
+        return " & ".join(self.country(o) for o in i["origins"]) or self.words["blend" if i["blend"] else "unstated"]
+
+    def cards(self, items: list[dict[str, Any]], show_roaster: bool = True) -> str:
         out = []
         for i in items:
-            origin = " & ".join(self.country(o) for o in i["origins"]) or self.words["blend" if i["blend"] else "unstated"]
+            href = f' href="{esc(i["url"])}" target="_blank" rel="noopener noreferrer"' if i["url"] else ""
+            line = ", ".join(([self.site.display(i["roaster"])] if show_roaster else []) + [self.origin_text(i)])
+            notes = f'<span class="nt">{esc(", ".join(i["notes"]))}</span>' if i["notes"] else ""
+            out.append(
+                f'<li><a{href}>{self.photo(i, 640, i["name"])}<span class="nm">{esc(i["name"])}{self.tags(i)}</span>'
+                f'<span class="or">{esc(line)}</span>{notes}<span class="pr">{self.price(i)}</span></a></li>'
+            )
+        return "".join(out)
+
+    def rows(self, items: list[dict[str, Any]]) -> str:
+        pictures = any(i["image"] for i in items)
+        out = []
+        for i in items:
+            origin = self.origin_text(i)
             search = " ".join([i["name"], i["roaster"], origin, *i["origins"], i["process"], *i["notes"]]).lower()
-            tags = "".join(f"<em>{self.t(k)}</em>" for k, on in (("new", i["new"] and not i["sold"]), ("sold", i["sold"])) if on)
             detail = [esc(", ".join(i["notes"]))] if i["notes"] else []
             if i["score"] is not None:
                 detail.append(self.t("score", n=f"{i['score']:g}".replace(".", "," if self.lang == "id" else ".")))
@@ -288,9 +329,10 @@ class Page:
                 f'<li data-r="{esc(i["roaster"])}" data-o="{esc("|".join(i["origins"]))}" data-q="{esc(search)}"'
                 f' data-n="{esc(i["name"].lower())}" data-p="{"" if i["usd"] is None else i["usd"]}"'
                 f' data-s="{i["score"] or ""}"{" data-new" if i["new"] else ""}><a{href}>'
-                f'<span class="nm">{esc(i["name"])}{tags}</span>'
-                + '<span class="meta">' + (f'<span class="ro">{esc(self.site.display(i["roaster"]))}</span>' if show_roaster else "")
-                + f'<span class="or">{esc(origin)}</span><span class="ps">{esc(i["process"]) or self.t("unstated")}</span></span>'
+                + (self.photo(i, 160, i["name"]) if pictures else "")
+                + f'<span class="nm">{esc(i["name"])}{self.tags(i)}</span>'
+                + '<span class="meta">' + f'<span class="ro">{esc(self.site.display(i["roaster"]))}</span>'
+                f'<span class="or">{esc(origin)}</span><span class="ps">{esc(i["process"]) or self.t("unstated")}</span></span>'
                 f'<span class="pr">{self.price(i)}</span>'
                 + (f'<span class="nt">{". ".join(detail)}</span>' if detail else "")
                 + "</a></li>"
@@ -310,7 +352,7 @@ class Page:
             a = self.site.analysis[p["key"]]
             tops = [self.country(o) for o, _ in a["origins"] if o != "Unknown"][:3]
             out.append(
-                f'<li><a href="{self.link("roasters/" + p["slug"] + "/")}"><span class="nm">{esc(p["name"])}</span>'
+                f'<li><a href="{self.link("roasters/" + p["slug"] + "/")}">{self.photo(self.site.lead_item(p["key"]), 160, p["name"])}<span class="nm">{esc(p["name"])}</span>'
                 f'<span class="loc">{esc(p["location"][self.lang])}</span><span class="mc">{self.machine(p)}</span>'
                 f'<span class="or">{esc(", ".join(tops))}</span>'
                 f'<span class="pr">{self.t("listed", n=a["current"]) if a["current"] else self.t("profile_only")}</span></a></li>'
@@ -353,7 +395,7 @@ class Page:
             f'<select id="origin" name="origin">{self.origin_options(items)}</select><button class="btn">{self.t("show")}</button></div></form></div>'
             f'<div class="gw"><canvas id="globe" role="img" aria-label="{self.t("globe_label", n=len(points))}"></canvas>'
             f'<p id="pt" aria-live="polite"></p></div></div></header><main id="main">'
-            f'<section><h2>{self.t("now_h")}</h2><p class="lead">{self.t("now_s")}</p><ul class="rows beans">{self.rows(list(first.values()))}</ul>'
+            f'<section><h2>{self.t("now_h")}</h2><p class="lead">{self.t("now_s")}</p><ul class="cards shelf">{self.cards(list(first.values()))}</ul>'
             f'<a class="more" href="{self.link("coffees/")}">{self.t("see_all", n=len(items))}</a></section>'
             f'<section class="soft"><h2>{self.t("know_h")}</h2><p class="lead">{self.t("know_s")}</p>{self.roaster_rows()}</section>'
             f'<section class="split"><div><h2>{self.t("green_h")}</h2><p class="lead">{self.t("green_s")}</p>'
@@ -384,7 +426,7 @@ class Page:
             f'<div class="f"><label for="sort">{self.t("sort")}</label><select id="sort" name="sort">'
             + "".join(f'<option value="{"" if s == "default" else s}">{self.t("sort_" + s)}</option>' for s in sorts)
             + f'</select></div></form><div class="status"><p id="count" role="status"></p><button type="button" class="tx" id="clear" hidden>{self.t("clear")}</button></div>'
-            f'<ul class="rows beans" id="list">{self.rows(items)}</ul>'
+            f'<ul class="rows beans{"" if green else " pics"}" id="list">{self.rows(items)}</ul>'
             f'<div id="none" hidden><h2>{self.t("none_h")}</h2><p>{self.t("none_s")}</p></div>'
             f'<button type="button" class="btn quiet" id="more" hidden>{self.t("more")}</button>'
             f'<p class="fine">{self.t("sort_note_green" if green else "sort_note")}</p></main>'
@@ -456,7 +498,7 @@ class Page:
         if items:
             query = "coffees/?roaster=" + esc(p["key"].replace(" ", "+"))
             more = f'<a class="more" href="{self.link(query)}">{self.t("see_all", n=len(items))}</a>' if len(items) > 12 else ""
-            listing = f'<section class="sale"><h2>{self.t("on_sale")}</h2><ul class="rows beans own">{self.rows(items[:12], show_roaster=False)}</ul>{more}</section>'
+            listing = f'<section class="sale"><h2>{self.t("on_sale")}</h2><ul class="cards">{self.cards(items[:12], show_roaster=False)}</ul>{more}</section>'
         body = (
             f'<main id="main"><div class="page prof"><div class="who"><a class="tx" href="{self.link("roasters/")}">{self.t("back")}</a>'
             f'<h1>{esc(p["name"])}</h1><p class="place">{esc(p["location"][self.lang])}</p><p class="about">{esc(p["about"][self.lang])}</p>'
@@ -488,6 +530,9 @@ class Site:
 
     def display(self, key: str) -> str:
         return self.names.get(key, key)
+
+    def lead_item(self, key: str) -> dict[str, Any] | None:
+        return next((i for i in self.mixed if i["roaster"] == key and i["image"]), None)
 
     def date_text(self, lang: str) -> str:
         months = {

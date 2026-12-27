@@ -24,7 +24,8 @@ The catalogue was one HTML file holding roasted and green coffee. The owner aske
 
 ## 4. Consequences & Invariants
 - `site/index.html`, `site/app.js` and `site/styles.css` are removed. The last two were not used by the old build.
-- Product photos and the dark theme of the old page are not part of the new design.
+- The dark theme of the old page is not part of the new design.
+- Product photos load from each shop, lazily and without a referrer. If one fails, the first letter of the coffee is shown. The Espresso Lab refuses automated browsers (HTTP 403), so its photos still need a check on a real phone. The green coffee data has no photos.
 - HTML parsing can break when a shop changes its page. The log then shows a warning and the old data stays.
 - Captain George and Mobydick are profiles only, until a readable shop page is found.
 - `site/assets/globe.js` is a build of `site/src/globe.js`.
