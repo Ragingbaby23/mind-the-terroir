@@ -2,7 +2,7 @@
  "meta": {
   "project": "Mind the Terroir",
   "version": "0.3",
-  "updated_at": "2026-12-27T06:53:16+00:00",
+  "updated_at": "2026-12-27T07:36:01+00:00",
   "note": "beans per roaster: Archers 227, Aviary 2, Big Sur 27, Luna 6, Prodigal 11, Sey 8, Tanat 75, Terraform 23, The Espresso Lab 28"
  },
  "roasters": [
@@ -91,6 +91,7 @@
    "origin": "Ecuador",
    "process_variety": "Natural Sidra",
    "tasting_notes": [],
+   "weight_g": 150,
    "price": {
     "amount": 40.0,
     "currency": "USD",
@@ -110,6 +111,7 @@
    "origin": "Colombia",
    "process_variety": "Washed Caturra & Var. Colombia",
    "tasting_notes": [],
+   "weight_g": 250,
    "price": {
     "amount": 27.0,
     "currency": "USD",
@@ -129,6 +131,7 @@
    "origin": "Colombia",
    "process_variety": "Washed Caturra & Var. Colombia",
    "tasting_notes": [],
+   "weight_g": 250,
    "price": {
     "amount": 27.0,
     "currency": "USD",
@@ -148,6 +151,7 @@
    "origin": "Peru",
    "process_variety": "Anaerobic Washed Red Gesha",
    "tasting_notes": [],
+   "weight_g": 150,
    "price": {
     "amount": 35.0,
     "currency": "USD",
@@ -167,6 +171,7 @@
    "origin": "Colombia",
    "process_variety": "Honey Pink Bourbon",
    "tasting_notes": [],
+   "weight_g": 250,
    "price": {
     "amount": 25.0,
     "currency": "USD",
@@ -190,6 +195,7 @@
     "citrus",
     "red wine"
    ],
+   "weight_g": 250,
    "price": {
     "amount": 33.0,
     "currency": "USD",
@@ -209,6 +215,7 @@
    "origin": "Colombia",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 250,
    "price": {
     "amount": 27.0,
     "currency": "USD",
@@ -228,6 +235,7 @@
    "origin": "",
    "process_variety": "",
    "tasting_notes": [],
+   "weight_g": null,
    "price": {
     "amount": 33.0,
     "currency": "USD",
@@ -250,6 +258,7 @@
     "coffees from ethiopia",
     "colombia"
    ],
+   "weight_g": 250,
    "price": {
     "amount": 23.0,
     "currency": "USD",
@@ -269,6 +278,7 @@
    "origin": "",
    "process_variety": "",
    "tasting_notes": [],
+   "weight_g": 250,
    "price": {
     "amount": 14.5,
     "currency": "USD",
@@ -288,6 +298,7 @@
    "origin": "Blend",
    "process_variety": "primarily washed, with some anaerobic, natural, or honey",
    "tasting_notes": [],
+   "weight_g": 250,
    "price": {
     "amount": 12.0,
     "currency": "USD",
@@ -311,6 +322,7 @@
     "blueberry",
     "lychee"
    ],
+   "weight_g": 250,
    "price": {
     "amount": 26.0,
     "currency": "USD",
@@ -334,6 +346,7 @@
     "mango",
     "wildflower honey"
    ],
+   "weight_g": 250,
    "price": {
     "amount": 26.5,
     "currency": "USD",
@@ -358,6 +371,7 @@
     "poached pear",
     "clementine"
    ],
+   "weight_g": 250,
    "price": {
     "amount": 24.5,
     "currency": "USD",
@@ -381,6 +395,7 @@
     "eucalyptus",
     "lemon tea"
    ],
+   "weight_g": 125,
    "price": {
     "amount": 50.0,
     "currency": "USD",
@@ -404,6 +419,7 @@
     "orange blossom",
     "blueberry"
    ],
+   "weight_g": 250,
    "price": {
     "amount": 28.5,
     "currency": "USD",
@@ -427,6 +443,7 @@
     "florals",
     "clementine"
    ],
+   "weight_g": 250,
    "price": {
     "amount": 25.0,
     "currency": "USD",
@@ -451,6 +468,7 @@
     "tree tomato",
     "subtle hint of fig"
    ],
+   "weight_g": 125,
    "price": {
     "amount": 70.0,
     "currency": "USD",
@@ -474,6 +492,7 @@
     "dark chocolate",
     "strawberry"
    ],
+   "weight_g": 250,
    "price": {
     "amount": 24.25,
     "currency": "USD",
@@ -499,6 +518,7 @@
     "blueberry",
     "blood orange"
    ],
+   "weight_g": 200,
    "price": {
     "amount": 39.0,
     "currency": "USD",
@@ -525,6 +545,7 @@
     "strawberry",
     "apricot"
    ],
+   "weight_g": 200,
    "price": {
     "amount": 29.0,
     "currency": "USD",
@@ -2099,6 +2120,7 @@
    "origin": "",
    "process_variety": "",
    "tasting_notes": [],
+   "weight_g": 250,
    "price": {
     "amount": 45.0,
     "currency": "AED",
@@ -2118,6 +2140,7 @@
    "origin": "",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 50,
    "price": {
     "amount": 405.0,
     "currency": "AED",
@@ -2137,6 +2160,7 @@
    "origin": "",
    "process_variety": "",
    "tasting_notes": [],
+   "weight_g": 250,
    "price": {
     "amount": 42.0,
     "currency": "AED",
@@ -2156,6 +2180,7 @@
    "origin": "Brazil",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 250,
    "price": {
     "amount": 42.0,
     "currency": "AED",
@@ -2175,6 +2200,7 @@
    "origin": "Brazil",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 250,
    "price": {
     "amount": 58.0,
     "currency": "AED",
@@ -2194,6 +2220,7 @@
    "origin": "Brazil",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 250,
    "price": {
     "amount": 42.0,
     "currency": "AED",
@@ -2213,6 +2240,7 @@
    "origin": "Brazil",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 250,
    "price": {
     "amount": 55.0,
     "currency": "AED",
@@ -2232,6 +2260,7 @@
    "origin": "Colombia",
    "process_variety": "Honey",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 60.0,
     "currency": "AED",
@@ -2251,6 +2280,7 @@
    "origin": "Colombia",
    "process_variety": "Honey",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 60.0,
     "currency": "AED",
@@ -2270,6 +2300,7 @@
    "origin": "Colombia",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 135.0,
     "currency": "AED",
@@ -2289,6 +2320,7 @@
    "origin": "Colombia",
    "process_variety": "Thermal Shock",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 108.0,
     "currency": "AED",
@@ -2308,6 +2340,7 @@
    "origin": "Colombia",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 65.0,
     "currency": "AED",
@@ -2327,6 +2360,7 @@
    "origin": "Colombia",
    "process_variety": "Decaf",
    "tasting_notes": [],
+   "weight_g": 250,
    "price": {
     "amount": 65.0,
     "currency": "AED",
@@ -2346,6 +2380,7 @@
    "origin": "Colombia",
    "process_variety": "",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 55.0,
     "currency": "AED",
@@ -2365,6 +2400,7 @@
    "origin": "Colombia",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 55.0,
     "currency": "AED",
@@ -2384,6 +2420,7 @@
    "origin": "Colombia",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 53.0,
     "currency": "AED",
@@ -2403,6 +2440,7 @@
    "origin": "Colombia",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 60.0,
     "currency": "AED",
@@ -2422,6 +2460,7 @@
    "origin": "Colombia",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 60.0,
     "currency": "AED",
@@ -2441,6 +2480,7 @@
    "origin": "Colombia",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 135.0,
     "currency": "AED",
@@ -2460,6 +2500,7 @@
    "origin": "Colombia",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 55.0,
     "currency": "AED",
@@ -2479,6 +2520,7 @@
    "origin": "Colombia",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 50,
    "price": {
     "amount": 225.0,
     "currency": "AED",
@@ -2498,6 +2540,7 @@
    "origin": "Colombia",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 118.0,
     "currency": "AED",
@@ -2517,6 +2560,7 @@
    "origin": "Colombia",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 103.0,
     "currency": "AED",
@@ -2536,6 +2580,7 @@
    "origin": "Colombia",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 103.0,
     "currency": "AED",
@@ -2555,6 +2600,7 @@
    "origin": "Colombia",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 80.0,
     "currency": "AED",
@@ -2574,6 +2620,7 @@
    "origin": "Colombia",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 48.0,
     "currency": "AED",
@@ -2593,6 +2640,7 @@
    "origin": "",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": null,
    "price": {
     "amount": 355.0,
     "currency": "AED",
@@ -2612,6 +2660,7 @@
    "origin": "",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": null,
    "price": {
     "amount": 580.0,
     "currency": "AED",
@@ -2631,6 +2680,7 @@
    "origin": "",
    "process_variety": "Honey",
    "tasting_notes": [],
+   "weight_g": null,
    "price": {
     "amount": 895.0,
     "currency": "AED",
@@ -2650,6 +2700,7 @@
    "origin": "",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": null,
    "price": {
     "amount": 700.0,
     "currency": "AED",
@@ -2669,6 +2720,7 @@
    "origin": "Costa Rica",
    "process_variety": "Honey",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 30.0,
     "currency": "AED",
@@ -2688,6 +2740,7 @@
    "origin": "Costa Rica",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 38.0,
     "currency": "AED",
@@ -2707,6 +2760,7 @@
    "origin": "Costa Rica",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 36.0,
     "currency": "AED",
@@ -2726,6 +2780,7 @@
    "origin": "Costa Rica",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 55.0,
     "currency": "AED",
@@ -2745,6 +2800,7 @@
    "origin": "Costa Rica",
    "process_variety": "Anaerobic",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 30.0,
     "currency": "AED",
@@ -2764,6 +2820,7 @@
    "origin": "Costa Rica",
    "process_variety": "Honey",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 150.0,
     "currency": "AED",
@@ -2783,6 +2840,7 @@
    "origin": "Costa Rica",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 150.0,
     "currency": "AED",
@@ -2802,6 +2860,7 @@
    "origin": "Ecuador",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 98.0,
     "currency": "AED",
@@ -2821,6 +2880,7 @@
    "origin": "Ecuador",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 98.0,
     "currency": "AED",
@@ -2840,6 +2900,7 @@
    "origin": "El Salvador",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 250,
    "price": {
     "amount": 48.0,
     "currency": "AED",
@@ -2859,6 +2920,7 @@
    "origin": "",
    "process_variety": "",
    "tasting_notes": [],
+   "weight_g": null,
    "price": {
     "amount": 120.0,
     "currency": "AED",
@@ -2878,6 +2940,7 @@
    "origin": "",
    "process_variety": "Honey",
    "tasting_notes": [],
+   "weight_g": null,
    "price": {
     "amount": 135.0,
     "currency": "AED",
@@ -2897,6 +2960,7 @@
    "origin": "",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": null,
    "price": {
     "amount": 145.0,
     "currency": "AED",
@@ -2916,6 +2980,7 @@
    "origin": "",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": null,
    "price": {
     "amount": 145.0,
     "currency": "AED",
@@ -2935,6 +3000,7 @@
    "origin": "Ethiopia",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 250,
    "price": {
     "amount": 55.0,
     "currency": "AED",
@@ -2954,6 +3020,7 @@
    "origin": "Ethiopia",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 82.0,
     "currency": "AED",
@@ -2973,6 +3040,7 @@
    "origin": "Ethiopia",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 70.0,
     "currency": "AED",
@@ -2992,6 +3060,7 @@
    "origin": "Ethiopia",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 90.0,
     "currency": "AED",
@@ -3011,6 +3080,7 @@
    "origin": "Ethiopia",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 70.0,
     "currency": "AED",
@@ -3030,6 +3100,7 @@
    "origin": "Ethiopia",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 250,
    "price": {
     "amount": 55.0,
     "currency": "AED",
@@ -3049,6 +3120,7 @@
    "origin": "Ethiopia",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 90.0,
     "currency": "AED",
@@ -3068,6 +3140,7 @@
    "origin": "Ethiopia",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 65.0,
     "currency": "AED",
@@ -3087,6 +3160,7 @@
    "origin": "Ethiopia",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 65.0,
     "currency": "AED",
@@ -3106,6 +3180,7 @@
    "origin": "Ethiopia",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 60.0,
     "currency": "AED",
@@ -3125,6 +3200,7 @@
    "origin": "Ethiopia",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 250,
    "price": {
     "amount": 52.0,
     "currency": "AED",
@@ -3144,6 +3220,7 @@
    "origin": "Ethiopia",
    "process_variety": "Honey",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 60.0,
     "currency": "AED",
@@ -3163,6 +3240,7 @@
    "origin": "Ethiopia",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 60.0,
     "currency": "AED",
@@ -3182,6 +3260,7 @@
    "origin": "Ethiopia",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 60.0,
     "currency": "AED",
@@ -3201,6 +3280,7 @@
    "origin": "Ethiopia",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 250,
    "price": {
     "amount": 55.0,
     "currency": "AED",
@@ -3220,6 +3300,7 @@
    "origin": "Ethiopia",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 38.0,
     "currency": "AED",
@@ -3239,6 +3320,7 @@
    "origin": "Ethiopia",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 50.0,
     "currency": "AED",
@@ -3258,6 +3340,7 @@
    "origin": "Ethiopia",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 52.0,
     "currency": "AED",
@@ -3277,6 +3360,7 @@
    "origin": "Ethiopia",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 35.0,
     "currency": "AED",
@@ -3296,6 +3380,7 @@
    "origin": "Ethiopia",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 80.0,
     "currency": "AED",
@@ -3315,6 +3400,7 @@
    "origin": "Ethiopia",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 80.0,
     "currency": "AED",
@@ -3334,6 +3420,7 @@
    "origin": "Ethiopia",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 82.0,
     "currency": "AED",
@@ -3353,6 +3440,7 @@
    "origin": "Ethiopia",
    "process_variety": "Honey",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 82.0,
     "currency": "AED",
@@ -3372,6 +3460,7 @@
    "origin": "Ethiopia",
    "process_variety": "Honey",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 65.0,
     "currency": "AED",
@@ -3391,6 +3480,7 @@
    "origin": "Ethiopia",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 65.0,
     "currency": "AED",
@@ -3410,6 +3500,7 @@
    "origin": "Ethiopia",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 82.0,
     "currency": "AED",
@@ -3429,6 +3520,7 @@
    "origin": "Ethiopia",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 65.0,
     "currency": "AED",
@@ -3448,6 +3540,7 @@
    "origin": "Ethiopia",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 82.0,
     "currency": "AED",
@@ -3467,6 +3560,7 @@
    "origin": "Ethiopia",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 33.0,
     "currency": "AED",
@@ -3486,6 +3580,7 @@
    "origin": "Ethiopia",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 250,
    "price": {
     "amount": 55.0,
     "currency": "AED",
@@ -3505,6 +3600,7 @@
    "origin": "Ethiopia",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 33.0,
     "currency": "AED",
@@ -3524,6 +3620,7 @@
    "origin": "Ethiopia",
    "process_variety": "Honey",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 28.0,
     "currency": "AED",
@@ -3543,6 +3640,7 @@
    "origin": "Ethiopia",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 28.0,
     "currency": "AED",
@@ -3562,6 +3660,7 @@
    "origin": "Ethiopia",
    "process_variety": "Honey",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 33.0,
     "currency": "AED",
@@ -3581,6 +3680,7 @@
    "origin": "Ethiopia",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 33.0,
     "currency": "AED",
@@ -3600,6 +3700,7 @@
    "origin": "Ethiopia",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 33.0,
     "currency": "AED",
@@ -3619,6 +3720,7 @@
    "origin": "Ethiopia",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 35.0,
     "currency": "AED",
@@ -3638,6 +3740,7 @@
    "origin": "Ethiopia",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 32.0,
     "currency": "AED",
@@ -3657,6 +3760,7 @@
    "origin": "Ethiopia",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 36.0,
     "currency": "AED",
@@ -3676,6 +3780,7 @@
    "origin": "Ethiopia",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 52.0,
     "currency": "AED",
@@ -3695,6 +3800,7 @@
    "origin": "Ethiopia",
    "process_variety": "Anaerobic",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 60.0,
     "currency": "AED",
@@ -3714,6 +3820,7 @@
    "origin": "",
    "process_variety": "Honey",
    "tasting_notes": [],
+   "weight_g": null,
    "price": {
     "amount": 135.0,
     "currency": "AED",
@@ -3733,6 +3840,7 @@
    "origin": "",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": null,
    "price": {
     "amount": 195.0,
     "currency": "AED",
@@ -3752,6 +3860,7 @@
    "origin": "",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": null,
    "price": {
     "amount": 185.0,
     "currency": "AED",
@@ -3778,6 +3887,7 @@
     "bergamot",
     "peach"
    ],
+   "weight_g": null,
    "price": {
     "amount": 190.0,
     "currency": "AED",
@@ -3797,6 +3907,7 @@
    "origin": "",
    "process_variety": "Honey",
    "tasting_notes": [],
+   "weight_g": null,
    "price": {
     "amount": 170.0,
     "currency": "AED",
@@ -3816,6 +3927,7 @@
    "origin": "Guatemala",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 60.0,
     "currency": "AED",
@@ -3835,6 +3947,7 @@
    "origin": "Guatemala",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 35.0,
     "currency": "AED",
@@ -3854,6 +3967,7 @@
    "origin": "Guatemala",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 250,
    "price": {
     "amount": 52.0,
     "currency": "AED",
@@ -3873,6 +3987,7 @@
    "origin": "Honduras",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 250,
    "price": {
     "amount": 48.0,
     "currency": "AED",
@@ -3892,6 +4007,7 @@
    "origin": "Honduras",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 250,
    "price": {
     "amount": 52.0,
     "currency": "AED",
@@ -3911,6 +4027,7 @@
    "origin": "Indonesia",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 250,
    "price": {
     "amount": 55.0,
     "currency": "AED",
@@ -3930,6 +4047,7 @@
    "origin": "Kenya",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 250,
    "price": {
     "amount": 65.0,
     "currency": "AED",
@@ -3949,6 +4067,7 @@
    "origin": "Kenya",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 35.0,
     "currency": "AED",
@@ -3968,6 +4087,7 @@
    "origin": "",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": null,
    "price": {
     "amount": 145.0,
     "currency": "AED",
@@ -3987,6 +4107,7 @@
    "origin": "",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": null,
    "price": {
     "amount": 215.0,
     "currency": "AED",
@@ -4006,6 +4127,7 @@
    "origin": "",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": null,
    "price": {
     "amount": 235.0,
     "currency": "AED",
@@ -4025,6 +4147,7 @@
    "origin": "",
    "process_variety": "Honey",
    "tasting_notes": [],
+   "weight_g": null,
    "price": {
     "amount": 275.0,
     "currency": "AED",
@@ -4044,6 +4167,7 @@
    "origin": "",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 250,
    "price": {
     "amount": 42.0,
     "currency": "AED",
@@ -4063,6 +4187,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 98.0,
     "currency": "AED",
@@ -4082,6 +4207,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 153.0,
     "currency": "AED",
@@ -4101,6 +4227,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 145.0,
     "currency": "AED",
@@ -4120,6 +4247,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 145.0,
     "currency": "AED",
@@ -4139,6 +4267,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 155.0,
     "currency": "AED",
@@ -4158,6 +4287,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 145.0,
     "currency": "AED",
@@ -4177,6 +4307,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 120.0,
     "currency": "AED",
@@ -4196,6 +4327,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 50,
    "price": {
     "amount": 130.0,
     "currency": "AED",
@@ -4215,6 +4347,7 @@
    "origin": "Panama",
    "process_variety": "",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 170.0,
     "currency": "AED",
@@ -4234,6 +4367,7 @@
    "origin": "Panama",
    "process_variety": "",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 170.0,
     "currency": "AED",
@@ -4253,6 +4387,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 140.0,
     "currency": "AED",
@@ -4272,6 +4407,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 50,
    "price": {
     "amount": 950.0,
     "currency": "AED",
@@ -4291,6 +4427,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 165.0,
     "currency": "AED",
@@ -4310,6 +4447,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 195.0,
     "currency": "AED",
@@ -4329,6 +4467,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 145.0,
     "currency": "AED",
@@ -4348,6 +4487,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 138.0,
     "currency": "AED",
@@ -4367,6 +4507,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 145.0,
     "currency": "AED",
@@ -4386,6 +4527,7 @@
    "origin": "Panama",
    "process_variety": "Honey",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 128.0,
     "currency": "AED",
@@ -4405,6 +4547,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 143.0,
     "currency": "AED",
@@ -4424,6 +4567,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 114.0,
     "currency": "AED",
@@ -4443,6 +4587,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 45.0,
     "currency": "AED",
@@ -4462,6 +4607,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 130.0,
     "currency": "AED",
@@ -4481,6 +4627,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 130.0,
     "currency": "AED",
@@ -4500,6 +4647,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 133.0,
     "currency": "AED",
@@ -4519,6 +4667,7 @@
    "origin": "Panama",
    "process_variety": "Honey",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 143.0,
     "currency": "AED",
@@ -4538,6 +4687,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 143.0,
     "currency": "AED",
@@ -4557,6 +4707,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 128.0,
     "currency": "AED",
@@ -4576,6 +4727,7 @@
    "origin": "Panama",
    "process_variety": "Honey",
    "tasting_notes": [],
+   "weight_g": 50,
    "price": {
     "amount": 150.0,
     "currency": "AED",
@@ -4595,6 +4747,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 50,
    "price": {
     "amount": 150.0,
     "currency": "AED",
@@ -4614,6 +4767,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 98.0,
     "currency": "AED",
@@ -4633,6 +4787,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 110.0,
     "currency": "AED",
@@ -4652,6 +4807,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 50,
    "price": {
     "amount": 140.0,
     "currency": "AED",
@@ -4671,6 +4827,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 50,
    "price": {
     "amount": 150.0,
     "currency": "AED",
@@ -4690,6 +4847,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 195.0,
     "currency": "AED",
@@ -4709,6 +4867,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 185.0,
     "currency": "AED",
@@ -4728,6 +4887,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 195.0,
     "currency": "AED",
@@ -4747,6 +4907,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 165.0,
     "currency": "AED",
@@ -4766,6 +4927,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 195.0,
     "currency": "AED",
@@ -4785,6 +4947,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 195.0,
     "currency": "AED",
@@ -4804,6 +4967,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 50,
    "price": {
     "amount": 150.0,
     "currency": "AED",
@@ -4823,6 +4987,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 210.0,
     "currency": "AED",
@@ -4842,6 +5007,7 @@
    "origin": "Panama",
    "process_variety": "Anaerobic",
    "tasting_notes": [],
+   "weight_g": 50,
    "price": {
     "amount": 255.0,
     "currency": "AED",
@@ -4861,6 +5027,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 208.0,
     "currency": "AED",
@@ -4880,6 +5047,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 50,
    "price": {
     "amount": 205.0,
     "currency": "AED",
@@ -4899,6 +5067,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 50,
    "price": {
     "amount": 170.0,
     "currency": "AED",
@@ -4918,6 +5087,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 50,
    "price": {
     "amount": 140.0,
     "currency": "AED",
@@ -4937,6 +5107,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 50,
    "price": {
     "amount": 195.0,
     "currency": "AED",
@@ -4956,6 +5127,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 80.0,
     "currency": "AED",
@@ -4975,6 +5147,7 @@
    "origin": "Panama",
    "process_variety": "",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 85.0,
     "currency": "AED",
@@ -4994,6 +5167,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 50,
    "price": {
     "amount": 150.0,
     "currency": "AED",
@@ -5013,6 +5187,7 @@
    "origin": "Panama",
    "process_variety": "Honey",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 195.0,
     "currency": "AED",
@@ -5032,6 +5207,7 @@
    "origin": "Panama",
    "process_variety": "Honey",
    "tasting_notes": [],
+   "weight_g": 50,
    "price": {
     "amount": 135.0,
     "currency": "AED",
@@ -5051,6 +5227,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 225.0,
     "currency": "AED",
@@ -5070,6 +5247,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 195.0,
     "currency": "AED",
@@ -5089,6 +5267,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 195.0,
     "currency": "AED",
@@ -5108,6 +5287,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 50,
    "price": {
     "amount": 135.0,
     "currency": "AED",
@@ -5127,6 +5307,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 170.0,
     "currency": "AED",
@@ -5146,6 +5327,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 145.0,
     "currency": "AED",
@@ -5165,6 +5347,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 225.0,
     "currency": "AED",
@@ -5184,6 +5367,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 188.0,
     "currency": "AED",
@@ -5203,6 +5387,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 195.0,
     "currency": "AED",
@@ -5222,6 +5407,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 225.0,
     "currency": "AED",
@@ -5241,6 +5427,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 225.0,
     "currency": "AED",
@@ -5260,6 +5447,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 225.0,
     "currency": "AED",
@@ -5279,6 +5467,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 225.0,
     "currency": "AED",
@@ -5298,6 +5487,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 170.0,
     "currency": "AED",
@@ -5317,6 +5507,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 155.0,
     "currency": "AED",
@@ -5336,6 +5527,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 145.0,
     "currency": "AED",
@@ -5355,6 +5547,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 190.0,
     "currency": "AED",
@@ -5374,6 +5567,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 175.0,
     "currency": "AED",
@@ -5393,6 +5587,7 @@
    "origin": "Panama",
    "process_variety": "Honey",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 138.0,
     "currency": "AED",
@@ -5412,6 +5607,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 195.0,
     "currency": "AED",
@@ -5431,6 +5627,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 50,
    "price": {
     "amount": 150.0,
     "currency": "AED",
@@ -5450,6 +5647,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 50,
    "price": {
     "amount": 150.0,
     "currency": "AED",
@@ -5469,6 +5667,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 175.0,
     "currency": "AED",
@@ -5488,6 +5687,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 175.0,
     "currency": "AED",
@@ -5507,6 +5707,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 175.0,
     "currency": "AED",
@@ -5526,6 +5727,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 125.0,
     "currency": "AED",
@@ -5545,6 +5747,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 145.0,
     "currency": "AED",
@@ -5564,6 +5767,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 160.0,
     "currency": "AED",
@@ -5583,6 +5787,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 170.0,
     "currency": "AED",
@@ -5602,6 +5807,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 135.0,
     "currency": "AED",
@@ -5621,6 +5827,7 @@
    "origin": "Panama",
    "process_variety": "Honey",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 153.0,
     "currency": "AED",
@@ -5640,6 +5847,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 135.0,
     "currency": "AED",
@@ -5659,6 +5867,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 155.0,
     "currency": "AED",
@@ -5678,6 +5887,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 153.0,
     "currency": "AED",
@@ -5697,6 +5907,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 135.0,
     "currency": "AED",
@@ -5716,6 +5927,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 135.0,
     "currency": "AED",
@@ -5735,6 +5947,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 150.0,
     "currency": "AED",
@@ -5754,6 +5967,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 50,
    "price": {
     "amount": 140.0,
     "currency": "AED",
@@ -5773,6 +5987,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 195.0,
     "currency": "AED",
@@ -5792,6 +6007,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 50,
    "price": {
     "amount": 140.0,
     "currency": "AED",
@@ -5811,6 +6027,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 50,
    "price": {
     "amount": 130.0,
     "currency": "AED",
@@ -5830,6 +6047,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 173.0,
     "currency": "AED",
@@ -5849,6 +6067,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 205.0,
     "currency": "AED",
@@ -5868,6 +6087,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 180.0,
     "currency": "AED",
@@ -5887,6 +6107,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 250,
    "price": {
     "amount": 50.0,
     "currency": "AED",
@@ -5906,6 +6127,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 143.0,
     "currency": "AED",
@@ -5925,6 +6147,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 145.0,
     "currency": "AED",
@@ -5944,6 +6167,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 153.0,
     "currency": "AED",
@@ -5963,6 +6187,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 278.0,
     "currency": "AED",
@@ -5982,6 +6207,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 145.0,
     "currency": "AED",
@@ -6001,6 +6227,7 @@
    "origin": "Panama",
    "process_variety": "Honey",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 133.0,
     "currency": "AED",
@@ -6020,6 +6247,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 135.0,
     "currency": "AED",
@@ -6039,6 +6267,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 143.0,
     "currency": "AED",
@@ -6058,6 +6287,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 178.0,
     "currency": "AED",
@@ -6077,6 +6307,7 @@
    "origin": "Panama",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 178.0,
     "currency": "AED",
@@ -6096,6 +6327,7 @@
    "origin": "Panama",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 145.0,
     "currency": "AED",
@@ -6115,6 +6347,7 @@
    "origin": "",
    "process_variety": "Honey",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 195.0,
     "currency": "AED",
@@ -6134,6 +6367,7 @@
    "origin": "",
    "process_variety": "Honey",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 195.0,
     "currency": "AED",
@@ -6153,6 +6387,7 @@
    "origin": "",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 195.0,
     "currency": "AED",
@@ -6172,6 +6407,7 @@
    "origin": "",
    "process_variety": "Honey",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 135.0,
     "currency": "AED",
@@ -6191,6 +6427,7 @@
    "origin": "",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 62.0,
     "currency": "AED",
@@ -6210,6 +6447,7 @@
    "origin": "",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 50.0,
     "currency": "AED",
@@ -6229,6 +6467,7 @@
    "origin": "",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 68.0,
     "currency": "AED",
@@ -6248,6 +6487,7 @@
    "origin": "",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 50,
    "price": {
     "amount": 230.0,
     "currency": "AED",
@@ -6267,6 +6507,7 @@
    "origin": "USA California",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 50,
    "price": {
     "amount": 155.0,
     "currency": "AED",
@@ -6286,6 +6527,7 @@
    "origin": "USA California",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 50,
    "price": {
     "amount": 220.0,
     "currency": "AED",
@@ -6305,6 +6547,7 @@
    "origin": "USA California",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 50,
    "price": {
     "amount": 190.0,
     "currency": "AED",
@@ -6324,6 +6567,7 @@
    "origin": "USA California",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 50,
    "price": {
     "amount": 138.0,
     "currency": "AED",
@@ -6343,6 +6587,7 @@
    "origin": "USA California",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 50,
    "price": {
     "amount": 175.0,
     "currency": "AED",
@@ -6362,6 +6607,7 @@
    "origin": "USA California",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 50,
    "price": {
     "amount": 175.0,
     "currency": "AED",
@@ -6381,6 +6627,7 @@
    "origin": "USA California",
    "process_variety": "Washed",
    "tasting_notes": [],
+   "weight_g": 50,
    "price": {
     "amount": 155.0,
     "currency": "AED",
@@ -6400,6 +6647,7 @@
    "origin": "Yemen",
    "process_variety": "Natural",
    "tasting_notes": [],
+   "weight_g": 100,
    "price": {
     "amount": 85.0,
     "currency": "AED",
