@@ -120,11 +120,16 @@ jobs:
           python - <<'PY'
           from pathlib import Path
 
-          html = Path("site/index.html").read_text(encoding="utf-8")
-          assert len(html) > 1000, "Generated site/index.html is unexpectedly small"
-          assert "<!DOCTYPE html>" in html, "Missing DOCTYPE in site/index.html"
-          assert "Mind the Terroir" in html, "Missing site title in site/index.html"
-          print(f"Verified site/index.html ({len(html)} bytes)")
+          dist = Path("site/dist")
+          pages = sorted(dist.rglob("index.html"))
+          assert len(pages) >= 20, f"Only {len(pages)} pages were generated"
+          for page in pages:
+              html = page.read_text(encoding="utf-8")
+              assert html.startswith("<!DOCTYPE html>"), f"Missing DOCTYPE in {page}"
+              assert "Mind the Terroir" in html, f"Missing site title in {page}"
+          for name in ("coffees", "green"):
+              assert "<li data-r=" in (dist / name / "index.html").read_text(encoding="utf-8")
+          print(f"Verified {len(pages)} pages")
           PY
 
       - name: Commit and push updates to main
@@ -142,7 +147,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add data/ site/index.html
+          git add data/
           if git diff --cached --quiet; then
             echo "No catalog changes to commit."
           else
@@ -159,18 +164,6 @@ jobs:
             exit 0
           fi
 
-          TMP_SITE="$(mktemp -d)"
-          cp site/index.html "$TMP_SITE/index.html"
-
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-
-          git checkout --orphan gh-pages
-          git rm -rf --cached . >/dev/null
-          git clean -fdx >/dev/null
-          cp "$TMP_SITE/index.html" index.html
-          rm -rf "$TMP_SITE"
-
-          git add index.html
-          git commit -m "gh-pages: daily render $(date -u +%F)"
-          git push --force origin gh-pages
+          bash scripts/deploy_pages.sh gh-pages

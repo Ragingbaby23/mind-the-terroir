@@ -457,6 +457,10 @@ def test_tanat_parser_and_filters() -> None:
 # ---------------------------------------------------------------------------
 
 
+def offline_pages(url: str) -> str:
+    raise RuntimeError("network down")
+
+
 def _base_snapshot() -> dict[str, Any]:
     return {
         "meta": {"project": "Mind the Terroir", "version": "0.3", "updated_at": "2026-11-06T00:00:00+00:00"},
@@ -486,7 +490,7 @@ def test_update_beans_data_fallback_when_one_roaster_errors() -> None:
         raise AssertionError(f"Unexpected URL: {url}")
 
     updated, summary = fr.update_beans_data(
-        _base_snapshot(), fetcher=fake_fetch, delay=0, today="2026-12-01"
+        _base_snapshot(), fetcher=fake_fetch, page_fetcher=offline_pages, delay=0, today="2026-12-01"
     )
     assert summary["Prodigal"]["status"] == "updated"
     assert summary["Sey"]["status"] == "updated"
@@ -516,7 +520,7 @@ def test_update_beans_data_fallback_when_one_roaster_returns_empty() -> None:
         raise AssertionError(f"Unexpected URL: {url}")
 
     updated, summary = fr.update_beans_data(
-        _base_snapshot(), fetcher=fake_fetch, delay=0, today="2026-12-01"
+        _base_snapshot(), fetcher=fake_fetch, page_fetcher=offline_pages, delay=0, today="2026-12-01"
     )
     assert summary["Tanat"]["status"] == "fallback_empty"
     tanat_beans = [b for b in updated["beans"] if b["roaster"] == "Tanat"]
@@ -530,7 +534,7 @@ def test_update_beans_data_leaves_snapshot_untouched_when_all_fail() -> None:
         raise RuntimeError("network down")
 
     updated, summary = fr.update_beans_data(
-        copy.deepcopy(original), fetcher=always_fail, delay=0, today="2026-12-01"
+        copy.deepcopy(original), fetcher=always_fail, page_fetcher=offline_pages, delay=0, today="2026-12-01"
     )
     assert all(s["status"] == "fallback_error" for s in summary.values())
     assert updated == original

@@ -43,13 +43,16 @@ jobs:
           python - <<'PY'
           from pathlib import Path
 
-          html = Path("site/index.html").read_text(encoding="utf-8")
-          assert len(html) > 1000, "Generated site/index.html is unexpectedly small"
-          assert "<!DOCTYPE html>" in html, "Missing DOCTYPE in site/index.html"
-          assert "Mind the Terroir" in html, "Missing site title in site/index.html"
-          assert "sec-roasted" in html, "Missing roasted section in site/index.html"
-          assert "sec-green" in html, "Missing green section in site/index.html"
-          print(f"Verified site/index.html ({len(html)} bytes)")
+          dist = Path("site/dist")
+          pages = sorted(dist.rglob("index.html"))
+          assert len(pages) >= 20, f"Only {len(pages)} pages were generated"
+          for page in pages:
+              html = page.read_text(encoding="utf-8")
+              assert html.startswith("<!DOCTYPE html>"), f"Missing DOCTYPE in {page}"
+              assert "Mind the Terroir" in html, f"Missing site title in {page}"
+          for name in ("coffees", "green"):
+              assert "<li data-r=" in (dist / name / "index.html").read_text(encoding="utf-8")
+          print(f"Verified {len(pages)} pages")
           PY
 
       - name: Verify enrichment dry-run without API keys

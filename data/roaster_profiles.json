@@ -1,0 +1,260 @@
+[
+ {
+  "key": "Archers",
+  "slug": "archers",
+  "name": "Archers",
+  "location": {
+   "en": "Sharjah, UAE",
+   "id": "Sharjah, Uni Emirat Arab"
+  },
+  "website": "https://archerscoffee.com",
+  "machines": [],
+  "machine_status": "unknown",
+  "machine_source": "",
+  "about": {
+   "en": "Archers has the largest roasted range in this catalogue.",
+   "id": "Archers punya pilihan kopi sangrai terbanyak di katalog ini."
+  },
+  "sources": []
+ },
+ {
+  "key": "Tanat",
+  "slug": "tanat",
+  "name": "Tanat",
+  "location": {
+   "en": "Paris, France",
+   "id": "Paris, Prancis"
+  },
+  "website": "https://tanat.coffee",
+  "machines": [],
+  "machine_status": "unknown",
+  "machine_source": "",
+  "about": {
+   "en": "Tanat publishes origin, process and variety for almost every coffee.",
+   "id": "Tanat menuliskan asal, proses, dan varietas untuk hampir semua kopinya."
+  },
+  "sources": []
+ },
+ {
+  "key": "The Espresso Lab",
+  "slug": "the-espresso-lab",
+  "name": "The Espresso Lab",
+  "location": {
+   "en": "Dubai, UAE",
+   "id": "Dubai, Uni Emirat Arab"
+  },
+  "website": "https://theespressolab.com",
+  "machines": [
+   "Probat 5 kg"
+  ],
+  "machine_status": "past",
+  "machine_source": "https://www.day9.coffee/roasters/the-espresso-lab",
+  "about": {
+   "en": "Founded in Dubai by Ibrahim Al Mallouhi. Its roastery is in Al Quoz.",
+   "id": "Didirikan di Dubai oleh Ibrahim Al Mallouhi. Roastery-nya berada di Al Quoz."
+  },
+  "sources": [
+   {
+    "label": "The Espresso Lab: Our Story",
+    "url": "https://theespressolab.com/our-story"
+   }
+  ]
+ },
+ {
+  "key": "Big Sur",
+  "slug": "big-sur",
+  "name": "Big Sur Coffee",
+  "location": {
+   "en": "Shanghai, China",
+   "id": "Shanghai, Tiongkok"
+  },
+  "website": "https://bigsurcafe.com",
+  "machines": [
+   "Loring S7",
+   "Loring S35"
+  ],
+  "machine_status": "official",
+  "machine_source": "https://bigsurcafe.com/pages/about",
+  "about": {
+   "en": "Roasting in Shanghai since 2016. It uses the S7 for filter coffee and the S35 for espresso, and says it buys directly from producers.",
+   "id": "Menyangrai di Shanghai sejak 2016. S7 dipakai untuk kopi filter dan S35 untuk espresso. Big Sur menyebut membeli langsung dari produsen."
+  },
+  "sources": [
+   {
+    "label": "Big Sur Coffee: About",
+    "url": "https://bigsurcafe.com/pages/about"
+   }
+  ]
+ },
+ {
+  "key": "Terraform",
+  "slug": "terraform",
+  "name": "Terraform Coffee Roasters",
+  "location": {
+   "en": "Shanghai, China",
+   "id": "Shanghai, Tiongkok"
+  },
+  "website": "https://www.terraformcoffee.com",
+  "machines": [
+   "Loring S15",
+   "Loring S70",
+   "Probat UG22"
+  ],
+  "machine_status": "official",
+  "machine_source": "https://www.terraformcoffee.com/story",
+  "about": {
+   "en": "Founded in Shanghai in 2019 by the team behind Blacksheep Espresso. The S15 roasts single origins for pour-over, the S70 roasts espresso, and the UG22 roasts the Blacksheep series.",
+   "id": "Berdiri di Shanghai pada 2019 dari tim Blacksheep Espresso. S15 untuk single origin seduh manual, S70 untuk espresso, dan UG22 untuk seri Blacksheep."
+  },
+  "sources": [
+   {
+    "label": "Terraform: Story",
+    "url": "https://www.terraformcoffee.com/story"
+   }
+  ]
+ },
+ {
+  "key": "Prodigal",
+  "slug": "prodigal",
+  "name": "Prodigal",
+  "location": {
+   "en": "Boulder, Colorado, USA",
+   "id": "Boulder, Colorado, Amerika Serikat"
+  },
+  "website": "https://getprodigal.com",
+  "machines": [
+   "IMF"
+  ],
+  "machine_status": "founder",
+  "machine_source": "https://www.scottrao.com/blog/prodigalweekone",
+  "about": {
+   "en": "Co-founded by roasting consultant Scott Rao. The exact IMF model is not stated.",
+   "id": "Salah satu pendirinya adalah konsultan roasting Scott Rao. Model IMF yang dipakai tidak disebutkan."
+  },
+  "sources": [
+   {
+    "label": "Scott Rao's blog",
+    "url": "https://www.scottrao.com/blog/prodigalweekone"
+   }
+  ]
+ },
+ {
+  "key": "Sey",
+  "slug": "sey",
+  "name": "Sey",
+  "location": {
+   "en": "Brooklyn, New York, USA",
+   "id": "Brooklyn, New York, Amerika Serikat"
+  },
+  "website": "https://www.seycoffee.com",
+  "machines": [
+   "Loring S15"
+  ],
+  "machine_status": "reported",
+  "machine_source": "https://www.home-barista.com/coffees/prodigal-coffee-roasters-t84887-70.html",
+  "about": {
+   "en": "Sey sells a small, changing list of single-origin coffees.",
+   "id": "Sey menjual sedikit kopi single origin yang daftarnya terus berganti."
+  },
+  "sources": []
+ },
+ {
+  "key": "Luna",
+  "slug": "luna",
+  "name": "Luna Coffee",
+  "location": {
+   "en": "Langley, British Columbia, Canada",
+   "id": "Langley, British Columbia, Kanada"
+  },
+  "website": "https://enjoylunacoffee.com",
+  "machines": [],
+  "machine_status": "unknown",
+  "machine_source": "",
+  "about": {
+   "en": "Run by Laura and Nate from outside Vancouver. Coffees sell out between roasts, so its archive is included in the analysis.",
+   "id": "Dikelola Laura dan Nate dari luar kota Vancouver. Kopinya sering habis di antara jadwal roasting, jadi arsipnya ikut dianalisis."
+  },
+  "sources": [
+   {
+    "label": "Luna: About",
+    "url": "https://enjoylunacoffee.com/pages/about"
+   }
+  ]
+ },
+ {
+  "key": "Aviary",
+  "slug": "aviary",
+  "name": "Aviary",
+  "location": {
+   "en": "USA",
+   "id": "Amerika Serikat"
+  },
+  "website": "https://aviary.coffee",
+  "machines": [],
+  "machine_status": "unknown",
+  "machine_source": "",
+  "about": {
+   "en": "Aviary releases only a few coffees at a time.",
+   "id": "Aviary hanya merilis sedikit kopi dalam satu waktu."
+  },
+  "sources": []
+ },
+ {
+  "key": "Captain George",
+  "slug": "captain-george",
+  "name": "Captain George",
+  "location": {
+   "en": "Guiyang, China",
+   "id": "Guiyang, Tiongkok"
+  },
+  "website": "https://www.instagram.com/captain_george_2013/",
+  "machines": [],
+  "machine_status": "unknown",
+  "machine_source": "",
+  "about": {
+   "en": "Co-founded in Guiyang by George Jinyang Peng, the 2025 World Brewers Cup champion. Chinese news reports describe a 5,500 m² roastery with six roasting machines, but do not name them.",
+   "id": "Didirikan di Guiyang oleh George Jinyang Peng dan rekannya. Peng adalah juara World Brewers Cup 2025. Media Tiongkok menyebut roastery seluas 5.500 m² dengan enam mesin roasting, tetapi mereknya tidak disebutkan."
+  },
+  "sources": [
+   {
+    "label": "Barista Magazine",
+    "url": "https://www.baristamagazine.com/george-jinyang-peng-discusses-world-brewers-cup-win/"
+   },
+   {
+    "label": "People's Daily",
+    "url": "http://en.people.cn/n3/2025/0823/c90000-20356640.html"
+   },
+   {
+    "label": "Tencent News",
+    "url": "https://news.qq.com/rain/a/20250718A0AOV000"
+   }
+  ]
+ },
+ {
+  "key": "Mobydick",
+  "slug": "mobydick",
+  "name": "Mobydick Coffee Roasters",
+  "location": {
+   "en": "Shanghai, China",
+   "id": "Shanghai, Tiongkok"
+  },
+  "website": "https://www.instagram.com/mobydickcoffeeroasters/",
+  "machines": [],
+  "machine_status": "unknown",
+  "machine_source": "",
+  "about": {
+   "en": "Founded in Shanghai in 2015 as an online roastery, and later opened a roastery café in Baoshan. Overseas retailers describe its roasts as ultra-light.",
+   "id": "Berdiri di Shanghai pada 2015 sebagai roastery online, lalu membuka kafe sekaligus roastery di Baoshan. Toko di luar Tiongkok menggambarkan roasting-nya sangat ringan."
+  },
+  "sources": [
+   {
+    "label": "gooood",
+    "url": "https://www.gooood.cn/en/mobydick-coffee-roasters-by-offhand-practice.htm"
+   },
+   {
+    "label": "Light Roast Coffee Guide",
+    "url": "https://lightroastcoffeeguide.com/roasters/mobydick-coffee-roasters"
+   }
+  ]
+ }
+]

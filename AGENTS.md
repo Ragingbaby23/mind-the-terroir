@@ -1,7 +1,7 @@
 # AGENTS.md — Mind the Terroir Operating Manual
 
 This repository hosts **Mind the Terroir**, combining:
-1. **Daily Specialty Coffee Catalog (`site/`, `data/`, `scripts/`)** — Python static generator deployed daily to GitHub Pages via `scripts/update_all.sh`.
+1. **Daily Specialty Coffee Catalog (`site/`, `data/`, `scripts/`)** — Python static generator (`site/generate.py` → `site/dist/`, see ADR-003) deployed daily to GitHub Pages via `scripts/update_all.sh`.
 2. **AI Coffee Sommelier (`ai/`)** — LangChain Hybrid RAG (Okapi BM25 + Dense RRF) with prompt-injection & citation guardrails.
 3. **3D Coffee Process & Terroir Atlas (`atlas/`)** — Next.js App Router + TypeScript + React Three Fiber (`PersistentStageCanvas`, Bilingual EN/ID, Dual-Layer Explorer/Lab Mode).
 4. **Product & Governance Docs (`docs/prd/`, `docs/adr/`, `docs/templates/`)** — Locked PRD v1, SPEC v1, Taxonomy v1, Milestones (`M0`–`M5`), ADRs, and Progress Records.
@@ -13,7 +13,7 @@ This repository hosts **Mind the Terroir**, combining:
 1. **Protect `main` & Daily Pipeline:**
    - NEVER push or merge to `main` without explicit owner approval.
    - Work on feature branches (e.g., `feat/3d-atlas-t1-t2`).
-   - Do not break `site/generate.py` or `scripts/update_all.sh`.
+   - Do not break `site/generate.py`, `scripts/deploy_pages.sh` or `scripts/update_all.sh`.
 2. **Persistent WebGL Canvas (`ADR-002`):**
    - Keep exactly ONE `<Canvas>` mounted in `atlas/src/app/[locale]/layout.tsx`.
    - Read Zustand state via `useStageStore.getState()` inside `useFrame` (never trigger 60 FPS React re-renders).

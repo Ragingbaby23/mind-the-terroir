@@ -1,203 +1,253 @@
-"""Unit tests for the static site generator (site/generate.py)."""
+"""Tests for the multi-page bilingual site generator (site/generate.py)."""
 
 from __future__ import annotations
 
 import importlib.util
 import json
 import re
+from html.parser import HTMLParser
 from pathlib import Path
+from posixpath import dirname, join, normpath
 
 import pytest
 
 ROOT = Path(__file__).resolve().parent.parent
-GENERATE_PATH = ROOT / "site" / "generate.py"
+_spec = importlib.util.spec_from_file_location("site_generate", ROOT / "site" / "generate.py")
+assert _spec and _spec.loader
+gen = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(gen)
+
+I18N = json.loads((ROOT / "site" / "i18n.json").read_text(encoding="utf-8"))
+VOID = {"meta", "link", "input", "br", "img", "hr"}
 
 
-def _load_generate_module():
-    spec = importlib.util.spec_from_file_location("site_generate", GENERATE_PATH)
-    assert spec and spec.loader
-    module = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(module)
-    return module
+class Doc(HTMLParser):
+    def __init__(self, text: str) -> None:
+        super().__init__()
+        self.tags: list[tuple[str, dict]] = []
+        self.stack: list[str] = []
+        self.feed(text)
+        assert not self.stack, f"Unclosed tags: {self.stack}"
+
+    def handle_starttag(self, tag, attrs):
+        self.tags.append((tag, dict(attrs)))
+        if tag not in VOID:
+            self.stack.append(tag)
+
+    def handle_endtag(self, tag):
+        assert self.stack and self.stack[-1] == tag, f"</{tag}> closes {self.stack[-3:]}"
+        self.stack.pop()
+
+    def all(self, tag):
+        return [a for t, a in self.tags if t == tag]
 
 
-gen = _load_generate_module()
-
-
-def _extract_catalog_json(html_doc: str) -> list[dict]:
-    match = re.search(
-        r"<script id='catalog-data' type='application/json'>(.*?)</script>",
-        html_doc,
-        re.DOTALL,
-    )
-    assert match, "Embedded catalog-data script tag not found"
-    return json.loads(match.group(1))
-
-
-def test_semantic_landmarks_and_accessibility_hooks():
-    sample_beans = {
-        "meta": {"updated_at": "2026-11-29T19:30:43+00:00"},
-        "beans": [
-            {
-                "name": "Gesha Harmony",
-                "roaster": "Prodigal",
-                "origin": "Colombia",
-                "process_variety": "Washed Gesha",
-                "tasting_notes": ["peach", "grape"],
-                "price": {"amount": 38.0, "currency": "USD", "from": True},
-                "availability": "available",
-                "is_new": True,
-                "url": "https://getprodigal.com/products/gesha-harmony",
-                "image": "https://cdn.example.com/gesha.jpg",
-            }
-        ],
+def bean(**extra):
+    base = {
+        "id": "x-1", "roaster": "X", "name": "Lot", "origin": "Panama", "process_variety": "Washed Geisha",
+        "tasting_notes": ["peach"], "price": {"amount": 100.0, "currency": "AED", "from": False},
+        "availability": "available", "is_new": False, "url": "https://example.com/a",
     }
-    html_doc = gen.build_html(sample_beans, {"lots": []})
-
-    assert "<!DOCTYPE html>" in html_doc
-    assert "<html lang='en'" in html_doc
-    assert "<header class='site-header'>" in html_doc
-    assert "<nav class='site-nav'" in html_doc
-    assert "<main class='main-content' id='main-content'>" in html_doc
-    assert "<footer class='site-footer'>" in html_doc
-    assert "class='skip-link'" in html_doc
-    assert "aria-live='polite'" in html_doc
-    assert "prefers-reduced-motion: reduce" in html_doc
-    assert "user-scalable=no" not in html_doc
-    assert "maximum-scale=1" not in html_doc
-    assert len(re.findall(r"<h1\b", html_doc)) == 1
-    assert "&mdash;" not in html_doc
-    assert "\u2014" not in html_doc
+    return {**base, **extra}
 
 
-def test_xss_escaping_and_unsafe_url_rejection():
-    malicious_beans = {
-        "meta": {"updated_at": "2026-11-29"},
-        "beans": [
-            {
-                "name": "</script><script>alert('xss')</script>",
-                "roaster": "Bad <img src=x onerror=alert(1)> Roaster",
-                "origin": "\"Colombia\" & <Ethiopia>",
-                "process_variety": "Washed",
-                "tasting_notes": ["<svg onload=alert(1)>"],
-                "price": {"amount": 20.0, "currency": "USD", "from": False},
-                "availability": "available",
-                "is_new": False,
-                "url": "javascript:alert(1)",
-                "image": "javascript:alert(2)",
-            }
-        ],
+def profile(**extra):
+    base = {
+        "key": "X", "slug": "x", "name": "X Coffee", "location": {"en": "Here", "id": "Sini"},
+        "website": "https://example.com", "machines": [], "machine_status": "unknown", "machine_source": "",
+        "about": {"en": "About.", "id": "Tentang."}, "sources": [],
     }
-    html_doc = gen.build_html(malicious_beans, {"lots": []})
-
-    assert "</script><script>alert('xss')</script>" not in html_doc
-    assert "<img src=x onerror=alert(1)>" not in html_doc
-    assert "javascript:alert" not in html_doc
-
-    items = _extract_catalog_json(html_doc)
-    assert len(items) == 1
-    assert items[0]["url"] == ""
-    assert items[0]["image"] == ""
-    assert items[0]["name"] == "</script><script>alert('xss')</script>"
+    return {**base, **extra}
 
 
-def test_edge_cases_empty_fields_long_cjk_and_currencies():
-    beans_data = {
-        "meta": {"updated_at": "2026-11-29"},
-        "beans": [
-            {
-                "name": "Archers No Notes Lot",
-                "roaster": "Archers",
-                "origin": None,
-                "process_variety": None,
-                "tasting_notes": [],
-                "price": {"amount": 100.0, "currency": "AED", "from": False},
-                "availability": "sold_out",
-                "is_new": False,
-                "url": "https://archerscoffee.com/products/test",
-                "image": None,
-            }
-        ],
-    }
-    long_cjk_name = (
-        "意可坊咖啡 埃塞俄比亚 耶加雪菲 沃卡村 日晒厌氧微批次 "
-        "Ethiopia Yirgacheffe Worka Sakaro Anaerobic Natural Micro Lot 2026"
-    )
-    green_data = {
-        "lots": [
-            {
-                "lot": long_cjk_name,
-                "roaster": "Ecofarm 意可坊",
-                "origin": None,
-                "process": None,
-                "tasting_notes": [],
-                "score": None,
-                "arrival": None,
-                "price_per_lb": None,
-                "price_display": "¥105 / pack",
-                "price_cny": 105.0,
-                "currency": "CNY",
-                "url": "https://www.taobao.com/list/item/test.htm",
-            },
-            {
-                "lot": "Contact For Price Lot",
-                "roaster": "Crop to Cup",
-                "origin": "Kenya",
-                "process": "Washed",
-                "tasting_notes": [],
-                "score": 88.5,
-                "arrival": "Mar 2026",
-                "price_per_lb": None,
-                "price_display": None,
-                "currency": "USD",
-                "url": "https://www.croptocup.com/product/test/",
-            },
-        ]
-    }
-    html_doc = gen.build_html(beans_data, green_data)
-    items = _extract_catalog_json(html_doc)
-    assert len(items) == 3
-
-    roasted = items[0]
-    assert roasted["origin"] == "Blend"
-    assert roasted["process"] == ""
-    assert roasted["notes"] == []
-    assert roasted["soldOut"] is True
-    assert roasted["priceDisplay"] == "AED 100.00"
-    assert roasted["priceUsd"] == pytest.approx(27.23)
-    assert roasted["showUsdEst"] is True
-    assert roasted["image"] == ""
-
-    ecofarm = items[1]
-    assert ecofarm["name"] == long_cjk_name
-    assert ecofarm["origin"] == "Blend"
-    assert ecofarm["priceDisplay"] == "¥105 / pack"
-    assert ecofarm["priceUsd"] == pytest.approx(14.70)
-    assert ecofarm["showUsdEst"] is True
-    assert ecofarm["score"] is None
-
-    c2c = items[2]
-    assert c2c["priceDisplay"] == "Contact seller"
-    assert c2c["priceUsd"] is None
-    assert c2c["score"] == 88.5
-    assert c2c["arrival"] == "Mar 2026"
+def build(beans=(), lots=(), profiles=None, history=None):
+    return gen.Site(
+        {"meta": {"updated_at": "2026-12-26T07:00:00+00:00"}, "beans": list(beans)}, {"lots": list(lots)},
+        profiles or [profile()], history or {}, [], I18N,
+    ).pages()
 
 
-def test_production_catalog_completeness():
-    beans_data = json.loads((ROOT / "data" / "beans.json").read_text(encoding="utf-8"))
-    green_data = json.loads((ROOT / "data" / "green_beans.json").read_text(encoding="utf-8"))
-    expected_roasted = len(beans_data["beans"])
-    expected_green = len(green_data["lots"])
-    assert expected_roasted >= 20
-    assert expected_green >= 100
+@pytest.fixture(scope="module")
+def real():
+    return gen.load_site(ROOT)
 
-    html_doc = gen.build_html(beans_data, green_data)
-    items = _extract_catalog_json(html_doc)
 
-    assert len(items) == expected_roasted + expected_green
-    assert sum(1 for i in items if i["sec"] == "roasted") == expected_roasted
-    assert sum(1 for i in items if i["sec"] == "green") == expected_green
-    roasted_roasters = {i["roaster"] for i in items if i["sec"] == "roasted"}
-    assert {"Prodigal", "Sey", "Aviary", "Tanat", "Archers"}.issubset(roasted_roasters)
-    assert all(i["name"] for i in items)
-    assert all(i["roaster"] for i in items)
+@pytest.fixture(scope="module")
+def pages(real):
+    return real.pages()
+
+
+def test_every_page_exists_in_both_languages(pages, real):
+    english = {p for p in pages if not p.startswith("id/")}
+    assert {f"id/{p}" for p in english} == set(pages) - english
+    for name in ["index.html", "coffees/index.html", "green/index.html", "roasters/index.html"]:
+        assert name in english
+    for p in real.profiles:
+        assert f"roasters/{p['slug']}/index.html" in english
+
+
+def test_pages_are_well_formed_and_accessible(pages):
+    for name, text in pages.items():
+        doc = Doc(text)
+        assert doc.all("html")[0]["lang"] == ("id" if name.startswith("id/") else "en")
+        assert len(doc.all("h1")) == 1, name
+        assert len(doc.all("main")) == 1, name
+        ids = [a["id"] for _, a in doc.tags if a.get("id")]
+        assert len(ids) == len(set(ids)), name
+        labels = {a.get("for") for a in doc.all("label")}
+        for field in doc.all("select") + doc.all("input"):
+            assert field["id"] in labels, (name, field)
+        assert "user-scalable=no" not in text
+        assert "\u2014" not in re.sub(r"<li data-r=.*?</li>", "", text), name
+
+
+def test_internal_links_resolve(pages):
+    for name, text in pages.items():
+        for link in Doc(text).all("a") + Doc(text).all("form"):
+            href = link.get("href") or link.get("action")
+            if not href or href.startswith(("http", "#")):
+                continue
+            path = re.split(r"[?#]", href)[0]
+            target = normpath(join(dirname(name), path, "index.html"))
+            assert target in pages, f"{name} links to {href}"
+
+
+def test_i18n_keys_and_placeholders_match():
+    assert set(I18N["en"]) == set(I18N["id"])
+    for key, text in I18N["en"].items():
+        if isinstance(text, dict):
+            assert set(text) == set(I18N["id"][key])
+        else:
+            assert text and I18N["id"][key]
+            assert set(re.findall(r"{\w+}", text)) == set(re.findall(r"{\w+}", I18N["id"][key])), key
+
+
+def test_untrusted_text_is_escaped_and_bad_urls_dropped():
+    evil = "</script><img src=x onerror=alert(1)>"
+    out = build([bean(name=evil, tasting_notes=[evil], origin=evil, process_variety=evil, url="javascript:alert(1)")])
+    for text in out.values():
+        assert "<img src=x" not in text
+        assert "javascript:alert" not in text
+
+
+def test_all_catalogue_items_are_listed(pages, real):
+    beans = json.loads((ROOT / "data" / "beans.json").read_text(encoding="utf-8"))["beans"]
+    lots = json.loads((ROOT / "data" / "green_beans.json").read_text(encoding="utf-8"))["lots"]
+    assert len(beans) >= 20 and len(lots) >= 100
+    for prefix in ("", "id/"):
+        assert pages[f"{prefix}coffees/index.html"].count("<li data-r=") == len(beans)
+        assert pages[f"{prefix}green/index.html"].count("<li data-r=") == len(lots)
+    assert {b["roaster"] for b in beans} <= {p["key"] for p in real.profiles}
+
+
+def test_prices_weight_and_estimates_follow_language():
+    row = bean(price={"amount": 1234.5, "currency": "AED", "from": True}, weight_g=150)
+    out = build([row])
+    assert "From AED 1,234.50<small>150 g, about $336</small>" in out["coffees/index.html"]
+    assert "Mulai AED 1.234,50<small>150 g, sekitar $336</small>" in out["id/coffees/index.html"]
+
+
+def test_green_prices_and_missing_values():
+    lots = [
+        {"lot": "A", "roaster": "Imp", "price_per_lb": 9.45, "currency": "USD", "score": 86.5, "url": ""},
+        {"lot": "B", "roaster": "Imp", "price_cny": 105.0, "currency": "CNY", "url": ""},
+        {"lot": "C", "roaster": "Imp", "score": 88, "url": ""},
+    ]
+    en, idn = (build(lots=lots)[p + "green/index.html"] for p in ("", "id/"))
+    assert "$9.45 per lb" in en and "$9,45 per lb" in idn
+    assert "¥105 per pack<small>about $15</small>" in en
+    assert "Ask the seller" in en and "Tanya penjual" in idn
+    assert "Score 86.5" in en and "Skor 86,5" in idn
+    assert "Not stated" in en
+
+
+@pytest.mark.parametrize("text, group", [
+    ("Washed Geisha", "Washed"), ("Natural · 74158", "Natural"), ("Honey", "Honey"), ("", "Unknown"),
+    ("Geisha", "Unknown"), ("Anaerobic Natural", "Experimental"), ("Washed / Natural", "Mixed"),
+    ("primarily washed, with some anaerobic, natural, or honey", "Washed"), ("Anaerobic / Decaf", "Decaf"),
+    ("Washed / Zero Fermentation · 74158", "Washed"), ("Natural ASD · Laurina", "Experimental"),
+])
+def test_process_groups(text, group):
+    assert gen.process_group(text) == group
+
+
+def test_french_process_terms_are_translated():
+    assert gen.clean_process("Fermentation prolongée / Washed") == "Extended fermentation / Washed"
+
+
+def test_analysis_counts_menu_and_archive_once():
+    beans = [bean(id="a"), bean(id="b", origin="Brazil & Honduras", process_variety="Natural")]
+    a = gen.analyse(beans, [{"id": "a", "name": "dup"}, {"id": "c", "name": "Pacas", "origin": "", "process_variety": ""}])
+    assert (a["total"], a["current"], a["history"]) == (3, 2, 1)
+    assert dict(a["origins"]) == {"Panama": 1, "Brazil": 1, "Honduras": 1, "Unknown": 1}
+    assert dict(a["processes"]) == {"Washed": 1, "Natural": 1, "Unknown": 1}
+    assert dict(a["varieties"]) == {"Gesha": 1, "Pacas": 1}
+
+
+def test_roastery_page_states_machine_evidence_and_small_samples():
+    p = profile(machines=["Loring S7"], machine_status="official", machine_source="https://example.com/about")
+    text = build([bean()], profiles=[p])["roasters/x/index.html"]
+    assert "Loring S7" in text and "Stated by the roastery" in text
+    assert "too few to call a pattern" in text
+    unwatched = build(profiles=[profile()])["roasters/x/index.html"]
+    assert "Not known yet" in unwatched and "No live catalogue yet" in unwatched
+
+
+def test_profiles_are_complete():
+    profiles = json.loads((ROOT / "data" / "roaster_profiles.json").read_text(encoding="utf-8"))
+    assert len({p["slug"] for p in profiles}) == len(profiles)
+    for p in profiles:
+        assert p["about"]["en"] and p["about"]["id"] and p["location"]["en"] and p["location"]["id"]
+        assert gen.safe_url(p["website"])
+        assert "m_" + p["machine_status"] in I18N["en"]
+        # A named machine always needs a source, and an unknown one never has a name.
+        assert bool(p["machines"]) == (p["machine_status"] != "unknown") == bool(p["machine_source"])
+
+
+def test_roaster_without_profile_stops_the_build():
+    with pytest.raises(ValueError, match="Newcomer"):
+        build([bean(roaster="Newcomer")])
+
+
+def test_generate_writes_a_clean_folder(tmp_path):
+    out = tmp_path / "dist"
+    out.mkdir()
+    (out / "stale.html").write_text("old")
+    gen.generate_site(ROOT, out)
+    assert not (out / "stale.html").exists()
+    for name in ("index.html", "id/roasters/big-sur/index.html", "assets/site.css", "assets/globe.js"):
+        assert (out / name).stat().st_size > 500
+
+
+def test_old_and_reported_machines_are_marked_in_lists():
+    def index(status):
+        p = profile(machines=["Probat 5 kg"], machine_status=status, machine_source="https://example.com")
+        return build([bean()], profiles=[p])["roasters/index.html"]
+
+    assert "Probat 5 kg (first café)" in index("past")
+    assert "Probat 5 kg (reported)" in index("reported")
+    assert "Probat 5 kg</span>" in index("official")
+
+
+def test_mostly_unstated_processes_are_not_called_common():
+    beans = [bean(id=str(i), process_variety="Washed" if i < 3 else "") for i in range(12)]
+    text = build(beans)["roasters/x/index.html"]
+    assert "not stated for 9 of them" in text
+    assert "most common process" not in text
+
+
+def test_photos_come_from_the_shop_over_https():
+    shopify = "http://cdn.shopify.com/s/files/a.png?v=3&width=100&height=133&crop=center"
+    assert gen.photo_url(shopify, 160) == "https://cdn.shopify.com/s/files/a.png?v=3&width=160"
+    assert gen.photo_url("https://shop.test/a.png?x=1", 160) == "https://shop.test/a.png?x=1"
+    assert gen.photo_url("data:image/svg+xml,x", 160) == ""
+
+
+def test_photos_load_lazily_and_missing_ones_show_a_letter():
+    out = build([bean(image='https://e.test/a.png?"><script>'), bean(name="Zeta", roaster="Y")],
+                profiles=[profile(), profile(key="Y", slug="y", name="Y")])
+    page = out["coffees/index.html"]
+    assert page.count("<img ") == 1 and "<script>" not in page
+    assert 'loading="lazy"' in page and 'alt=""' in page
+    assert '<span class="ph" aria-hidden="true">Z</span>' in page
+    assert "<img" not in build(lots=[{"lot": "A", "roaster": "I"}])["green/index.html"]
