@@ -152,3 +152,47 @@ def test_update_all_script_is_portable_and_keeps_guard_rails() -> None:
     assert "git -C" in content and "rev-parse --show-toplevel" in content
     assert '"$ROASTED" -lt 20' in content
     assert '"$GREEN" -lt 100' in content
+
+
+def test_deploy_script_publishes_every_page_without_touching_checkout(tmp_path: Path) -> None:
+    import os
+    import shutil
+    import subprocess
+
+    env = {
+        **{k: v for k, v in os.environ.items() if not k.startswith("GIT_")},
+        "GIT_AUTHOR_NAME": "t", "GIT_AUTHOR_EMAIL": "t@example.com",
+        "GIT_COMMITTER_NAME": "t", "GIT_COMMITTER_EMAIL": "t@example.com",
+    }
+
+    def git(*args: str, cwd: Path) -> str:
+        return subprocess.run(
+            ["git", *args], cwd=cwd, env=env, check=True, capture_output=True, text=True
+        ).stdout.strip()
+
+    remote, repo = tmp_path / "remote.git", tmp_path / "repo"
+    git("init", "-q", "--bare", str(remote), cwd=tmp_path)
+    (repo / "scripts").mkdir(parents=True)
+    shutil.copy(ROOT / "scripts" / "deploy_pages.sh", repo / "scripts")
+    (repo / ".gitignore").write_text("site/dist/\n")
+    git("init", "-q", "-b", "main", cwd=repo)
+    git("remote", "add", "origin", str(remote), cwd=repo)
+    git("add", ".", cwd=repo)
+    git("commit", "-q", "-m", "start", cwd=repo)
+    head = git("rev-parse", "HEAD", cwd=repo)
+
+    script = ["bash", "scripts/deploy_pages.sh", "gh-pages"]
+    assert subprocess.run(script, cwd=repo, env=env, capture_output=True).returncode != 0
+
+    pages = ["index.html", "coffees/index.html", "green/index.html", "roasters/index.html", "id/index.html"]
+    for name in pages:
+        target = repo / "site" / "dist" / name
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_text(name)
+    subprocess.run(script, cwd=repo, env=env, check=True)
+
+    published = git("ls-tree", "-r", "--name-only", "gh-pages", cwd=remote).splitlines()
+    assert sorted(published) == sorted(pages)
+    assert git("rev-parse", "HEAD", cwd=repo) == head
+    assert git("status", "--porcelain", cwd=repo) == ""
+    assert subprocess.run([*script[:2], "main"], cwd=repo, env=env).returncode != 0

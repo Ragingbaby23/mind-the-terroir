@@ -17,7 +17,7 @@ say() { echo "[$(stamp)] $*" | tee -a "$LOG"; }
 say "=== mulai update harian ==="
 
 # ---------- 1. FETCH ----------
-say "fetch roasted (Sey + Archers, replace)..."
+say "fetch roasted (semua roastery)..."
 python3 scripts/fetch_roasters.py >>"$LOG" 2>&1 || say "PERINGATAN: fetch_roasters gagal (lanjut dengan data lama)"
 
 say "isi foto produk yang kurang..."
@@ -58,16 +58,7 @@ git push -q origin main || { say "ABORT: push main gagal"; exit 1; }
 
 # ---------- 5. DEPLOY GH-PAGES ----------
 say "deploy gh-pages..."
-git branch -D gh-pages 2>/dev/null
-git checkout -q --orphan gh-pages
-git rm -r --cached . -q
-cp site/index.html .
-git add index.html
-git commit -q -m "gh-pages: daily render $(date -u +%F)"
-git push -q -f origin gh-pages
-git checkout -q -f main
-git branch -D gh-pages -q
-rm -f index.html 2>/dev/null; rm -f generate.py 2>/dev/null
+bash scripts/deploy_pages.sh gh-pages >>"$LOG" 2>&1 || { say "ABORT: deploy gh-pages gagal"; exit 1; }
 
 # ---------- 6. VERIFIKASI ----------
 for i in $(seq 1 18); do
@@ -76,6 +67,6 @@ for i in $(seq 1 18); do
     [ "$i" -eq 18 ] && { say "PERINGATAN: Pages belum built setelah 3 menit (terakhir: $s)"; exit 2; }
     sleep 10
 done
-LIVE=$(curl -s https://ragingbaby23.github.io/mind-the-terroir/ | grep -o "badge green" | wc -l)
+LIVE=$(curl -s https://ragingbaby23.github.io/mind-the-terroir/green/ | grep -o "<li data-r=" | wc -l)
 say "live check: $LIVE kartu green di situs (harusnya ~$GREEN)"
 say "=== selesai ==="

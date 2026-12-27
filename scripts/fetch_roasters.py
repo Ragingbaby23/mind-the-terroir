@@ -1,9 +1,13 @@
-# fetch_roasters.py - live catalog fetcher for all 5 roasted coffee roasters -> data/beans.json
+# fetch_roasters.py - live catalog fetcher for all monitored roasteries -> data/beans.json
 # Roasters:
 #   - Prodigal (Shopify):  getprodigal.com/collections/roasted-coffee/products.json
 #   - Sey      (Shopify):  www.seycoffee.com/collections/coffee/products.json
 #   - Aviary   (Shopify):  aviary.coffee/products.json
 #   - Archers  (Shopify):  archerscoffee.com/collections/all/products.json (paginated)
+#   - Luna     (Shopify):  enjoylunacoffee.com/products.json (menu + archive history)
+#   - Big Sur  (Shopify):  bigsurcafe.com/products.json
+#   - Terraform (HTML):    www.terraformcoffee.com/collections/filter-beans (paginated)
+#   - The Espresso Lab (HTML): theespressolab.com/products/specialty-coffee + product pages
 #   - Tanat    (WooComm):  tanat.coffee/en/wp-json/wc/store/v1/products?category=18 (paginated)
 #
 # Per-roastery safe fallback: if any roaster fails (timeout, HTTP error, 0 results),
@@ -30,11 +34,15 @@ except ImportError:  # pragma: no cover - optional transport fallback
 
 ROOT = Path(__file__).resolve().parent.parent
 BEANS = ROOT / "data" / "beans.json"
+HISTORY = ROOT / "data" / "roaster_history.json"
 USER_AGENT = "Mozilla/5.0 (compatible; mind-the-terroir/1.0; +https://github.com/Ragingbaby23/mind-the-terroir)"
 REQUEST_DELAY = 0.35
 MAX_PAGES = 10
 
-ROASTER_ORDER = ("Prodigal", "Sey", "Aviary", "Tanat", "Archers")
+ROASTER_ORDER = (
+    "Prodigal", "Sey", "Aviary", "Tanat", "Archers",
+    "Luna", "The Espresso Lab", "Big Sur", "Terraform",
+)
 
 SHOPIFY_ROASTERS: dict[str, dict[str, Any]] = {
     "Prodigal": {
@@ -82,7 +90,32 @@ SHOPIFY_ROASTERS: dict[str, dict[str, Any]] = {
             r"capsule|subscription|drip|box of|gift\s*card|advent", re.I
         ),
     },
+    "Luna": {
+        "base_url": "https://enjoylunacoffee.com",
+        "collection_url": "https://enjoylunacoffee.com/products.json?limit=250&page={page}",
+        "currency": "CAD",
+        "cookies": {"cart_currency": "CAD", "localization": "CA"},
+        "product_type": "Coffee",
+        "exclude_tags": {"subscriptions"},
+        "exclude_title": re.compile(r"subscription|gift", re.I),
+        # Luna sells out between monthly roasts; its current menu stays useful.
+        "include_sold_out": True,
+    },
+    "Big Sur": {
+        "base_url": "https://bigsurcafe.com",
+        "collection_url": "https://bigsurcafe.com/products.json?limit=250&page={page}",
+        "currency": "USD",
+        "cookies": {"cart_currency": "USD", "localization": "US"},
+        "product_type": None,
+        "exclude_tags": set(),
+        "exclude_title": re.compile(r"subscription|gift\s*card|drip|mug|cup\b|tote|shirt", re.I),
+    },
 }
+
+TERRAFORM_BASE = "https://www.terraformcoffee.com"
+TERRAFORM_START = f"{TERRAFORM_BASE}/collections/filter-beans"
+ESPRESSO_LAB_BASE = "https://theespressolab.com"
+ESPRESSO_LAB_LIST = f"{ESPRESSO_LAB_BASE}/products/specialty-coffee"
 
 TANAT_CONFIG: dict[str, Any] = {
     "api_url": "https://tanat.coffee/en/wp-json/wc/store/v1/products?category=18&per_page=100&page={page}",
@@ -245,6 +278,7 @@ NOTE_RE_ANY = re.compile(r"we find ([a-z][^.]*?)\.", re.I)
 NOTE_RE_NOTES_OF = re.compile(r"(?:tasting\s+)?notes\s+of\s+([a-z][^.;]*?)(?:\.|;|with\s+a|bringing)", re.I)
 NOTE_RE_FEATURING = re.compile(r"featuring\s+([a-z][^.]*?)\.", re.I)
 NOTE_RE_FLAVORS = re.compile(r"(?:flavors?\s+(?:are|include)|big\s+with)\s+([a-z][^.]*?)\.", re.I)
+NOTE_RE_LIKE = re.compile(r"flavou?rs like\s+([a-z][^.]*?)\.", re.I)
 NOTE_RE_BRINGS = re.compile(r"brings\s+([a-z][^.]*?)\.", re.I)
 
 
@@ -296,6 +330,36 @@ def fetch_json(url: str, cookies: dict[str, str] | None = None) -> Any:
         cmd.append(url)
         out = subprocess.check_output(cmd, text=True, encoding="utf-8", errors="replace")
         return json.loads(out)
+
+
+def fetch_text(url: str) -> str:
+    """Fetch an HTML page with the catalogue's own User-Agent."""
+    # Terraform ignores the pagination cursor when Accept is exactly text/html.
+    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept": "*/*"})
+    with urllib.request.urlopen(req, timeout=25) as r:
+        return r.read().decode("utf-8", errors="replace")
+
+
+def slugify(value: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "-", value.lower()).strip("-")
+
+
+def parse_weight(text: str | None) -> int | None:
+    m = re.search(r"\b(\d+(?:\.\d+)?)\s*(kilograms?|kg|grams?|g)\b", text or "", re.I)
+    if not m:
+        return None
+    grams = float(m.group(1)) * (1000 if m.group(2).lower().startswith("k") else 1)
+    return round(grams) or None
+
+
+def product_weight(product: dict[str, Any]) -> int | None:
+    """Weight of the variant whose price is shown, only when the shop states it in words."""
+    variants = [v for v in product.get("variants") or [] if v.get("price")]
+    pool = [v for v in variants if v.get("available")] or variants
+    if not pool:
+        return None
+    cheapest = min(pool, key=lambda v: float(v["price"]))
+    return parse_weight(cheapest.get("title")) or parse_weight(product.get("title"))
 
 
 def min_price(product: dict[str, Any]) -> tuple[float | None, bool]:
@@ -395,6 +459,7 @@ def parse_notes(body_html: str | None) -> list[str]:
         NOTE_RE_NOTES_OF,
         NOTE_RE_FEATURING,
         NOTE_RE_FLAVORS,
+        NOTE_RE_LIKE,
         NOTE_RE_BRINGS,
     ):
         m = pattern.search(text)
@@ -459,6 +524,70 @@ def parse_aviary_fields(product: dict[str, Any]) -> tuple[str, str]:
     return origin, process_variety
 
 
+def labelled_fields(body_html: str | None) -> dict[str, str]:
+    """Read 'Label: value' lines from a product description."""
+    raw = re.sub(r"<\s*(?:br|/p|/div|/li)[^>]*>", "\n", body_html or "", flags=re.I)
+    fields: dict[str, str] = {}
+    for line in html.unescape(re.sub(r"<[^>]+>", "", raw)).splitlines():
+        m = re.match(r"^\s*([A-Za-z][A-Za-z ]{2,24}?)\s*[:：]\s*(.+?)\s*$", line)
+        if m:
+            fields.setdefault(m.group(1).lower(), re.sub(r"\s+", " ", m.group(2)))
+    return fields
+
+
+def labelled_notes(body_html: str | None) -> list[str]:
+    fields = labelled_fields(body_html)
+    for key in ("flavor notes", "tasting notes", "flavor"):
+        if fields.get(key):
+            return clean_note_list(fields[key])
+    return []
+
+
+TITLE_PROCESS = re.compile(
+    r"\b(anaerobic (?:washed|natural|honey)|semi-washed|washed|natural|honey)\b", re.I
+)
+
+
+def join_process(process: str, variety: str) -> str:
+    return " · ".join(p for p in (process.strip(), variety.strip()) if p)
+
+
+def parse_big_sur_fields(title: str, body_html: str | None) -> tuple[str, str, str]:
+    fields = labelled_fields(body_html)
+    origin = normalize_country(fields.get("country", "")) or scan_country_in_text(title)
+    name = re.sub(r"^\s*[\d/]+\s+(?:New Season|Best of Panama)\s*-?\s*", "", title, flags=re.I)
+    name = re.sub(r"\s*-\s*\d+\s*g\s*$", "", name, flags=re.I)
+    name = re.sub(r"[\u3000-\u9fff·]+[\s\w]*$", "", name).strip(" -")
+    if origin and name.lower().startswith(origin.lower() + " "):
+        name = name[len(origin):].strip()
+    m = TITLE_PROCESS.search(title) or TITLE_PROCESS.search(
+        fields.get("process") or fields.get("processing") or ""
+    )
+    process = m.group(1).title() if m else ""
+    return re.sub(r"\s+", " ", name), origin, join_process(process, fields.get("variety", ""))
+
+
+LUNA_VARIETIES = re.compile(
+    r"\b(pink bourbon|yellow caturra|caturra|gesha|pacas|sidra|chiroso|tabi|java|papayo|aj[ií]|"
+    r"parainema|ihcafe\s*90|castillo|batian|sl28|sl34|kurume|wolisho|dega|741\d\d)\b",
+    re.I,
+)
+LUNA_BODY_PROCESS = re.compile(
+    r"processed as (?:a |an )?(?:traditional )?(anaerobic natural|washed|natural|honey)\b", re.I
+)
+
+
+def parse_luna_fields(title: str, body_html: str | None) -> tuple[str, str, str]:
+    """'Producer (Variety) | Region, Country (2026)' -> name, origin, process and variety."""
+    name = title.rsplit("|", 1)[0].strip() if "|" in title else title.strip()
+    body = strip_html(body_html)
+    origin = scan_country_in_text(title) or scan_country_in_text(body)
+    m = TITLE_PROCESS.search(title) or LUNA_BODY_PROCESS.search(body)
+    process = "Decaf" if re.search(r"\bdecaf\b", title, re.I) else (m.group(1).title() if m else "")
+    found = [v if re.match(r"(?i)sl|ih|7", v) else v.title() for v in LUNA_VARIETIES.findall(title)]
+    return name, origin, join_process(process, ", ".join(dict.fromkeys(found)))
+
+
 def split_origin_title(title: str, roaster: str) -> tuple[str, str]:
     """Archers: 'Colombia - Finca X' -> ('Colombia', 'Finca X') if head is a country.
     Sey: '2026 Chelbessa; 2nd Selection - Ethiopia' -> ('Ethiopia', '2026 Chelbessa; 2nd Selection')."""
@@ -479,7 +608,7 @@ def split_origin_title(title: str, roaster: str) -> tuple[str, str]:
 
 
 def should_include_shopify_product(product: dict[str, Any], cfg: dict[str, Any]) -> bool:
-    if not in_stock(product):
+    if not in_stock(product) and not cfg.get("include_sold_out"):
         return False
     if cfg.get("product_type") and product.get("product_type") != cfg["product_type"]:
         return False
@@ -512,6 +641,10 @@ def shopify_bean(
     elif roaster == "Aviary":
         name = raw_title
         origin, process_variety = parse_aviary_fields(product)
+    elif roaster == "Luna":
+        name, origin, process_variety = parse_luna_fields(raw_title, product.get("body_html"))
+    elif roaster == "Big Sur":
+        name, origin, process_variety = parse_big_sur_fields(raw_title, product.get("body_html"))
     else:
         name = raw_title
         origin = scan_country_in_text(strip_html(product.get("body_html")))
@@ -529,12 +662,14 @@ def shopify_bean(
             is_new = False
 
     return {
-        "id": f"{roaster.lower()}-{product['handle']}",
+        "id": f"{slugify(roaster)}-{product['handle']}",
         "roaster": roaster,
         "name": name,
         "origin": origin or "",
         "process_variety": process_variety or "",
-        "tasting_notes": parse_notes(product.get("body_html")),
+        "tasting_notes": labelled_notes(product.get("body_html"))
+        or parse_notes(product.get("body_html")),
+        "weight_g": product_weight(product),
         "price": {
             "amount": price,
             "currency": cfg["currency"],
@@ -691,9 +826,173 @@ def fetch_tanat(
     return [tanat_bean(it, today=today) for it in filtered]
 
 
+def fetch_luna_history(
+    fetcher: Callable[..., Any] = fetch_json, delay: float = REQUEST_DELAY
+) -> list[dict[str, str]]:
+    """Past Luna releases. Used for the roastery analysis, never listed as on sale."""
+    cfg = SHOPIFY_ROASTERS["Luna"]
+    history: list[dict[str, str]] = []
+    for page in range(1, MAX_PAGES + 1):
+        payload = fetcher(cfg["collection_url"].format(page=page), cookies=cfg["cookies"])
+        batch = payload.get("products", [])
+        for p in batch:
+            if p.get("product_type") != "Archive":
+                continue
+            name, origin, pv = parse_luna_fields(
+                html.unescape(p.get("title") or ""), p.get("body_html")
+            )
+            history.append(
+                {"id": f"luna-{p['handle']}", "name": name, "origin": origin, "process_variety": pv}
+            )
+        if len(batch) < 250:
+            break
+        if delay > 0:
+            time.sleep(delay)
+    return history
+
+
+def page_bean(roaster: str, slug: str, url: str, today: str | None, **fields: Any) -> dict[str, Any]:
+    return {
+        "id": f"{slugify(roaster)}-{slug}",
+        "roaster": roaster,
+        **fields,
+        "availability": "available",
+        "is_new": False,
+        "url": url,
+        "url_verified": True,
+        "last_updated": today or date.today().isoformat(),
+    }
+
+
+def fetch_terraform(
+    page_fetcher: Callable[[str], str] = fetch_text,
+    delay: float = REQUEST_DELAY,
+    today: str | None = None,
+) -> list[dict[str, Any]]:
+    beans: dict[str, dict[str, Any]] = {}
+    url = TERRAFORM_START
+    for _ in range(MAX_PAGES):
+        page = page_fetcher(url)
+        known = len(beans)
+        for slug, card in re.findall(
+            r'<a class="product-item[^"]*"[^>]*?href="/products/([\w-]+)"[^>]*>(.*?)</a>', page, re.S
+        ):
+            title_m = re.search(r'<img[^>]*?alt="([^"]+)"', card)
+            price_m = re.search(r"\$(\d[\d,]*\.\d\d)", strip_html(card))
+            if not title_m or not price_m:
+                continue
+            title = html.unescape(title_m.group(1)).strip()
+            rows = {
+                strip_html(k).lower(): strip_html(v)
+                for k, v in re.findall(r"<dt[^>]*>(.*?)</dt>\s*<dd[^>]*>(.*?)</dd>", card, re.S)
+            }
+            # Multi-lot listings name their processes under "Selection" instead.
+            process = rows.get("process", "")
+            if not process and TITLE_PROCESS.search(rows.get("selection", "")):
+                process = rows["selection"]
+            head, _, tail = title.partition(" - ")
+            origin = COUNTRY_MAP.get(head.strip().lower(), "")
+            img_m = re.search(r'<img[^>]*?\ssrc="([^"]+)"', card)
+            beans[slug] = page_bean(
+                "Terraform", slug, f"{TERRAFORM_BASE}/products/{slug}", today,
+                name=tail.strip() if origin and tail else title,
+                origin=origin or scan_country_in_text(rows.get("region", "") + " " + title),
+                process_variety=join_process(process, rows.get("variety", "")),
+                tasting_notes=clean_note_list(rows.get("tasting note", "").replace("+", ",")),
+                weight_g=None,
+                price={
+                    "amount": float(price_m.group(1).replace(",", "")),
+                    "currency": "USD",
+                    "from": "–" in strip_html(card)[-24:],
+                },
+                image=force_https(html.unescape(img_m.group(1))) if img_m else "",
+            )
+        next_m = re.search(r'href="(/collections/filter-beans\?direction=next[^"]+)"', page)
+        if not next_m or len(beans) == known:
+            break
+        url = TERRAFORM_BASE + html.unescape(next_m.group(1))
+        if delay > 0:
+            time.sleep(delay)
+    return list(beans.values())
+
+
+def parse_espresso_lab_page(page: str, slug: str, today: str | None) -> dict[str, Any] | None:
+    """Return a bean, or None for gear and sold-out lots."""
+    item: dict[str, Any] = {}
+    for block in re.findall(r'<script type="application/ld\+json">(.*?)</script>', page, re.S):
+        try:
+            data = json.loads(block)
+        except json.JSONDecodeError:
+            continue
+        if isinstance(data, dict) and data.get("@type") == "Product":
+            item = data
+    rows = {
+        strip_html(k).rstrip(" :").lower(): strip_html(v)
+        for k, v in re.findall(
+            r'class="label">(.*?)</span>\s*<span class="value">(.*?)</span>', page, re.S
+        )
+    }
+    offer = item.get("offers") or {}
+    if not rows.get("process type") or not str(offer.get("availability", "")).endswith("InStock"):
+        return None
+    country = re.search(r'class="jc-brand">(.*?)</div>', page, re.S)
+    tags = re.search(r'class="tasting-tags">(.*?)</div>', page, re.S)
+    process = re.sub(
+        r"^(Washed|Natural|Honey) Anaerobic$", r"Anaerobic \1", rows["process type"], flags=re.I
+    )
+    variety = rows.get("variety", "")
+    images = item.get("image") or [""]
+    weight = (item.get("weight") or {}).get("value")
+    return page_bean(
+        "The Espresso Lab", slug, f"{ESPRESSO_LAB_BASE}/products-details/{slug}", today,
+        name=html.unescape(item.get("name") or slug).strip(),
+        origin=normalize_country(strip_html(country.group(1))) if country else "",
+        process_variety=join_process(process, "" if variety.lower() == "mixed" else variety),
+        tasting_notes=[
+            strip_html(n).lower() for n in re.findall(r"<span>(.*?)</span>", tags.group(1), re.S)
+        ] if tags else [],
+        weight_g=int(weight) if weight else None,
+        price={
+            "amount": float(offer["price"]),
+            "currency": offer.get("priceCurrency", "AED"),
+            "from": False,
+        },
+        image=force_https(images[0] if isinstance(images, list) else images),
+    )
+
+
+def fetch_espresso_lab(
+    page_fetcher: Callable[[str], str] = fetch_text,
+    delay: float = REQUEST_DELAY,
+    today: str | None = None,
+) -> list[dict[str, Any]]:
+    listing = page_fetcher(ESPRESSO_LAB_LIST)
+    slugs = list(dict.fromkeys(re.findall(r"/products-details/([a-z0-9][\w-]*)", listing)))
+    beans: dict[tuple[str, float], dict[str, Any]] = {}
+    failed = 0
+    for slug in slugs:
+        if delay > 0:
+            time.sleep(delay)
+        try:
+            bean = parse_espresso_lab_page(
+                page_fetcher(f"{ESPRESSO_LAB_BASE}/products-details/{slug}"), slug, today
+            )
+        except Exception as exc:
+            failed += 1
+            print(f"[WARNING] [The Espresso Lab] {slug} skipped ({exc})")
+            continue
+        if bean:
+            # The shop lists the filter and espresso roast of one lot separately.
+            beans.setdefault((bean["name"], bean["price"]["amount"]), bean)
+    if slugs and failed > len(slugs) / 2:
+        raise RuntimeError(f"{failed} of {len(slugs)} product pages failed")
+    return list(beans.values())
+
+
 def update_beans_data(
     existing_data: dict[str, Any],
     fetcher: Callable[..., Any] = fetch_json,
+    page_fetcher: Callable[[str], str] = fetch_text,
     delay: float = REQUEST_DELAY,
     today: str | None = None,
 ) -> tuple[dict[str, Any], dict[str, dict[str, Any]]]:
@@ -715,6 +1014,10 @@ def update_beans_data(
         try:
             if roaster == "Tanat":
                 fresh = fetch_tanat(fetcher=fetcher, delay=delay, today=today)
+            elif roaster == "Terraform":
+                fresh = fetch_terraform(page_fetcher, delay=delay, today=today)
+            elif roaster == "The Espresso Lab":
+                fresh = fetch_espresso_lab(page_fetcher, delay=delay, today=today)
             else:
                 fresh = fetch_shopify_roaster(
                     roaster,
@@ -735,7 +1038,7 @@ def update_beans_data(
                     "after": len(old_list),
                 }
             else:
-                print(f"[{roaster}] {len(fresh)} beans in-stock (was {len(old_list)})")
+                print(f"[{roaster}] {len(fresh)} beans (was {len(old_list)})")
                 merged_beans.extend(fresh)
                 summary[roaster] = {
                     "status": "updated",
@@ -778,7 +1081,22 @@ def update_beans_data(
     return updated, summary
 
 
+def update_history() -> None:
+    """Refresh the archive used by roastery pages. A failure keeps the previous file."""
+    try:
+        history = fetch_luna_history()
+    except Exception as exc:
+        print(f"[WARNING] [Luna archive] fetch failed ({exc}) — keeping previous file")
+        return
+    if history:
+        HISTORY.write_text(
+            json.dumps({"Luna": history}, indent=1, ensure_ascii=False) + "\n", encoding="utf-8"
+        )
+        print(f"[Luna archive] {len(history)} past releases")
+
+
 def main() -> None:
+    update_history()
     data = json.loads(BEANS.read_text(encoding="utf-8"))
     updated, summary = update_beans_data(data)
     if not any(s["status"] == "updated" for s in summary.values()):

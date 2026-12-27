@@ -2,8 +2,8 @@
  "meta": {
   "project": "Mind the Terroir",
   "version": "0.3",
-  "updated_at": "2026-12-26T07:00:13+00:00",
-  "note": "beans per roaster: Archers 227, Aviary 2, Prodigal 11, Sey 9, Tanat 76"
+  "updated_at": "2026-12-27T05:44:59+00:00",
+  "note": "beans per roaster: Archers 227, Aviary 2, Big Sur 27, Luna 6, Prodigal 11, Sey 9, Tanat 76, Terraform 23, The Espresso Lab 28"
  },
  "roasters": [
   {
@@ -49,6 +49,38 @@
    "source_page": "https://archerscoffee.com/collections/all",
    "adapter_status": "active",
    "fallback": "https://every.coffee/roaster/archers"
+  },
+  {
+   "name": "Luna",
+   "location": "Langley, British Columbia, Canada",
+   "website": "https://enjoylunacoffee.com",
+   "currency": "CAD",
+   "source_page": "https://enjoylunacoffee.com/collections/coffees",
+   "adapter_status": "active"
+  },
+  {
+   "name": "The Espresso Lab",
+   "location": "Dubai, UAE",
+   "website": "https://theespressolab.com",
+   "currency": "AED",
+   "source_page": "https://theespressolab.com/products/specialty-coffee",
+   "adapter_status": "active"
+  },
+  {
+   "name": "Big Sur",
+   "location": "Shanghai, China",
+   "website": "https://bigsurcafe.com",
+   "currency": "USD",
+   "source_page": "https://bigsurcafe.com/collections/all",
+   "adapter_status": "active"
+  },
+  {
+   "name": "Terraform",
+   "location": "Shanghai, China",
+   "website": "https://www.terraformcoffee.com",
+   "currency": "USD",
+   "source_page": "https://www.terraformcoffee.com/collections/filter-beans",
+   "adapter_status": "active"
   }
  ],
  "beans": [
@@ -6421,6 +6453,2006 @@
    "url_verified": true,
    "last_updated": "2026-12-26",
    "image": "https://cdn.shopify.com/s/files/1/0260/4302/3426/files/Yemen_Wadi_Al_Sallol_Box_1.png?v=1784020365"
+  },
+  {
+   "id": "luna-faver-ninco-pink-bourbon-huila-colombia-2",
+   "roaster": "Luna",
+   "name": "Faver Ninco (Pink Bourbon)",
+   "origin": "Colombia",
+   "process_variety": "Pink Bourbon",
+   "tasting_notes": [],
+   "weight_g": 250,
+   "price": {
+    "amount": 33.5,
+    "currency": "CAD",
+    "from": true
+   },
+   "availability": "sold_out",
+   "is_new": true,
+   "url": "https://enjoylunacoffee.com/products/faver-ninco-pink-bourbon-huila-colombia-2",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0736/6829/6761/files/Faver-Pink-Bourbon-_2026_-retail-photo-web.jpg?v=1796968236"
+  },
+  {
+   "id": "luna-carlos-ordonez-honey-narino-colombia",
+   "roaster": "Luna",
+   "name": "Carlos Ordoñez Honey",
+   "origin": "Colombia",
+   "process_variety": "Honey",
+   "tasting_notes": [
+    "grape jam",
+    "tart berries"
+   ],
+   "weight_g": 250,
+   "price": {
+    "amount": 33.0,
+    "currency": "CAD",
+    "from": true
+   },
+   "availability": "sold_out",
+   "is_new": true,
+   "url": "https://enjoylunacoffee.com/products/carlos-ordonez-honey-narino-colombia",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0736/6829/6761/files/Carlos_Ordonez_Bag_Photo_For_Web_1300px.jpg?v=1796616884"
+  },
+  {
+   "id": "luna-jose-angel-lopez-gesha-los-andes-honduras-copy",
+   "roaster": "Luna",
+   "name": "José Angel Lopez (Gesha & Pacas)",
+   "origin": "Honduras",
+   "process_variety": "Washed · Gesha, Pacas",
+   "tasting_notes": [],
+   "weight_g": 250,
+   "price": {
+    "amount": 38.0,
+    "currency": "CAD",
+    "from": true
+   },
+   "availability": "sold_out",
+   "is_new": false,
+   "url": "https://enjoylunacoffee.com/products/jose-angel-lopez-gesha-los-andes-honduras-copy",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0736/6829/6761/files/Gesha_Jose_Angel_Lopez_Bag_Photo_For_Web_1300px-2026.jpg?v=1796616986"
+  },
+  {
+   "id": "luna-basha-bekele-natural-minis-sidama-ethiopia-copy",
+   "roaster": "Luna",
+   "name": "Hanan Million Natural",
+   "origin": "Ethiopia",
+   "process_variety": "Natural",
+   "tasting_notes": [],
+   "weight_g": 250,
+   "price": {
+    "amount": 33.0,
+    "currency": "CAD",
+    "from": true
+   },
+   "availability": "sold_out",
+   "is_new": false,
+   "url": "https://enjoylunacoffee.com/products/basha-bekele-natural-minis-sidama-ethiopia-copy",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0736/6829/6761/files/IMG_6572_1000px.jpg?v=1792785011"
+  },
+  {
+   "id": "luna-hanan-million-natural-guji-ethiopia-copy",
+   "roaster": "Luna",
+   "name": "Moata Raya Lunar Honey",
+   "origin": "Ethiopia",
+   "process_variety": "Honey",
+   "tasting_notes": [],
+   "weight_g": 250,
+   "price": {
+    "amount": 33.0,
+    "currency": "CAD",
+    "from": true
+   },
+   "availability": "sold_out",
+   "is_new": false,
+   "url": "https://enjoylunacoffee.com/products/hanan-million-natural-guji-ethiopia-copy",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0736/6829/6761/files/IMG_6570_1000px_7295971c-7030-4f76-9092-fd32364a1ab0.jpg?v=1796665893"
+  },
+  {
+   "id": "luna-basha-bekele-natural-minis-sidama-ethiopia",
+   "roaster": "Luna",
+   "name": "Basha Bekele Natural (minis)",
+   "origin": "Ethiopia",
+   "process_variety": "Natural",
+   "tasting_notes": [],
+   "weight_g": 250,
+   "price": {
+    "amount": 32.0,
+    "currency": "CAD",
+    "from": true
+   },
+   "availability": "sold_out",
+   "is_new": false,
+   "url": "https://enjoylunacoffee.com/products/basha-bekele-natural-minis-sidama-ethiopia",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0736/6829/6761/files/IMG_6568_1000px.jpg?v=1793335423"
+  },
+  {
+   "id": "the-espresso-lab-bombe-washed-7",
+   "roaster": "The Espresso Lab",
+   "name": "Bombe Washed",
+   "origin": "Ethiopia",
+   "process_variety": "Washed · 74158",
+   "tasting_notes": [
+    "floral",
+    "apple",
+    "brown sugar"
+   ],
+   "weight_g": 200,
+   "price": {
+    "amount": 80.0,
+    "currency": "AED",
+    "from": false
+   },
+   "image": "https://theespressolab.com/storage/products/gallery/images/gMGwUMUd91ex2OevWe11zoxY1qsy99FQsR2FBhke.png",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://theespressolab.com/products-details/bombe-washed-7",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "the-espresso-lab-nocturne-8",
+   "roaster": "The Espresso Lab",
+   "name": "Nocturne",
+   "origin": "Brazil",
+   "process_variety": "Natural · Yellow Bourbon",
+   "tasting_notes": [
+    "chocolate",
+    "toasted hazelnut",
+    "tobbaco"
+   ],
+   "weight_g": 200,
+   "price": {
+    "amount": 95.0,
+    "currency": "AED",
+    "from": false
+   },
+   "image": "https://theespressolab.com/storage/products/gallery/images/qneeRpzcXBMnJtToVji6A3tnLBngPwA9WEJnQHGp.png",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://theespressolab.com/products-details/nocturne-8",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "the-espresso-lab-samambaia-natural-arara-15",
+   "roaster": "The Espresso Lab",
+   "name": "Samambaia Natural Arara",
+   "origin": "Brazil",
+   "process_variety": "Natural · Arara",
+   "tasting_notes": [
+    "stone fruits",
+    "milk chocolate",
+    "hazelnuts"
+   ],
+   "weight_g": 200,
+   "price": {
+    "amount": 100.0,
+    "currency": "AED",
+    "from": false
+   },
+   "image": "https://theespressolab.com/storage/products/gallery/images/H6i2Is9nooaSPxcOMzlhvnIo5L37Zoy7SU9uIDZm.png",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://theespressolab.com/products-details/samambaia-natural-arara-15",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "the-espresso-lab-agricola-geisha-oxidized-natural-27",
+   "roaster": "The Espresso Lab",
+   "name": "Agricola Geisha Oxidized Natural 27",
+   "origin": "Panama",
+   "process_variety": "Oxidized Natural · Geisha",
+   "tasting_notes": [
+    "jasmine",
+    "oranges",
+    "honey"
+   ],
+   "weight_g": 100,
+   "price": {
+    "amount": 325.0,
+    "currency": "AED",
+    "from": false
+   },
+   "image": "https://theespressolab.com/storage/products/gallery/images/LCP2RJikX6y4mYR7GQuAwzWb764oGDOIGek3lBeD.png",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://theespressolab.com/products-details/agricola-geisha-oxidized-natural-27",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "the-espresso-lab-alta-verapaz-honey-2",
+   "roaster": "The Espresso Lab",
+   "name": "Alta Verapaz Honey",
+   "origin": "Guatemala",
+   "process_variety": "Honey · Caturra",
+   "tasting_notes": [
+    "chocolate",
+    "apple",
+    "cherry",
+    "lemongrass"
+   ],
+   "weight_g": 200,
+   "price": {
+    "amount": 110.0,
+    "currency": "AED",
+    "from": false
+   },
+   "image": "https://theespressolab.com/storage/products/gallery/images/85EwuO1yRVlDqBiX4eJrEdcfRo2Alq76wiVNVbYX.png",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://theespressolab.com/products-details/alta-verapaz-honey-2",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "the-espresso-lab-auromar-firestone-7",
+   "roaster": "The Espresso Lab",
+   "name": "Auromar Firestone",
+   "origin": "Panama",
+   "process_variety": "Anaerobic Washed · Geisha",
+   "tasting_notes": [
+    "jasmine",
+    "longan",
+    "yuzu"
+   ],
+   "weight_g": 100,
+   "price": {
+    "amount": 175.0,
+    "currency": "AED",
+    "from": false
+   },
+   "image": "https://theespressolab.com/storage/products/gallery/images/acJ6OldfRlDj66sZy9ypkwPHvUZ3WO4e9DePejKr.png",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://theespressolab.com/products-details/auromar-firestone-7",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "the-espresso-lab-cgle-la-margaritas-geisha-honey-2",
+   "roaster": "The Espresso Lab",
+   "name": "CGLE La Margaritas Geisha Honey",
+   "origin": "Colombia",
+   "process_variety": "Honey · Geisha",
+   "tasting_notes": [
+    "mango",
+    "orange",
+    "stone fruits",
+    "floral"
+   ],
+   "weight_g": 100,
+   "price": {
+    "amount": 145.01,
+    "currency": "AED",
+    "from": false
+   },
+   "image": "https://theespressolab.com/storage/products/gallery/images/WnVkI6CBisdncP2gHvZYx7q5PzLWyamlyhGXAvwS.png",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://theespressolab.com/products-details/cgle-la-margaritas-geisha-honey-2",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "the-espresso-lab-cota-kodu-coco-5",
+   "roaster": "The Espresso Lab",
+   "name": "Cota Kodu Coco",
+   "origin": "Colombia",
+   "process_variety": "Co-Fermented Washed · Castillo",
+   "tasting_notes": [
+    "toasted coconut",
+    "milk chocolate",
+    "vanilla"
+   ],
+   "weight_g": 100,
+   "price": {
+    "amount": 105.0,
+    "currency": "AED",
+    "from": false
+   },
+   "image": "https://theespressolab.com/storage/products/gallery/images/CUPgPFANfmomRhwAaMBKjeDDUtWoUBQXs3ALmc8U.png",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://theespressolab.com/products-details/cota-kodu-coco-5",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "the-espresso-lab-cota-tropical-popsicle-5",
+   "roaster": "The Espresso Lab",
+   "name": "Cota Tropical Popsicle",
+   "origin": "Colombia",
+   "process_variety": "Co-Fermented Washed · Pink Bourbon",
+   "tasting_notes": [
+    "passion fruit",
+    "orange soda",
+    "tropical fruit"
+   ],
+   "weight_g": 100,
+   "price": {
+    "amount": 105.0,
+    "currency": "AED",
+    "from": false
+   },
+   "image": "https://theespressolab.com/storage/products/gallery/images/sqoWuaB7tZncKjz1z0KmRXQE1mlnK1W9dtqMcyRX.png",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://theespressolab.com/products-details/cota-tropical-popsicle-5",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "the-espresso-lab-daterra-laurina-anaerobic-natural-lot-tb13",
+   "roaster": "The Espresso Lab",
+   "name": "Daterra Laurina Anaerobic Natural Lot TB13",
+   "origin": "Brazil",
+   "process_variety": "Anaerobic Natural · Laurina",
+   "tasting_notes": [
+    "red plum",
+    "milk chocolate",
+    "citrus fruit"
+   ],
+   "weight_g": 100,
+   "price": {
+    "amount": 130.0,
+    "currency": "AED",
+    "from": false
+   },
+   "image": "https://theespressolab.com/storage/products/gallery/images/a0zniSoKiLa4nnqIvqhfGuP0hLT5hVobMGcTj89i.png",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://theespressolab.com/products-details/daterra-laurina-anaerobic-natural-lot-tb13",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "the-espresso-lab-el-indio-natural-4",
+   "roaster": "The Espresso Lab",
+   "name": "El Indio Natural",
+   "origin": "Colombia",
+   "process_variety": "Natural",
+   "tasting_notes": [
+    "tropical fruits",
+    "oranges",
+    "brown sugar"
+   ],
+   "weight_g": 200,
+   "price": {
+    "amount": 90.0,
+    "currency": "AED",
+    "from": false
+   },
+   "image": "https://theespressolab.com/storage/products/gallery/images/brNghRSQtT5cF2um0rYohvPhfXtnexsXLxxfNpo7.png",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://theespressolab.com/products-details/el-indio-natural-4",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "the-espresso-lab-el-olingo-geisha-natural",
+   "roaster": "The Espresso Lab",
+   "name": "El Olingo Geisha Natural",
+   "origin": "Honduras",
+   "process_variety": "Natural · Geisha",
+   "tasting_notes": [
+    "floral",
+    "stone fruits",
+    "oranges"
+   ],
+   "weight_g": 100,
+   "price": {
+    "amount": 85.0,
+    "currency": "AED",
+    "from": false
+   },
+   "image": "https://theespressolab.com/storage/products/gallery/images/QwXOm7d1fO6Y0plHuKdbRQfhUr93wR7aBRABL1BI.png",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://theespressolab.com/products-details/el-olingo-geisha-natural",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "the-espresso-lab-el-rubi-parainema-anaerobic-washed-lot-a",
+   "roaster": "The Espresso Lab",
+   "name": "El Rubi Parainema Anaerobic Washed Lot A",
+   "origin": "Honduras",
+   "process_variety": "Anaerobic Washed · Parainema",
+   "tasting_notes": [
+    "honey",
+    "cranberry",
+    "apple"
+   ],
+   "weight_g": 100,
+   "price": {
+    "amount": 60.0,
+    "currency": "AED",
+    "from": false
+   },
+   "image": "https://theespressolab.com/storage/products/gallery/images/TiBtcOQz15vMx6GwAAHfCw2YfTioOe3paPLQhvw2.png",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://theespressolab.com/products-details/el-rubi-parainema-anaerobic-washed-lot-a",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "the-espresso-lab-el-rubi-parainema-anaerobic-washed-lot-b",
+   "roaster": "The Espresso Lab",
+   "name": "El Rubi Parainema Anaerobic Washed Lot B",
+   "origin": "Honduras",
+   "process_variety": "Anaerobic Washed · Parainema",
+   "tasting_notes": [
+    "floral",
+    "honey",
+    "apple"
+   ],
+   "weight_g": 100,
+   "price": {
+    "amount": 60.0,
+    "currency": "AED",
+    "from": false
+   },
+   "image": "https://theespressolab.com/storage/products/gallery/images/NdDQSWfYJrG37EczALdAiDn7aWIkg5BInXbB3D15.png",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://theespressolab.com/products-details/el-rubi-parainema-anaerobic-washed-lot-b",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "the-espresso-lab-el-salto-cielo-015",
+   "roaster": "The Espresso Lab",
+   "name": "El Salto CIELO 015",
+   "origin": "Panama",
+   "process_variety": "Natural ASD · Laurina",
+   "tasting_notes": [
+    "floral",
+    "molasses",
+    "chocolate"
+   ],
+   "weight_g": 100,
+   "price": {
+    "amount": 179.99,
+    "currency": "AED",
+    "from": false
+   },
+   "image": "https://theespressolab.com/storage/products/gallery/images/o71awDFuzHvIMWrJtYg9vQIR3xmjJDzVGjp11zMm.png",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://theespressolab.com/products-details/el-salto-cielo-015",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "the-espresso-lab-finca-feryen-sl28-washed",
+   "roaster": "The Espresso Lab",
+   "name": "Finca Feryen SL28 Washed",
+   "origin": "Panama",
+   "process_variety": "Washed · SL28",
+   "tasting_notes": [
+    "red apple",
+    "honey",
+    "floral"
+   ],
+   "weight_g": 100,
+   "price": {
+    "amount": 110.0,
+    "currency": "AED",
+    "from": false
+   },
+   "image": "https://theespressolab.com/storage/products/gallery/images/JDAcuJo0zAQj5eP80Uobh6WxrNnZAAwawbY6cQjT.png",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://theespressolab.com/products-details/finca-feryen-sl28-washed",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "the-espresso-lab-finca-milan-caturra-washed",
+   "roaster": "The Espresso Lab",
+   "name": "Finca Milan Caturra Washed",
+   "origin": "Colombia",
+   "process_variety": "Nitro Advanced Washed · Caturra",
+   "tasting_notes": [
+    "cantaloupe",
+    "peach",
+    "candy"
+   ],
+   "weight_g": 100,
+   "price": {
+    "amount": 65.0,
+    "currency": "AED",
+    "from": false
+   },
+   "image": "https://theespressolab.com/storage/products/gallery/images/3v7wpjdR2dEKPMKWRxCOLj5qEQaWBg11yF7STJvw.png",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://theespressolab.com/products-details/finca-milan-caturra-washed",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "the-espresso-lab-guji-hambela-rogicha-20",
+   "roaster": "The Espresso Lab",
+   "name": "Guji Hambela Rogicha",
+   "origin": "Ethiopia",
+   "process_variety": "Natural · Heirloom",
+   "tasting_notes": [
+    "berries",
+    "blackcurrant",
+    "honey"
+   ],
+   "weight_g": 200,
+   "price": {
+    "amount": 80.0,
+    "currency": "AED",
+    "from": false
+   },
+   "image": "https://theespressolab.com/storage/products/gallery/images/6EbK93wPQIU4wbiFtxJk3XGZcy9WhyumH6SdRgY4.png",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://theespressolab.com/products-details/guji-hambela-rogicha-20",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "the-espresso-lab-hacienda-la-esmeralda-geisha-reina-6",
+   "roaster": "The Espresso Lab",
+   "name": "Hacienda La Esmeralda Geisha Reina 6",
+   "origin": "Panama",
+   "process_variety": "Natural · Geisha",
+   "tasting_notes": [
+    "orange blossoms",
+    "clementine",
+    "raspberry"
+   ],
+   "weight_g": 100,
+   "price": {
+    "amount": 425.0,
+    "currency": "AED",
+    "from": false
+   },
+   "image": "https://theespressolab.com/storage/products/gallery/images/nSjzZS37dxU9yh5sGh1lKZf3qEUJvFS8uCjbnqPx.png",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://theespressolab.com/products-details/hacienda-la-esmeralda-geisha-reina-6",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "the-espresso-lab-harusuke-14",
+   "roaster": "The Espresso Lab",
+   "name": "Harusuke",
+   "origin": "Ethiopia",
+   "process_variety": "Anaerobic Natural · Heirloom",
+   "tasting_notes": [
+    "cherry",
+    "peach",
+    "berry gums",
+    "mandarin oranges"
+   ],
+   "weight_g": 200,
+   "price": {
+    "amount": 100.0,
+    "currency": "AED",
+    "from": false
+   },
+   "image": "https://theespressolab.com/storage/products/gallery/images/73wPPbSflPwKrcSoXNfYoEgx0nVxM2tV0SV15Waw.png",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://theespressolab.com/products-details/harusuke-14",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "the-espresso-lab-inmaculada-fellow-farm-4",
+   "roaster": "The Espresso Lab",
+   "name": "Inmaculada Fellow Farm",
+   "origin": "Colombia",
+   "process_variety": "Anaerobic Natural · Pink Bourbon",
+   "tasting_notes": [
+    "dried orange",
+    "red apple",
+    "milk chocolate"
+   ],
+   "weight_g": 200,
+   "price": {
+    "amount": 140.0,
+    "currency": "AED",
+    "from": false
+   },
+   "image": "https://theespressolab.com/storage/products/gallery/images/vZ4iy02nz6WgdJ4ylFop3NLv4pr6cO4v4N9uez6Y.png",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://theespressolab.com/products-details/inmaculada-fellow-farm-4",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "the-espresso-lab-janson-geisha-lot-195",
+   "roaster": "The Espresso Lab",
+   "name": "Janson Geisha Lot 195",
+   "origin": "Panama",
+   "process_variety": "Natural · Geisha",
+   "tasting_notes": [
+    "jasmine",
+    "peach",
+    "orange candy"
+   ],
+   "weight_g": 100,
+   "price": {
+    "amount": 270.0,
+    "currency": "AED",
+    "from": false
+   },
+   "image": "https://theespressolab.com/storage/products/gallery/images/Mc3onGpQSvOHwbRzACh2cA498kp7fC2gLNQCb94m.png",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://theespressolab.com/products-details/janson-geisha-lot-195",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "the-espresso-lab-janson-geisha-lot-34-7",
+   "roaster": "The Espresso Lab",
+   "name": "Janson Geisha Lot 34",
+   "origin": "Panama",
+   "process_variety": "Natural · Geisha",
+   "tasting_notes": [
+    "cacao nibs",
+    "tropical fruits",
+    "pineapple"
+   ],
+   "weight_g": 100,
+   "price": {
+    "amount": 305.0,
+    "currency": "AED",
+    "from": false
+   },
+   "image": "https://theespressolab.com/storage/products/gallery/images/CNa7hqvw7C7tqJNaGsz5kYiU6cl6wsx7jRSc4OQd.png",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://theespressolab.com/products-details/janson-geisha-lot-34-7",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "the-espresso-lab-kamavindi-cianda-sl28-natural-7",
+   "roaster": "The Espresso Lab",
+   "name": "Kamavindi Cianda SL28 Natural",
+   "origin": "Kenya",
+   "process_variety": "Natural · SL28",
+   "tasting_notes": [
+    "berries",
+    "red grape",
+    "caramel"
+   ],
+   "weight_g": 200,
+   "price": {
+    "amount": 100.0,
+    "currency": "AED",
+    "from": false
+   },
+   "image": "https://theespressolab.com/storage/products/gallery/images/XUYsT8AQSlmsnMmg5Ecz1CtQEbWAPzdFt9Cpaxwj.png",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://theespressolab.com/products-details/kamavindi-cianda-sl28-natural-7",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "the-espresso-lab-la-negrita-mundo-novo-4",
+   "roaster": "The Espresso Lab",
+   "name": "La Negrita Mundo Novo",
+   "origin": "Colombia",
+   "process_variety": "Natural · Mundo Novo",
+   "tasting_notes": [
+    "grape",
+    "pomelo",
+    "brown spices"
+   ],
+   "weight_g": 100,
+   "price": {
+    "amount": 235.0,
+    "currency": "AED",
+    "from": false
+   },
+   "image": "https://theespressolab.com/storage/products/gallery/images/vjVJM3CIS9cTCiAWPJ9SPXaNjwNu9Z4VL06LTU3O.png",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://theespressolab.com/products-details/la-negrita-mundo-novo-4",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "the-espresso-lab-mi-finquita-tel-lot",
+   "roaster": "The Espresso Lab",
+   "name": "Mi Finquita TEL Lot",
+   "origin": "Panama",
+   "process_variety": "Natural · Geisha",
+   "tasting_notes": [
+    "pineapple",
+    "honeysuckle",
+    "red plum"
+   ],
+   "weight_g": 100,
+   "price": {
+    "amount": 480.0,
+    "currency": "AED",
+    "from": false
+   },
+   "image": "https://theespressolab.com/storage/products/gallery/images/aCD09dP8XMYMNLm2m3v9Q9PZmx2lbfQBWmIDYUAf.png",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://theespressolab.com/products-details/mi-finquita-tel-lot",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "the-espresso-lab-mi-finquita-geisha-lot-153-2",
+   "roaster": "The Espresso Lab",
+   "name": "Mi Finquita Geisha Lot 153",
+   "origin": "Panama",
+   "process_variety": "Natural · Geisha",
+   "tasting_notes": [
+    "lychee",
+    "coffee blossom",
+    "stone fruits"
+   ],
+   "weight_g": 100,
+   "price": {
+    "amount": 515.0,
+    "currency": "AED",
+    "from": false
+   },
+   "image": "https://theespressolab.com/storage/products/gallery/images/2Ycz5tgAmYJsFHd1QP3KvNwaT9Q3R6NkIzbKOCry.png",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://theespressolab.com/products-details/mi-finquita-geisha-lot-153-2",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "the-espresso-lab-samambaia-natural-yellow-catucai",
+   "roaster": "The Espresso Lab",
+   "name": "Samambaia Natural Yellow Catucai",
+   "origin": "Brazil",
+   "process_variety": "Natural · Yellow Catucai",
+   "tasting_notes": [
+    "roasted almonds",
+    "chocolate",
+    "tangerines"
+   ],
+   "weight_g": 200,
+   "price": {
+    "amount": 80.0,
+    "currency": "AED",
+    "from": false
+   },
+   "image": "https://theespressolab.com/storage/products/gallery/images/cPp1GS7Yrx04V9Ij7iMdPmKQTFPfERxXtHImmlIx.png",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://theespressolab.com/products-details/samambaia-natural-yellow-catucai",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "big-sur-26-27-new-season-ecuador-finca-alaska-del-sur-washed-typica-mejorado-南阿拉斯加-水洗加强铁皮卡-150g",
+   "roaster": "Big Sur",
+   "name": "Finca Alaska del Sur Washed Typica Mejorado",
+   "origin": "Ecuador",
+   "process_variety": "Washed · Typica Mejorado",
+   "tasting_notes": [
+    "plum",
+    "raspberry",
+    "cherry",
+    "sweet apricot"
+   ],
+   "weight_g": 150,
+   "price": {
+    "amount": 45.0,
+    "currency": "USD",
+    "from": false
+   },
+   "availability": "available",
+   "is_new": true,
+   "url": "https://bigsurcafe.com/products/26-27-new-season-ecuador-finca-alaska-del-sur-washed-typica-mejorado-南阿拉斯加-水洗加强铁皮卡-150g",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0680/8079/5738/files/1_41-1.png?v=1797177056"
+  },
+  {
+   "id": "big-sur-26-27-new-season-ecuador-finca-alaska-del-sur-washed-geisha-南阿拉斯加-水洗瑰夏-150g",
+   "roaster": "Big Sur",
+   "name": "Finca Alaska del Sur Washed Geisha",
+   "origin": "Ecuador",
+   "process_variety": "Washed · Geisha",
+   "tasting_notes": [
+    "citrus",
+    "berry",
+    "white grape",
+    "apricot",
+    "peach"
+   ],
+   "weight_g": 150,
+   "price": {
+    "amount": 45.0,
+    "currency": "USD",
+    "from": false
+   },
+   "availability": "available",
+   "is_new": true,
+   "url": "https://bigsurcafe.com/products/26-27-new-season-ecuador-finca-alaska-del-sur-washed-geisha-南阿拉斯加-水洗瑰夏-150g",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0680/8079/5738/files/1_42-1_91ee6881-1d2d-43ea-ab17-f2d220854785.png?v=1797177320"
+  },
+  {
+   "id": "big-sur-26-27-new-season-peru-la-lucuma-washed-geisha-vsc27-蛋黄果庄园-水洗瑰夏-150g",
+   "roaster": "Big Sur",
+   "name": "La Lúcuma Washed Geisha VSC27",
+   "origin": "Peru",
+   "process_variety": "Washed · Geisha",
+   "tasting_notes": [
+    "white floral",
+    "perfume lemon",
+    "apricot",
+    "peach",
+    "berries"
+   ],
+   "weight_g": 150,
+   "price": {
+    "amount": 38.0,
+    "currency": "USD",
+    "from": false
+   },
+   "availability": "available",
+   "is_new": true,
+   "url": "https://bigsurcafe.com/products/26-27-new-season-peru-la-lucuma-washed-geisha-vsc27-蛋黄果庄园-水洗瑰夏-150g",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0680/8079/5738/files/1_49-1.png?v=1796885408"
+  },
+  {
+   "id": "big-sur-26-27-new-season-peru-el-mirador-washed-geisha-vsc21-米拉多水洗瑰夏-150g",
+   "roaster": "Big Sur",
+   "name": "El Mirador Washed Geisha VSC21",
+   "origin": "Peru",
+   "process_variety": "Washed · Geisha",
+   "tasting_notes": [
+    "jasmine",
+    "citrus",
+    "lemon",
+    "apricot",
+    "peach"
+   ],
+   "weight_g": 150,
+   "price": {
+    "amount": 45.0,
+    "currency": "USD",
+    "from": false
+   },
+   "availability": "available",
+   "is_new": true,
+   "url": "https://bigsurcafe.com/products/26-27-new-season-peru-el-mirador-washed-geisha-vsc21-米拉多水洗瑰夏-150g",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0680/8079/5738/files/1_48-1_d2d019de-2580-4f20-9af7-ae983073e4e9.png?v=1796885269"
+  },
+  {
+   "id": "big-sur-2026-best-of-panama-los-lajones-mirador-auction-lot-gw09-石墙bop-水洗第九名-30g",
+   "roaster": "Big Sur",
+   "name": "Los Lajones Mirador Auction Lot GW09",
+   "origin": "Panama",
+   "process_variety": "Geisha",
+   "tasting_notes": [
+    "jasmine",
+    "magnolia",
+    "nectar",
+    "citrus",
+    "bergamot",
+    "juice"
+   ],
+   "weight_g": 30,
+   "price": {
+    "amount": 200.0,
+    "currency": "USD",
+    "from": false
+   },
+   "availability": "available",
+   "is_new": false,
+   "url": "https://bigsurcafe.com/products/2026-best-of-panama-los-lajones-mirador-auction-lot-gw09-石墙bop-水洗第九名-30g",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0680/8079/5738/files/1_25_5aff6c38-b1d6-4f84-b2b0-82b6ad664677.png?v=1794992075"
+  },
+  {
+   "id": "big-sur-26-27-new-season-peru-finca-miraflores-cold-water-fermentation-honey-geisha-lot-8-赏花庄园-蜜处理瑰夏-150g",
+   "roaster": "Big Sur",
+   "name": "Finca Miraflores Cold Water Fermentation Honey Geisha LOT 8",
+   "origin": "Peru",
+   "process_variety": "Honey · Geisha",
+   "tasting_notes": [
+    "orange blossom",
+    "tangerine candy",
+    "cream",
+    "peach"
+   ],
+   "weight_g": 150,
+   "price": {
+    "amount": 26.0,
+    "currency": "USD",
+    "from": false
+   },
+   "availability": "available",
+   "is_new": false,
+   "url": "https://bigsurcafe.com/products/26-27-new-season-peru-finca-miraflores-cold-water-fermentation-honey-geisha-lot-8-赏花庄园-蜜处理瑰夏-150g",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0680/8079/5738/files/1_45-1_520ab56c-dff3-49f9-b759-95cbbffe8196.png?v=1794821791"
+  },
+  {
+   "id": "big-sur-26-27-new-season-peru-finca-miraflores-cold-water-fermentation-honey-bourbon-lot-6-赏花庄园-蜜处理波旁-150g",
+   "roaster": "Big Sur",
+   "name": "Finca Miraflores Cold Water Fermentation Honey Bourbon LOT 6",
+   "origin": "Peru",
+   "process_variety": "Honey · Bourbon",
+   "tasting_notes": [
+    "ugly orange",
+    "red bean paste",
+    "sweet apricot",
+    "red berries"
+   ],
+   "weight_g": 150,
+   "price": {
+    "amount": 16.0,
+    "currency": "USD",
+    "from": false
+   },
+   "availability": "available",
+   "is_new": false,
+   "url": "https://bigsurcafe.com/products/26-27-new-season-peru-finca-miraflores-cold-water-fermentation-honey-bourbon-lot-6-赏花庄园-蜜处理波旁-150g",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0680/8079/5738/files/1_47-1_d0484fd2-9942-45cf-8465-1c7ed618f784.png?v=1794823001"
+  },
+  {
+   "id": "big-sur-26-27-new-season-ecuador-finca-el-alisal-natural-sidra-150g",
+   "roaster": "Big Sur",
+   "name": "Finca El Alisal Natural Sidra",
+   "origin": "Ecuador",
+   "process_variety": "Natural · Sidra",
+   "tasting_notes": [
+    "hawthorn",
+    "orange juice",
+    "mango",
+    "passion fruit"
+   ],
+   "weight_g": 150,
+   "price": {
+    "amount": 39.0,
+    "currency": "USD",
+    "from": false
+   },
+   "availability": "available",
+   "is_new": false,
+   "url": "https://bigsurcafe.com/products/26-27-new-season-ecuador-finca-el-alisal-natural-sidra-150g",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0680/8079/5738/files/1_36-1_16e35697-ddbb-41f0-a84c-46de1ee7edb9.png?v=1793007862"
+  },
+  {
+   "id": "big-sur-26-new-season-colombia-narino-golden-moon-washed-geisha-150g",
+   "roaster": "Big Sur",
+   "name": "Nariño Golden Moon Washed Geisha",
+   "origin": "Colombia",
+   "process_variety": "Washed · Gesha",
+   "tasting_notes": [
+    "hibiscus",
+    "bergamot",
+    "apricot",
+    "berry",
+    "juicy"
+   ],
+   "weight_g": 150,
+   "price": {
+    "amount": 28.0,
+    "currency": "USD",
+    "from": false
+   },
+   "availability": "available",
+   "is_new": false,
+   "url": "https://bigsurcafe.com/products/26-new-season-colombia-narino-golden-moon-washed-geisha-150g",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0680/8079/5738/files/1_43-1_bd7d5361-f6da-440d-9463-d5d1b2e74915.png?v=1793945974"
+  },
+  {
+   "id": "big-sur-26-new-season-panama-los-lajones-bambu-washed-geisha-lot-8722-peaberry-30g",
+   "roaster": "Big Sur",
+   "name": "Los Lajones Bambu Washed Geisha Lot 8722 Peaberry",
+   "origin": "Panama",
+   "process_variety": "Washed · Geisha Peaberry",
+   "tasting_notes": [
+    "jasmine",
+    "bergamot",
+    "citrus",
+    "sweet orange",
+    "apricot",
+    "peach"
+   ],
+   "weight_g": 30,
+   "price": {
+    "amount": 45.0,
+    "currency": "USD",
+    "from": false
+   },
+   "availability": "available",
+   "is_new": false,
+   "url": "https://bigsurcafe.com/products/26-new-season-panama-los-lajones-bambu-washed-geisha-lot-8722-peaberry-30g",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0680/8079/5738/files/1_19_8c83712d-566c-4af9-8863-ac1c64d3f53f.png?v=1793765803"
+  },
+  {
+   "id": "big-sur-26-new-season-panama-los-lajones-bambu-washed-geisha-lot-8517-peaberry-30g",
+   "roaster": "Big Sur",
+   "name": "Los Lajones Bambu Washed Geisha Lot 8517 Peaberry",
+   "origin": "Panama",
+   "process_variety": "Washed · Geisha Peaberry",
+   "tasting_notes": [
+    "jasmine",
+    "bergamot",
+    "white peach",
+    "lemon",
+    "cream"
+   ],
+   "weight_g": 30,
+   "price": {
+    "amount": 45.0,
+    "currency": "USD",
+    "from": false
+   },
+   "availability": "available",
+   "is_new": false,
+   "url": "https://bigsurcafe.com/products/26-new-season-panama-los-lajones-bambu-washed-geisha-lot-8517-peaberry-30g",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0680/8079/5738/files/1_20_e71a78e2-a124-4b56-a28b-4e7d590d7483.png?v=1793689454"
+  },
+  {
+   "id": "big-sur-26-new-season-panama-los-lajones-bambu-natural-geisha-lot-8414-peaberry-30g",
+   "roaster": "Big Sur",
+   "name": "Los Lajones Bambu Natural Geisha Lot 8414 Peaberry",
+   "origin": "Panama",
+   "process_variety": "Natural · Geisha Peaberry",
+   "tasting_notes": [
+    "gardenia",
+    "pink floral",
+    "navel orange",
+    "fruit pulp"
+   ],
+   "weight_g": 30,
+   "price": {
+    "amount": 45.0,
+    "currency": "USD",
+    "from": false
+   },
+   "availability": "available",
+   "is_new": false,
+   "url": "https://bigsurcafe.com/products/26-new-season-panama-los-lajones-bambu-natural-geisha-lot-8414-peaberry-30g",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0680/8079/5738/files/1_22_92b62f59-8b3d-4afb-9b48-e579cd61dfec.png?v=1793758653"
+  },
+  {
+   "id": "big-sur-26-new-season-panama-los-lajones-bambu-natural-geisha-lot-8130-peaberry-30g",
+   "roaster": "Big Sur",
+   "name": "Los Lajones Bambu Natural Geisha Lot 8130 Peaberry",
+   "origin": "Panama",
+   "process_variety": "Natural · Geisha Peaberry",
+   "tasting_notes": [
+    "gardenia",
+    "red blossoms",
+    "red grapes",
+    "peach juice",
+    "sugar tangerine"
+   ],
+   "weight_g": 30,
+   "price": {
+    "amount": 45.0,
+    "currency": "USD",
+    "from": false
+   },
+   "availability": "available",
+   "is_new": false,
+   "url": "https://bigsurcafe.com/products/26-new-season-panama-los-lajones-bambu-natural-geisha-lot-8130-peaberry-30g",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0680/8079/5738/files/1_23_b6d7296c-7e78-48c3-ae4e-df4d4fd083c1.png?v=1793759032"
+  },
+  {
+   "id": "big-sur-26-new-season-panama-los-lajones-bambu-natural-geisha-lot-8311-peaberry-30g",
+   "roaster": "Big Sur",
+   "name": "Los Lajones Bambu Natural Geisha Lot 8311 Peaberry",
+   "origin": "Panama",
+   "process_variety": "Natural · Geisha Peaberry",
+   "tasting_notes": [
+    "dark floral",
+    "apricot",
+    "peach",
+    "purple grape",
+    "cherry"
+   ],
+   "weight_g": 30,
+   "price": {
+    "amount": 45.0,
+    "currency": "USD",
+    "from": false
+   },
+   "availability": "available",
+   "is_new": false,
+   "url": "https://bigsurcafe.com/products/26-new-season-panama-los-lajones-bambu-natural-geisha-lot-8311-peaberry-30g",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0680/8079/5738/files/1_24_114fcb31-3bdd-48bd-8af0-21b2f7fddb05.png?v=1793760884"
+  },
+  {
+   "id": "big-sur-26-27-new-season-ecuador-finca-el-alisal-washed-sidra-150g",
+   "roaster": "Big Sur",
+   "name": "Finca El Alisal Washed Sidra",
+   "origin": "Ecuador",
+   "process_variety": "Washed · Sidra",
+   "tasting_notes": [
+    "jujube",
+    "brown sugar",
+    "black plum",
+    "dark berries"
+   ],
+   "weight_g": 150,
+   "price": {
+    "amount": 39.0,
+    "currency": "USD",
+    "from": false
+   },
+   "availability": "available",
+   "is_new": false,
+   "url": "https://bigsurcafe.com/products/26-27-new-season-ecuador-finca-el-alisal-washed-sidra-150g",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0680/8079/5738/files/1_39-1_326aefbd-c74a-4c5d-ba08-7e024c1400c8.png?v=1793006608"
+  },
+  {
+   "id": "big-sur-26-27-new-season-ecuador-finca-el-alisal-washed-typica-mejorado-150g",
+   "roaster": "Big Sur",
+   "name": "Finca El Alisal Washed Typica Mejorado",
+   "origin": "Ecuador",
+   "process_variety": "Washed · Typica Mejorado",
+   "tasting_notes": [
+    "cranberry",
+    "kumquat",
+    "red berries",
+    "apricot",
+    "peach"
+   ],
+   "weight_g": 150,
+   "price": {
+    "amount": 39.0,
+    "currency": "USD",
+    "from": false
+   },
+   "availability": "available",
+   "is_new": false,
+   "url": "https://bigsurcafe.com/products/26-27-new-season-ecuador-finca-el-alisal-washed-typica-mejorado-150g",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0680/8079/5738/files/1_38-1_b729f7ab-3361-4b2b-b545-e7ec50b2a990.png?v=1793007201"
+  },
+  {
+   "id": "big-sur-26-27-new-season-ecuador-finca-el-alisal-natural-typica-mejorado-150g",
+   "roaster": "Big Sur",
+   "name": "Finca El Alisal Natural Typica Mejorado",
+   "origin": "Ecuador",
+   "process_variety": "Natural · Sidra",
+   "tasting_notes": [
+    "sugar tangerine",
+    "prune",
+    "red plum",
+    "honey"
+   ],
+   "weight_g": 150,
+   "price": {
+    "amount": 39.0,
+    "currency": "USD",
+    "from": false
+   },
+   "availability": "available",
+   "is_new": false,
+   "url": "https://bigsurcafe.com/products/26-27-new-season-ecuador-finca-el-alisal-natural-typica-mejorado-150g",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0680/8079/5738/files/1_37-1_2a43a9ca-d83f-4333-9f2e-00d675a01b01.png?v=1793007361"
+  },
+  {
+   "id": "big-sur-2026-new-season-colombia-san-antonio-washed-geisha-150g",
+   "roaster": "Big Sur",
+   "name": "San Antonio Washed Geisha",
+   "origin": "Colombia",
+   "process_variety": "Washed · Geisha",
+   "tasting_notes": [
+    "hibiscus",
+    "sweet orange",
+    "peach juice",
+    "compound fruit juice"
+   ],
+   "weight_g": 150,
+   "price": {
+    "amount": 28.0,
+    "currency": "USD",
+    "from": false
+   },
+   "availability": "available",
+   "is_new": false,
+   "url": "https://bigsurcafe.com/products/2026-new-season-colombia-san-antonio-washed-geisha-150g",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0680/8079/5738/files/1_46-1_3cd5d76c-d78f-4248-a6f0-5fd5acc44a24.png?v=1791521830"
+  },
+  {
+   "id": "big-sur-2026-new-season-colombia-san-antonio-semi-washed-geisha-150g",
+   "roaster": "Big Sur",
+   "name": "San Antonio Semi-Washed Geisha",
+   "origin": "Colombia",
+   "process_variety": "Semi-Washed · Geisha",
+   "tasting_notes": [
+    "floral",
+    "orange candy",
+    "sweet apricot",
+    "honey tangerine",
+    "black plum"
+   ],
+   "weight_g": 150,
+   "price": {
+    "amount": 28.0,
+    "currency": "USD",
+    "from": false
+   },
+   "availability": "available",
+   "is_new": false,
+   "url": "https://bigsurcafe.com/products/2026-new-season-colombia-san-antonio-semi-washed-geisha-150g",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0680/8079/5738/files/1_47_256919ac-8dd7-47a3-bc89-5738a04ddae9.png?v=1791527570"
+  },
+  {
+   "id": "big-sur-2026-new-season-colombia-san-antonio-washed-pink-bourbon-150g",
+   "roaster": "Big Sur",
+   "name": "San Antonio Washed Pink Bourbon",
+   "origin": "Colombia",
+   "process_variety": "Washed · Pink Bourbon",
+   "tasting_notes": [
+    "ugly tangerine",
+    "cranberry",
+    "red berries",
+    "red plum"
+   ],
+   "weight_g": 150,
+   "price": {
+    "amount": 18.0,
+    "currency": "USD",
+    "from": false
+   },
+   "availability": "available",
+   "is_new": false,
+   "url": "https://bigsurcafe.com/products/2026-new-season-colombia-san-antonio-washed-pink-bourbon-150g",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0680/8079/5738/files/1_48-1.png?v=1791530826"
+  },
+  {
+   "id": "big-sur-26-27-new-season-ecuador-hacienda-llavecocha-washed-typica-mejorado-150g",
+   "roaster": "Big Sur",
+   "name": "Hacienda LLavecocha Washed Typica Mejorado",
+   "origin": "Ecuador",
+   "process_variety": "Washed · Typica Mejorado",
+   "tasting_notes": [
+    "raspberry",
+    "red plum",
+    "prune",
+    "sweet apricot"
+   ],
+   "weight_g": 150,
+   "price": {
+    "amount": 31.0,
+    "currency": "USD",
+    "from": false
+   },
+   "availability": "available",
+   "is_new": false,
+   "url": "https://bigsurcafe.com/products/26-27-new-season-ecuador-hacienda-llavecocha-washed-typica-mejorado-150g",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0680/8079/5738/files/1_43-1.png?v=1791440033"
+  },
+  {
+   "id": "big-sur-26-new-season-colombia-finca-el-paraiso-washed-geisha-lot-77-150g",
+   "roaster": "Big Sur",
+   "name": "Finca El Paraíso Washed Geisha Lot #77",
+   "origin": "Colombia",
+   "process_variety": "Washed · Geisha",
+   "tasting_notes": [
+    "white flowers",
+    "citrus",
+    "red berries",
+    "lemon honey"
+   ],
+   "weight_g": 150,
+   "price": {
+    "amount": 25.0,
+    "currency": "USD",
+    "from": false
+   },
+   "availability": "available",
+   "is_new": false,
+   "url": "https://bigsurcafe.com/products/26-new-season-colombia-finca-el-paraiso-washed-geisha-lot-77-150g",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0680/8079/5738/files/1_36-1_49eb195c-94cb-4f0c-8d32-249822edb57a.png?v=1790582203"
+  },
+  {
+   "id": "big-sur-25-26-new-season-ethiopia-sidama-arbegona-masincho-g1-premium-natural-150g",
+   "roaster": "Big Sur",
+   "name": "Sidama Arbegona Masincho G1 Premium Natural",
+   "origin": "Ethiopia",
+   "process_variety": "Natural · 74158",
+   "tasting_notes": [
+    "apricot",
+    "peach pulp",
+    "sweet orange",
+    "apple juice"
+   ],
+   "weight_g": 150,
+   "price": {
+    "amount": 16.0,
+    "currency": "USD",
+    "from": false
+   },
+   "availability": "available",
+   "is_new": false,
+   "url": "https://bigsurcafe.com/products/25-26-new-season-ethiopia-sidama-arbegona-masincho-g1-premium-natural-150g",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0680/8079/5738/files/1_40-1.png?v=1787625499"
+  },
+  {
+   "id": "big-sur-25-26-new-season-ethiopia-faysel-abdosh-double-fermentation-g1-premium-washed-150g",
+   "roaster": "Big Sur",
+   "name": "Faysel Abdosh Double Fermentation G1 Premium Washed",
+   "origin": "Ethiopia",
+   "process_variety": "Washed · Ethiopian Heirloom",
+   "tasting_notes": [
+    "floral",
+    "tangerine candy",
+    "peach",
+    "lemon"
+   ],
+   "weight_g": 150,
+   "price": {
+    "amount": 15.0,
+    "currency": "USD",
+    "from": false
+   },
+   "availability": "available",
+   "is_new": false,
+   "url": "https://bigsurcafe.com/products/25-26-new-season-ethiopia-faysel-abdosh-double-fermentation-g1-premium-washed-150g",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0680/8079/5738/files/1_38-1.png?v=1775622115"
+  },
+  {
+   "id": "big-sur-25-26-new-season-ethiopia-suke-faysel-abdosh-g1-premium-washed-150g",
+   "roaster": "Big Sur",
+   "name": "Suke Faysel Abdosh G1 Premium Washed",
+   "origin": "Ethiopia",
+   "process_variety": "Washed · Ethiopian Heirloom",
+   "tasting_notes": [
+    "floral",
+    "lemon",
+    "peach",
+    "shine muscat grape"
+   ],
+   "weight_g": 150,
+   "price": {
+    "amount": 15.0,
+    "currency": "USD",
+    "from": false
+   },
+   "availability": "available",
+   "is_new": false,
+   "url": "https://bigsurcafe.com/products/25-26-new-season-ethiopia-suke-faysel-abdosh-g1-premium-washed-150g",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0680/8079/5738/files/1_30-1.png?v=1775617941"
+  },
+  {
+   "id": "big-sur-25-26-new-season-ethiopia-washed-faysel-abdosh-single-farm-premium-150g",
+   "roaster": "Big Sur",
+   "name": "Washed Faysel Abdosh Single Farm Premium",
+   "origin": "Ethiopia",
+   "process_variety": "Washed · Ethiopian Heirloom",
+   "tasting_notes": [
+    "white florals",
+    "citrus",
+    "bergamot",
+    "peach"
+   ],
+   "weight_g": 150,
+   "price": {
+    "amount": 16.0,
+    "currency": "USD",
+    "from": false
+   },
+   "availability": "available",
+   "is_new": false,
+   "url": "https://bigsurcafe.com/products/25-26-new-season-ethiopia-washed-faysel-abdosh-single-farm-premium-150g",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0680/8079/5738/files/1_36-1.png?v=1774340528"
+  },
+  {
+   "id": "big-sur-25-26-new-season-ethiopia-washed-mascincho-premium",
+   "roaster": "Big Sur",
+   "name": "Washed Mascincho Premium",
+   "origin": "Ethiopia",
+   "process_variety": "Washed · 74158",
+   "tasting_notes": [
+    "white flowers",
+    "citrus",
+    "jasmine green tea",
+    "apricot-peach"
+   ],
+   "weight_g": 150,
+   "price": {
+    "amount": 15.0,
+    "currency": "USD",
+    "from": false
+   },
+   "availability": "available",
+   "is_new": false,
+   "url": "https://bigsurcafe.com/products/25-26-new-season-ethiopia-washed-mascincho-premium",
+   "url_verified": true,
+   "last_updated": "2026-12-27",
+   "image": "https://cdn.shopify.com/s/files/1/0680/8079/5738/files/1_35-1_273ebb7d-5a26-4a25-9e8b-f0712c49fea3.png?v=1774339199"
+  },
+  {
+   "id": "terraform-nicaragua-el-cambalache-gesha",
+   "roaster": "Terraform",
+   "name": "El Cambalache, Gesha",
+   "origin": "Nicaragua",
+   "process_variety": "Washed · Gesha (COE Washed Rank 1)",
+   "tasting_notes": [
+    "chamomile",
+    "lime",
+    "longan",
+    "prune"
+   ],
+   "weight_g": null,
+   "price": {
+    "amount": 28.0,
+    "currency": "USD",
+    "from": false
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0635/8256/8495/files/El-Cambalache.png?v=1795498519&width=100&height=133&crop=center",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://www.terraformcoffee.com/products/nicaragua-el-cambalache-gesha",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "terraform-costa-rica-el-roble-gesha",
+   "roaster": "Terraform",
+   "name": "El Roble, Gesha",
+   "origin": "Costa Rica",
+   "process_variety": "Washed · Gesha (COE Washed Rank 2)",
+   "tasting_notes": [
+    "gardenia",
+    "pomelo",
+    "orange soda",
+    "yellow peach"
+   ],
+   "weight_g": null,
+   "price": {
+    "amount": 31.0,
+    "currency": "USD",
+    "from": false
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0635/8256/8495/files/elroble.png?v=1795497951&width=100&height=133&crop=center",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://www.terraformcoffee.com/products/costa-rica-el-roble-gesha",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "terraform-panama-bambito-gesha",
+   "roaster": "Terraform",
+   "name": "Bambito, Gesha",
+   "origin": "Panama",
+   "process_variety": "Washed · Gesha (Highland Grace)",
+   "tasting_notes": [
+    "white floral",
+    "eucalyptus",
+    "orange",
+    "peach"
+   ],
+   "weight_g": null,
+   "price": {
+    "amount": 31.0,
+    "currency": "USD",
+    "from": false
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0635/8256/8495/files/bambito.png?v=1786007444&width=100&height=133&crop=center",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://www.terraformcoffee.com/products/panama-bambito-gesha",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "terraform-nicaragua-brisas-del-mogoton-maracaturra",
+   "roaster": "Terraform",
+   "name": "Brisas Del Mogoton, Maracaturra",
+   "origin": "Nicaragua",
+   "process_variety": "CM Natural · Maracaturra",
+   "tasting_notes": [
+    "fig",
+    "dried persimmon",
+    "red wine",
+    "cinnamon"
+   ],
+   "weight_g": null,
+   "price": {
+    "amount": 14.0,
+    "currency": "USD",
+    "from": false
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0635/8256/8495/files/brisas.png?v=1795496944&width=100&height=133&crop=center",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://www.terraformcoffee.com/products/nicaragua-brisas-del-mogoton-maracaturra",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "terraform-colombia-el-roble-caturra-chiroso",
+   "roaster": "Terraform",
+   "name": "El Roble, Caturra Chiroso",
+   "origin": "Colombia",
+   "process_variety": "Washed · Caturra Chiroso",
+   "tasting_notes": [
+    "jasmine",
+    "peach",
+    "citrus",
+    "black tea"
+   ],
+   "weight_g": null,
+   "price": {
+    "amount": 12.0,
+    "currency": "USD",
+    "from": false
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0635/8256/8495/files/el-roble.png?v=1787628809&width=100&height=133&crop=center",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://www.terraformcoffee.com/products/colombia-el-roble-caturra-chiroso",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "terraform-colombia-la-siria-gesha",
+   "roaster": "Terraform",
+   "name": "La Siria, Gesha",
+   "origin": "Colombia",
+   "process_variety": "Washed · Gesha",
+   "tasting_notes": [
+    "white flowers",
+    "eucalyptus",
+    "calamansi",
+    "raspberry"
+   ],
+   "weight_g": null,
+   "price": {
+    "amount": 17.0,
+    "currency": "USD",
+    "from": false
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0635/8256/8495/files/la-siria.png?v=1787627468&width=100&height=133&crop=center",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://www.terraformcoffee.com/products/colombia-la-siria-gesha",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "terraform-kenya-karuthi-sl28-sl34-ruiru-11-batian",
+   "roaster": "Terraform",
+   "name": "Karuthi, SL28 & SL34 & Ruiru 11 & Batian",
+   "origin": "Kenya",
+   "process_variety": "",
+   "tasting_notes": [],
+   "weight_g": null,
+   "price": {
+    "amount": 12.0,
+    "currency": "USD",
+    "from": false
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0635/8256/8495/files/karuthi.png?v=1785287739&width=100&height=133&crop=center",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://www.terraformcoffee.com/products/kenya-karuthi-sl28-sl34-ruiru-11-batian",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "terraform-kenya-rumukia-sl28-ruiru-11",
+   "roaster": "Terraform",
+   "name": "Rumukia, SL28 & Ruiru 11",
+   "origin": "Kenya",
+   "process_variety": "Natural · SL28 & Ruiru 11",
+   "tasting_notes": [
+    "hawthorn",
+    "raspberry",
+    "hibiscus tea"
+   ],
+   "weight_g": null,
+   "price": {
+    "amount": 12.0,
+    "currency": "USD",
+    "from": false
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0635/8256/8495/files/rumukia.png?v=1785230851&width=100&height=133&crop=center",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://www.terraformcoffee.com/products/kenya-rumukia-sl28-ruiru-11",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "terraform-kenya-boma-sl28-sl34-batian",
+   "roaster": "Terraform",
+   "name": "Boma, SL28 & SL34 & Batian",
+   "origin": "Kenya",
+   "process_variety": "Washed · SL28 & SL34 & Batian",
+   "tasting_notes": [
+    "prune",
+    "blackcurrant",
+    "pomelo"
+   ],
+   "weight_g": null,
+   "price": {
+    "amount": 11.0,
+    "currency": "USD",
+    "from": false
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0635/8256/8495/files/boma.png?v=1781083328&width=100&height=133&crop=center",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://www.terraformcoffee.com/products/kenya-boma-sl28-sl34-batian",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "terraform-terraform-variety-costa-rica",
+   "roaster": "Terraform",
+   "name": "Terraform Variety - Costa Rica",
+   "origin": "Costa Rica",
+   "process_variety": "SL28 Washed / SL28 Natural / SL28 ARH / Obata / Ethiopian Landrace",
+   "tasting_notes": [],
+   "weight_g": null,
+   "price": {
+    "amount": 14.0,
+    "currency": "USD",
+    "from": true
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0635/8256/8495/files/sl28_772f3819-21ec-497a-84fa-cc9ed5c96c99.png?v=1784512282&width=100&height=133&crop=center",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://www.terraformcoffee.com/products/terraform-variety-costa-rica",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "terraform-terraform-with-alo-1",
+   "roaster": "Terraform",
+   "name": "Terraform with ALO 2026",
+   "origin": "",
+   "process_variety": "TF1 (Washed) / TF1 mini (Washed) / TF3 (Anaerobic Natural)/ TF3 mini (Anaerobic Natural)",
+   "tasting_notes": [],
+   "weight_g": null,
+   "price": {
+    "amount": 21.0,
+    "currency": "USD",
+    "from": true
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0635/8256/8495/files/alo-tf1.png?v=1785750034&width=100&height=133&crop=center",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://www.terraformcoffee.com/products/terraform-with-alo-1",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "terraform-ethiopia-alo-74160",
+   "roaster": "Terraform",
+   "name": "Alo, 74158",
+   "origin": "Ethiopia",
+   "process_variety": "Classic Washed (Main Station) / Washed (Special Washed) / Natural (Faficho) / Zero Fermentation Washed (Aw33) / Zero Fermentation Washed (Faficho)",
+   "tasting_notes": [],
+   "weight_g": null,
+   "price": {
+    "amount": 12.0,
+    "currency": "USD",
+    "from": true
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0635/8256/8495/files/alo_765e8943-2860-4f3a-93df-ac43d6d9766f.png?v=1782979956&width=100&height=133&crop=center",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://www.terraformcoffee.com/products/ethiopia-alo-74160",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "terraform-ethiopia-banko-gotiti-kurume-daga-wolisho",
+   "roaster": "Terraform",
+   "name": "Banko Gotiti, Kurume & Daga & Wolisho",
+   "origin": "Ethiopia",
+   "process_variety": "Washed · Kurume & Daga & Wolisho",
+   "tasting_notes": [
+    "white floral",
+    "lemon",
+    "yellow peach"
+   ],
+   "weight_g": null,
+   "price": {
+    "amount": 12.0,
+    "currency": "USD",
+    "from": false
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0635/8256/8495/files/banko-gotiti.png?v=1778144828&width=100&height=133&crop=center",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://www.terraformcoffee.com/products/ethiopia-banko-gotiti-kurume-daga-wolisho",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "terraform-ethiopia-alo-74161",
+   "roaster": "Terraform",
+   "name": "Danche, Ethiopian Landrace",
+   "origin": "Ethiopia",
+   "process_variety": "Washed / Natural",
+   "tasting_notes": [],
+   "weight_g": null,
+   "price": {
+    "amount": 11.0,
+    "currency": "USD",
+    "from": false
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0635/8256/8495/files/danche_2e4fc4a9-027c-4346-8acf-89b152dacac8.png?v=1781083218&width=100&height=133&crop=center",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://www.terraformcoffee.com/products/ethiopia-alo-74161",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "terraform-ethiopia-faysel-abdosh-heirloom-1",
+   "roaster": "Terraform",
+   "name": "Faysel Abdosh, Heirloom",
+   "origin": "Ethiopia",
+   "process_variety": "Washed / Natural",
+   "tasting_notes": [],
+   "weight_g": null,
+   "price": {
+    "amount": 12.0,
+    "currency": "USD",
+    "from": true
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0635/8256/8495/files/faysel-abdosh_185e099b-d036-4299-baa4-fedb31a3469e.png?v=1784621113&width=100&height=133&crop=center",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://www.terraformcoffee.com/products/ethiopia-faysel-abdosh-heirloom-1",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "terraform-ethiopia-elto-elora-ethiopian-landrace",
+   "roaster": "Terraform",
+   "name": "Elto Elora, Ethiopian Landrace",
+   "origin": "Ethiopia",
+   "process_variety": "96h Anaerobic Natural / Washed",
+   "tasting_notes": [],
+   "weight_g": null,
+   "price": {
+    "amount": 15.0,
+    "currency": "USD",
+    "from": true
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0635/8256/8495/files/elto-elora-96h.png?v=1784617045&width=100&height=133&crop=center",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://www.terraformcoffee.com/products/ethiopia-elto-elora-ethiopian-landrace",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "terraform-ethiopia-yaye-74110-74158",
+   "roaster": "Terraform",
+   "name": "Yaye, 74110 & 74158",
+   "origin": "Ethiopia",
+   "process_variety": "Washed · 74110 & 74158",
+   "tasting_notes": [
+    "tangerine hard candy",
+    "green apple",
+    "white tea"
+   ],
+   "weight_g": null,
+   "price": {
+    "amount": 12.0,
+    "currency": "USD",
+    "from": false
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0635/8256/8495/files/yaye.png?v=1778143981&width=100&height=133&crop=center",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://www.terraformcoffee.com/products/ethiopia-yaye-74110-74158",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "terraform-ethiopia-highborn-heirloom",
+   "roaster": "Terraform",
+   "name": "Highborn, Heirloom",
+   "origin": "Ethiopia",
+   "process_variety": "Washed / 72h Anaerobic Natural",
+   "tasting_notes": [],
+   "weight_g": null,
+   "price": {
+    "amount": 14.0,
+    "currency": "USD",
+    "from": true
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0635/8256/8495/files/highborn_21ae3add-fa35-4fa4-acb2-2097ec585807.png?v=1778139459&width=100&height=133&crop=center",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://www.terraformcoffee.com/products/ethiopia-highborn-heirloom",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "terraform-ethiopia-hure-74158",
+   "roaster": "Terraform",
+   "name": "Hure, 74158",
+   "origin": "Ethiopia",
+   "process_variety": "Natural / Red Honey / Anaerobic Natural",
+   "tasting_notes": [],
+   "weight_g": null,
+   "price": {
+    "amount": 12.0,
+    "currency": "USD",
+    "from": true
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0635/8256/8495/files/hure_3132cf78-281f-4d5f-bff2-b45c93ac5d0a.png?v=1778141258&width=100&height=133&crop=center",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://www.terraformcoffee.com/products/ethiopia-hure-74158",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "terraform-ethiopia-sakaro-74158",
+   "roaster": "Terraform",
+   "name": "Sakaro, Heirloom",
+   "origin": "Ethiopia",
+   "process_variety": "Washed · Heirloom",
+   "tasting_notes": [
+    "pear",
+    "lime",
+    "green tea"
+   ],
+   "weight_g": null,
+   "price": {
+    "amount": 11.0,
+    "currency": "USD",
+    "from": false
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0635/8256/8495/files/sakaro.png?v=1779780207&width=100&height=133&crop=center",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://www.terraformcoffee.com/products/ethiopia-sakaro-74158",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "terraform-ethiopia-agena-74158",
+   "roaster": "Terraform",
+   "name": "Agena, 74158",
+   "origin": "Ethiopia",
+   "process_variety": "Washed · 74158",
+   "tasting_notes": [
+    "navel orange",
+    "lemon",
+    "red plum"
+   ],
+   "weight_g": null,
+   "price": {
+    "amount": 11.0,
+    "currency": "USD",
+    "from": false
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0635/8256/8495/files/agena_2026.png?v=1779781163&width=100&height=133&crop=center",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://www.terraformcoffee.com/products/ethiopia-agena-74158",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "terraform-ecuador-clara-luz-gesha-2",
+   "roaster": "Terraform",
+   "name": "Clara Luz, Gesha",
+   "origin": "Ecuador",
+   "process_variety": "Gesha Natural / Sidra Natural",
+   "tasting_notes": [],
+   "weight_g": null,
+   "price": {
+    "amount": 35.0,
+    "currency": "USD",
+    "from": true
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0635/8256/8495/files/clara-luz_29952325-2296-4860-a0e6-f043b70b8d47.png?v=1777015541&width=100&height=133&crop=center",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://www.terraformcoffee.com/products/ecuador-clara-luz-gesha-2",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
+  },
+  {
+   "id": "terraform-terraform-variety-ecuador",
+   "roaster": "Terraform",
+   "name": "Terraform Variety - Ecuador",
+   "origin": "Ecuador",
+   "process_variety": "",
+   "tasting_notes": [],
+   "weight_g": null,
+   "price": {
+    "amount": 18.0,
+    "currency": "USD",
+    "from": true
+   },
+   "image": "https://cdn.shopify.com/s/files/1/0635/8256/8495/files/alisal.png?v=1778205884&width=100&height=133&crop=center",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://www.terraformcoffee.com/products/terraform-variety-ecuador",
+   "url_verified": true,
+   "last_updated": "2026-12-27"
   }
  ]
 }
