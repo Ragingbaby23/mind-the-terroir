@@ -35,7 +35,8 @@ FAVICON = (
 
 
 def esc(value: Any) -> str:
-    return html.escape("" if value is None else str(value), quote=True)
+    text = "" if value is None else str(value)
+    return html.escape(re.sub(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", "", text), quote=True)
 
 
 def safe_url(value: Any) -> str:
@@ -105,12 +106,61 @@ def process_group(text: str) -> str:
     low = text.lower()
     if "decaf" in low:
         return "Decaf"
-    if low.startswith("primarily washed"):
+    if low.startswith(("primarily washed", "wet process")):
         return "Washed"
+    if "wet hulled" in low:
+        return "Wet hulled"
     if EXPERIMENTAL.search(low.replace("zero fermentation", "")):
         return "Experimental"
     found = [k for k in ("Honey", "Natural", "Washed") if k.lower() in low]
     return "Unknown" if not found else found[0] if len(found) == 1 else "Mixed"
+
+
+PROCESS_ORDER = ("Washed", "Natural", "Honey", "Experimental", "Wet hulled", "Decaf", "Unknown")
+
+
+def process_tags(text: str) -> list[str]:
+    """Filter values for one coffee. A lot with two processes is found under both."""
+    group = process_group(text)
+    if group != "Mixed":
+        return [group]
+    return [k for k in ("Washed", "Natural", "Honey") if k.lower() in text.lower()]
+
+
+# Checked in this order after blossoms and look-alike words are taken out.
+FLAVOURS = {
+    "floral": r"florals?|flowers?|wildflower|blossoms?|jasmine|rose|violet|lavender|lilac|magnolia|gardenia"
+              r"|hibiscus|honeysuckle|elderflower|chamomile|freesia|potpourri",
+    "citrus": r"citrus|lemons?|lemonade|limes?|limoncello|oranges?|mandarins?|clementines?|tangerines?|grapefruit"
+              r"|pomelo|yuzu|bergamot|kumquat|calamansi|marmalade",
+    "berry": r"(?:\w+)?berry|(?:\w+)?berries|(?:black)?currants?|red fruits?",
+    "stone": r"peach(?:es)?|apricots?|plums?|prunes?|cherry|cherries|nectarines?|stone fruits?",
+    "tropical": r"mango(?:es)?|passion ?fruit|pineapple|lychee|longan|tropical|banana|honeydew|melon|cantaloupe|coconut",
+    "fruit": r"apples?|pears?|grapes?|figs?|raisins?|pomegranate|hawthorn|persimmon|jujube|dates?|rhubarb|tamarind"
+             r"|dried fruits?|tree tomato",
+    "sweet": r"caramel(?:ized)?|honey|honeyed|sugars?|sugarcane|cane juice|molasses|maple|toffee|butterscotch|syrup"
+             r"|candy|candied|vanilla|nougat|panela|agave|dulce de leche|sweetness|snickerdoodle|marzipan|praline",
+    "chocolate": r"(?:\w+-)?chocolate|cocoa|cacao|carob|fudge",
+    "nuts": r"nuts?|nutty|almonds?|hazelnuts?|walnuts?|pistachio|pecan|praline|marzipan|sesame|tahini",
+    "tea": r"teas?|rooibos|sencha|matcha|darjeeling|english breakfast|lemongrass|eucalyptus|herbs?|herbaceous|rue|basil"
+           r"|coriander",
+    "spice": r"spices?|spiced|cinnamon|cloves?|ginger|cedar|tob+ac+o|juniper berry|woody|snickerdoodle",
+    "wine": r"wine|winey|brandy|rum|liqueur|cider|beer|ferment\w*",
+}
+FLAVOUR_RE = {k: re.compile(rf"\b(?:{v})\b", re.I) for k, v in FLAVOURS.items()}
+
+
+def flavour_tags(notes: list[str]) -> list[str]:
+    """Flavour families named in the tasting notes. Nothing is guessed from origin or process."""
+    found = set()
+    for note in notes:
+        plain = re.sub(r"\b(?:orange|cherry|coffee|red) (blossoms?)\b", r"\1", note, flags=re.I)
+        plain = plain if "juniper" not in plain.lower() else "spice"
+        hits = {k for k, pattern in FLAVOUR_RE.items() if pattern.search(plain)}
+        if not hits & {"citrus", "berry", "stone", "tropical", "fruit"} and re.search(r"\bfruit(?:s|y|ed)?\b", plain, re.I):
+            hits.add("fruit")
+        found |= hits
+    return [k for k in FLAVOURS if k in found]
 
 
 VARIETIES = (
@@ -326,7 +376,9 @@ class Page:
                 detail.append(self.t("arrival", d=i["arrival"]))
             href = f' href="{esc(i["url"])}" target="_blank" rel="noopener noreferrer"' if i["url"] else ""
             out.append(
-                f'<li data-r="{esc(i["roaster"])}" data-o="{esc("|".join(i["origins"]))}" data-q="{esc(search)}"'
+                f'<li data-r="{esc(i["roaster"])}" data-o="{esc("|".join(i["origins"]))}"'
+                f' data-g="{"|".join(process_tags(i["process"]))}" data-f="{"|".join(flavour_tags(i["notes"]))}"'
+                f' data-q="{esc(search)}"'
                 f' data-n="{esc(i["name"].lower())}" data-p="{"" if i["usd"] is None else i["usd"]}"'
                 f' data-s="{i["score"] or ""}"{" data-new" if i["new"] else ""}><a{href}>'
                 + (self.photo(i, 160, i["name"]) if pictures else "")
@@ -415,6 +467,9 @@ class Page:
         who, everyone = ("importer", "all_importers") if green else ("roaster", "all_roasters")
         sorts = ["default", "name", "low", "high", "score" if green else "new"]
         unit = "count_lots" if green else "count"
+        processes = {t for i in items for t in process_tags(i["process"])}
+        flavours = {t for i in items for t in flavour_tags(i["notes"])}
+        noted = sum(bool(i["notes"]) for i in items)
         body = (
             f'<main id="main" class="page"><h1>{self.t(kind + "_title")}</h1>'
             f'<p class="lead">{self.t("green_page_s" if green else "coffees_s", n=len(items), r=len(names))}</p>'
@@ -423,9 +478,12 @@ class Page:
             f'<div class="f wide"><label for="q">{self.t("search")}</label><input id="q" name="q" type="search" placeholder="{self.t("search_ph")}" autocomplete="off"></div>'
             f'<div class="f"><label for="roaster">{self.t(who)}</label><select id="roaster" name="roaster">{self.options([(n, self.site.display(n)) for n in names], self.t(everyone))}</select></div>'
             f'<div class="f"><label for="origin">{self.t("origin")}</label><select id="origin" name="origin">{self.origin_options(items)}</select></div>'
+            f'<div class="f"><label for="process">{self.t("process")}</label><select id="process" name="process">{self.options([(p, self.words["P"][p]) for p in PROCESS_ORDER if p in processes], self.t("all_processes"))}</select></div>'
+            f'<div class="f"><label for="flavour">{self.t("flavour")}</label><select id="flavour" name="flavour" aria-describedby="flavour-note">{self.options([(f, self.words["F"][f]) for f in FLAVOURS if f in flavours], self.t("all_flavours"))}</select></div>'
             f'<div class="f"><label for="sort">{self.t("sort")}</label><select id="sort" name="sort">'
             + "".join(f'<option value="{"" if s == "default" else s}">{self.t("sort_" + s)}</option>' for s in sorts)
             + f'</select></div></form><div class="status"><p id="count" role="status"></p><button type="button" class="tx" id="clear" hidden>{self.t("clear")}</button></div>'
+            f'<p class="fine" id="flavour-note" hidden>{self.t("flavour_note_green" if green else "flavour_note", n=noted, t=len(items))}</p>'
             f'<ul class="rows beans{"" if green else " pics"}" id="list">{self.rows(items)}</ul>'
             f'<div id="none" hidden><h2>{self.t("none_h")}</h2><p>{self.t("none_s")}</p></div>'
             f'<button type="button" class="btn quiet" id="more" hidden>{self.t("more")}</button>'

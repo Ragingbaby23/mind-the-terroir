@@ -251,3 +251,34 @@ def test_photos_load_lazily_and_missing_ones_show_a_letter():
     assert 'loading="lazy"' in page and 'alt=""' in page
     assert '<span class="ph" aria-hidden="true">Z</span>' in page
     assert "<img" not in build(lots=[{"lot": "A", "roaster": "I"}])["green/index.html"]
+
+
+@pytest.mark.parametrize("text, tags", [
+    ("Washed / Natural", ["Washed", "Natural"]), ("Anaerobic Natural", ["Experimental"]),
+    ("Wet Process Kenya Type", ["Washed"]), ("Wet Hulled (Giling Basah)", ["Wet hulled"]), ("", ["Unknown"]),
+])
+def test_process_tags(text, tags):
+    assert gen.process_tags(text) == tags
+
+
+@pytest.mark.parametrize("note, tags", [
+    ("orange blossom", ["floral"]), ("cherry blossom", ["floral"]), ("grapefruit", ["citrus"]),
+    ("grape", ["fruit"]), ("pineapple", ["tropical"]), ("green apple", ["fruit"]), ("honeysuckle", ["floral"]),
+    ("honeydew melon", ["tropical"]), ("lemongrass", ["tea"]), ("juniper berry", ["spice"]),
+    ("chocolate orange", ["citrus", "chocolate"]), ("blackcurrant", ["berry"]), ("bittersweet", []),
+    ("coconut", ["tropical"]), ("sweet apricot", ["stone"]), ("fruity", ["fruit"]), ("thick body", []),
+    ("chocolate-forward", ["chocolate"]), ("berry-toned", ["berry"]), ("florals", ["floral"]),
+])
+def test_flavour_tags(note, tags):
+    assert gen.flavour_tags([note]) == tags
+
+
+def test_flavour_filter_says_how_many_coffees_have_notes():
+    out = build([bean(), bean(id="2", tasting_notes=[])])
+    assert "Only 1 of 2 coffees list tasting notes" in out["coffees/index.html"]
+    assert 'data-g="Washed" data-f="stone"' in out["coffees/index.html"]
+
+
+def test_control_characters_never_reach_a_page(pages):
+    for name, text in pages.items():
+        assert not re.search(r"[\x00-\x08\x0b\x0c\x0e-\x1f]", text), name

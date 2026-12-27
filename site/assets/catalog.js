@@ -5,7 +5,8 @@
   const more = document.getElementById('more'), clear = document.getElementById('clear');
   const none = document.getElementById('none'), STEP = 40;
   const field = name => form.elements[name];
-  const names = ['q', 'roaster', 'origin', 'sort'];
+  const names = ['q', 'roaster', 'origin', 'process', 'flavour', 'sort'];
+  const note = document.getElementById('flavour-note');
   const plain = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const text = new Map(rows.map(r => [r, plain(r.dataset.q)]));
   const num = (r, key, missing) => r.dataset[key] === '' ? missing : +r.dataset[key];
@@ -16,6 +17,7 @@
     score: (a, b) => num(b, 's', -1) - num(a, 's', -1),
     new: (a, b) => ('new' in b.dataset) - ('new' in a.dataset),
   };
+  const has = (r, key, name) => !field(name).value || r.dataset[key].split('|').includes(field(name).value);
   let limit = STEP;
 
   function read() {
@@ -24,9 +26,9 @@
   }
   function apply(save) {
     const words = plain(field('q').value).split(/\s+/).filter(Boolean);
-    const roaster = field('roaster').value, origin = field('origin').value, sort = sorts[field('sort').value];
+    const roaster = field('roaster').value, sort = sorts[field('sort').value];
     const hit = rows.filter(r => (!roaster || r.dataset.r === roaster)
-      && (!origin || r.dataset.o.split('|').includes(origin)) && words.every(w => text.get(r).includes(w)));
+      && has(r, 'o', 'origin') && has(r, 'g', 'process') && has(r, 'f', 'flavour') && words.every(w => text.get(r).includes(w)));
     // Infinity - Infinity is NaN, which would break the comparator.
     if (sort) hit.sort((a, b) => sort(a, b) || 0);
     const shown = new Set(hit.slice(0, limit));
@@ -34,6 +36,7 @@
     list.append(...hit);
     count.textContent = hit.length === 1 ? form.dataset.one : form.dataset.many.replace('{n}', hit.length);
     more.hidden = hit.length <= limit;
+    note.hidden = !field('flavour').value;
     none.hidden = hit.length > 0;
     clear.hidden = !names.some(n => field(n).value);
     if (!save) return;

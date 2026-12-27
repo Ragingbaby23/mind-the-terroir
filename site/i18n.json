@@ -60,7 +60,7 @@
   "count_lots": "{n} lots",
   "count_lots1": "1 lot",
   "none_h": "Nothing matches those filters.",
-  "none_s": "Try another origin or clear the search.",
+  "none_s": "Try fewer filters or clear them all.",
   "clear": "Clear filters",
   "more": "Show more",
   "new": "New",
@@ -115,11 +115,32 @@
    "Experimental": "Experimental",
    "Mixed": "Several processes",
    "Decaf": "Decaf",
-   "Unknown": "Not stated"
+   "Unknown": "Not stated",
+   "Wet hulled": "Wet hulled"
   },
   "short_past": "first café",
   "short_reported": "reported",
-  "lead_none": "The process is not stated for {n} of them."
+  "lead_none": "The process is not stated for {n} of them.",
+  "process": "Process",
+  "all_processes": "All processes",
+  "flavour": "Flavour",
+  "all_flavours": "All flavours",
+  "flavour_note": "Only {n} of {t} coffees list tasting notes, so other coffees may fit too.",
+  "flavour_note_green": "Only {n} of {t} lots list tasting notes, so other lots may fit too.",
+  "F": {
+   "floral": "Floral",
+   "citrus": "Citrus",
+   "berry": "Berries",
+   "stone": "Peach, plum and cherry",
+   "tropical": "Tropical fruit",
+   "fruit": "Apple, grape and other fruit",
+   "sweet": "Caramel, honey and sugar",
+   "chocolate": "Chocolate",
+   "nuts": "Nuts",
+   "tea": "Tea and herbs",
+   "spice": "Spice",
+   "wine": "Wine and fermented"
+  }
  },
  "id": {
   "nav_coffees": "Kopi",
@@ -182,7 +203,7 @@
   "count_lots": "{n} lot",
   "count_lots1": "1 lot",
   "none_h": "Tidak ada yang cocok dengan filter ini.",
-  "none_s": "Coba daerah asal lain atau hapus pencarian.",
+  "none_s": "Kurangi filternya atau hapus semuanya.",
   "clear": "Hapus filter",
   "more": "Tampilkan lagi",
   "new": "Baru",
@@ -237,11 +258,32 @@
    "Experimental": "Eksperimental",
    "Mixed": "Beberapa proses",
    "Decaf": "Decaf",
-   "Unknown": "Tidak disebutkan"
+   "Unknown": "Tidak disebutkan",
+   "Wet hulled": "Giling basah"
   },
   "short_past": "kafe pertama",
   "short_reported": "laporan",
-  "lead_none": "Proses {n} kopi di antaranya tidak disebutkan."
+  "lead_none": "Proses {n} kopi di antaranya tidak disebutkan.",
+  "process": "Proses",
+  "all_processes": "Semua proses",
+  "flavour": "Rasa",
+  "all_flavours": "Semua rasa",
+  "flavour_note": "Hanya {n} dari {t} kopi yang mencantumkan catatan rasa, jadi kopi lain mungkin juga cocok.",
+  "flavour_note_green": "Hanya {n} dari {t} lot yang mencantumkan catatan rasa, jadi lot lain mungkin juga cocok.",
+  "F": {
+   "floral": "Bunga",
+   "citrus": "Jeruk dan lemon",
+   "berry": "Beri",
+   "stone": "Persik, plum, dan ceri",
+   "tropical": "Buah tropis",
+   "fruit": "Apel, anggur, dan buah lain",
+   "sweet": "Karamel, madu, dan gula",
+   "chocolate": "Cokelat",
+   "nuts": "Kacang",
+   "tea": "Teh dan herba",
+   "spice": "Rempah",
+   "wine": "Wine dan fermentasi"
+  }
  },
  "countries_id": {
   "Brazil": "Brasil",
