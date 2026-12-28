@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-27T11:58:57",
+  "updated_at": "2026-12-28T07:48:09",
   "note": "Green beans: beans mentah, untuk roaster. Shrub/C2C per lb USD; Ecofarm per pack CNY",
   "sources": [
    "sweetmarias.com (Coffee Shrub)",
@@ -4858,7 +4858,7 @@
    "origin": null,
    "process": "Washed",
    "tasting_notes": [],
-   "price_per_lb": 19.66,
+   "price_per_lb": 19.96,
    "currency": "USD",
    "url": "https://www.croptocup.com/product/alcides-taupicuri-sl9-washed-30-kg-55-ink-ap-5/",
    "sku": "INV05757",
@@ -4870,7 +4870,7 @@
    "origin": null,
    "process": "Washed",
    "tasting_notes": [],
-   "price_per_lb": 15.85,
+   "price_per_lb": 16.16,
    "currency": "USD",
    "url": "https://www.croptocup.com/product/alex-bermeo-gesha-washed-30-kg-54-eb-l5-b/",
    "sku": "INV05758",
@@ -5852,21 +5852,6 @@
    "url_verified": false
   },
   {
-   "lot": "2026空运 埃塞 西达摩 歌塔 74158 厌氧日晒 G1",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Ethiopia",
-   "process": "74158 · Anaerobic natural",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥280 / pack",
-   "price_cny": 280.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/V05ncU5vRnJsb0NUU1pyU2JEM0tFUT09.htm",
-   "url_verified": false
-  },
-  {
    "lot": "2026空运埃塞 瑰夏村 金标 奥马/苏尔玛 瑰夏1931 日晒G1",
    "roaster": "Ecofarm 意可坊",
    "origin": "Ethiopia",
@@ -6029,6 +6014,21 @@
    "price_cny": 150.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/cU5qc0VIc1o4MFdTcDFJSjNXSUFnQT09.htm",
+   "url_verified": false
+  },
+  {
+   "lot": "2026肯尼亚 卡里米库 SL28&鲁伊鲁11&巴蒂安水洗AA",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Kenya",
+   "process": "SL28 · Washed",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥145 / pack",
+   "price_cny": 145.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/aXl6NUpmK1JsQVIvbkV2YWMzY2hLdz09.htm",
    "url_verified": false
   },
   {
@@ -6434,6 +6434,21 @@
    "price_cny": 420.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/Uk5Sb0tKa1JIL0ExTzVvRWdTcVVvQT09.htm",
+   "url_verified": false
+  },
+  {
+   "lot": "2026空运哥斯达黎加圣马丁庄园M-1056 瑰夏 双重水洗 SHB",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Costa Rica",
+   "process": "Geisha · Washed",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥480 / pack",
+   "price_cny": 480.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/TnNRNU96cElVblVwdi9xazIwNklMUT09.htm",
    "url_verified": false
   },
   {
