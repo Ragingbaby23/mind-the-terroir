@@ -2,8 +2,8 @@
  "meta": {
   "project": "Mind the Terroir",
   "version": "0.3",
-  "updated_at": "2026-12-29T03:41:54+00:00",
-  "note": "beans per roaster: Archers 227, Aviary 2, Big Sur 24, Luna 6, Prodigal 11, Sey 6, Tanat 71, Terraform 21, The Espresso Lab 28"
+  "updated_at": "2026-12-29T07:55:51+00:00",
+  "note": "beans per roaster: Archers 227, Aviary 2, Big Sur 23, Luna 6, Prodigal 11, Sey 6, Tanat 71, Terraform 21, The Espresso Lab 27"
  },
  "roasters": [
   {
@@ -7109,31 +7109,6 @@
    "last_updated": "2026-12-29"
   },
   {
-   "id": "the-espresso-lab-harusuke-14",
-   "roaster": "The Espresso Lab",
-   "name": "Harusuke",
-   "origin": "Ethiopia",
-   "process_variety": "Anaerobic Natural · Heirloom",
-   "tasting_notes": [
-    "cherry",
-    "peach",
-    "berry gums",
-    "mandarin oranges"
-   ],
-   "weight_g": 200,
-   "price": {
-    "amount": 100.0,
-    "currency": "AED",
-    "from": false
-   },
-   "image": "https://theespressolab.com/storage/products/gallery/images/73wPPbSflPwKrcSoXNfYoEgx0nVxM2tV0SV15Waw.png",
-   "availability": "available",
-   "is_new": false,
-   "url": "https://theespressolab.com/products-details/harusuke-14",
-   "url_verified": true,
-   "last_updated": "2026-12-29"
-  },
-  {
    "id": "the-espresso-lab-inmaculada-fellow-farm-4",
    "roaster": "The Espresso Lab",
    "name": "Inmaculada Fellow Farm",
@@ -7230,6 +7205,30 @@
    "last_updated": "2026-12-29"
   },
   {
+   "id": "the-espresso-lab-kamavindi-giakanja-ab-washed-7",
+   "roaster": "The Espresso Lab",
+   "name": "Kamavindi Giakanja AB Washed",
+   "origin": "Kenya",
+   "process_variety": "Washed · SL28, SL34, Batian, Ruiru II",
+   "tasting_notes": [
+    "cranberry",
+    "green apple",
+    "caramel"
+   ],
+   "weight_g": 200,
+   "price": {
+    "amount": 100.0,
+    "currency": "AED",
+    "from": false
+   },
+   "image": "https://theespressolab.com/storage/products/gallery/images/G4iQBHEW9uXsEh6ZRNUOrmxbTVjBdHuyQ9Rh21e9.png",
+   "availability": "available",
+   "is_new": false,
+   "url": "https://theespressolab.com/products-details/kamavindi-giakanja-ab-washed-7",
+   "url_verified": true,
+   "last_updated": "2026-12-29"
+  },
+  {
    "id": "the-espresso-lab-la-negrita-mundo-novo-4",
    "roaster": "The Espresso Lab",
    "name": "La Negrita Mundo Novo",
@@ -7302,30 +7301,6 @@
    "last_updated": "2026-12-29"
   },
   {
-   "id": "the-espresso-lab-samambaia-natural-yellow-catucai",
-   "roaster": "The Espresso Lab",
-   "name": "Samambaia Natural Yellow Catucai",
-   "origin": "Brazil",
-   "process_variety": "Natural · Yellow Catucai",
-   "tasting_notes": [
-    "roasted almonds",
-    "chocolate",
-    "tangerines"
-   ],
-   "weight_g": 200,
-   "price": {
-    "amount": 80.0,
-    "currency": "AED",
-    "from": false
-   },
-   "image": "https://theespressolab.com/storage/products/gallery/images/cPp1GS7Yrx04V9Ij7iMdPmKQTFPfERxXtHImmlIx.png",
-   "availability": "available",
-   "is_new": false,
-   "url": "https://theespressolab.com/products-details/samambaia-natural-yellow-catucai",
-   "url_verified": true,
-   "last_updated": "2026-12-29"
-  },
-  {
    "id": "big-sur-26-27-new-season-ecuador-finca-alaska-del-sur-washed-typica-mejorado-南阿拉斯加-水洗加强铁皮卡-150g",
    "roaster": "Big Sur",
    "name": "Finca Alaska del Sur Washed Typica Mejorado",
@@ -7349,32 +7324,6 @@
    "url_verified": true,
    "last_updated": "2026-12-29",
    "image": "https://cdn.shopify.com/s/files/1/0680/8079/5738/files/1_41-1.png?v=1797177056"
-  },
-  {
-   "id": "big-sur-26-27-new-season-ecuador-finca-alaska-del-sur-washed-geisha-南阿拉斯加-水洗瑰夏-150g",
-   "roaster": "Big Sur",
-   "name": "Finca Alaska del Sur Washed Geisha",
-   "origin": "Ecuador",
-   "process_variety": "Washed · Geisha",
-   "tasting_notes": [
-    "citrus",
-    "berry",
-    "white grape",
-    "apricot",
-    "peach"
-   ],
-   "weight_g": 150,
-   "price": {
-    "amount": 45.0,
-    "currency": "USD",
-    "from": false
-   },
-   "availability": "available",
-   "is_new": true,
-   "url": "https://bigsurcafe.com/products/26-27-new-season-ecuador-finca-alaska-del-sur-washed-geisha-南阿拉斯加-水洗瑰夏-150g",
-   "url_verified": true,
-   "last_updated": "2026-12-29",
-   "image": "https://cdn.shopify.com/s/files/1/0680/8079/5738/files/1_42-1_91ee6881-1d2d-43ea-ab17-f2d220854785.png?v=1797177320"
   },
   {
    "id": "big-sur-26-27-new-season-peru-la-lucuma-washed-geisha-vsc27-蛋黄果庄园-水洗瑰夏-150g",
