@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-28T07:47:39",
+  "updated_at": "2026-12-29T03:42:30",
   "seller": "Nanjing Eco Farm Trading Co., Ltd. (南京意可坊进出口贸易有限公司)",
   "note": "Green beans per pack (bukan per lb) — harga Taobao apa adanya, CNY",
   "sources": [
@@ -201,6 +201,21 @@
    "price_cny": 190.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/L25CTGRvMUxibWRuT05EelpFaXVjUT09.htm",
+   "url_verified": false
+  },
+  {
+   "lot": "2026空运 埃塞 西达摩 歌塔 74158 厌氧日晒 G1",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Ethiopia",
+   "process": "74158 · Anaerobic natural",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥280 / pack",
+   "price_cny": 280.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/V05ncU5vRnJsb0NUU1pyU2JEM0tFUT09.htm",
    "url_verified": false
   },
   {
@@ -546,21 +561,6 @@
    "price_cny": 500.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/WHU1ellCWFdsUnU3WUtQNFNrWFpPdz09.htm",
-   "url_verified": false
-  },
-  {
-   "lot": "2026空运 哥斯达黎加 沃庄园 Lot 60 瑰夏 红蜜处理 SHB",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Costa Rica",
-   "process": "Geisha · Red honey",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥420 / pack",
-   "price_cny": 420.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/am5PRGxwUS9LUm0zbUcrUUVGUEZHQT09.htm",
    "url_verified": false
   },
   {
