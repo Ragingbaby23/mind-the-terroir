@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-29T07:56:56",
+  "updated_at": "2026-12-30T07:41:26",
   "note": "Green beans: beans mentah, untuk roaster. Shrub/C2C per lb USD; Ecofarm per pack CNY",
   "sources": [
    "sweetmarias.com (Coffee Shrub)",
@@ -4919,6 +4919,42 @@
    "url_verified": false
   },
   {
+   "lot": "Ana Cecilia, Sao Luiz Estate Natural Lot 18",
+   "roaster": "Crop to Cup",
+   "origin": null,
+   "process": "Natural",
+   "tasting_notes": [],
+   "price_per_lb": 5.66,
+   "currency": "USD",
+   "url": "https://www.croptocup.com/product/ana-cecilia-sao-luiz-estate-natural-lot-18/",
+   "sku": "INV05746",
+   "url_verified": false
+  },
+  {
+   "lot": "Ana Cecilia, Sao Luiz Estate Natural Lot 21",
+   "roaster": "Crop to Cup",
+   "origin": null,
+   "process": "Natural",
+   "tasting_notes": [],
+   "price_per_lb": 5.27,
+   "currency": "USD",
+   "url": "https://www.croptocup.com/product/ana-cecilia-sao-luiz-estate-natural-lot-21/",
+   "sku": "INV05749",
+   "url_verified": false
+  },
+  {
+   "lot": "Ana Cecilia, Sao Luiz Estate Natural Lot 22",
+   "roaster": "Crop to Cup",
+   "origin": null,
+   "process": "Natural",
+   "tasting_notes": [],
+   "price_per_lb": 5.91,
+   "currency": "USD",
+   "url": "https://www.croptocup.com/product/ana-cecilia-sao-luiz-estate-natural-lot-22/",
+   "sku": "INV05750",
+   "url_verified": false
+  },
+  {
    "lot": "Ana Cecillia Veloso, Sao Luiz Estate Red Catuai Natural 1499",
    "roaster": "Crop to Cup",
    "origin": null,
@@ -5603,42 +5639,6 @@
    "url_verified": false
   },
   {
-   "lot": "Bekele Belacho, Bombe, Honey, G1",
-   "roaster": "Crop to Cup",
-   "origin": "Ethiopia",
-   "process": "Washed",
-   "tasting_notes": [],
-   "price_per_lb": 8.84,
-   "currency": "USD",
-   "url": "https://www.croptocup.com/product/bekele-belacho-bombe-honey-g1/",
-   "sku": "INV02794",
-   "url_verified": false
-  },
-  {
-   "lot": "Bekele Belacho, Bombe, Lactic Natural, Grade 1",
-   "roaster": "Crop to Cup",
-   "origin": "Ethiopia",
-   "process": "Natural",
-   "tasting_notes": [],
-   "price_per_lb": 8.26,
-   "currency": "USD",
-   "url": "https://www.croptocup.com/product/bekele-belacho-bombe-lactic-natural-grade-1/",
-   "sku": "INV02097",
-   "url_verified": false
-  },
-  {
-   "lot": "Bekele Belacho, Bombe, Natural (Shade Drying Exp), Grade 1",
-   "roaster": "Crop to Cup",
-   "origin": "Ethiopia",
-   "process": "Natural",
-   "tasting_notes": [],
-   "price_per_lb": 7.41,
-   "currency": "USD",
-   "url": "https://www.croptocup.com/product/bekele-belacho-bombe-natural-shade-drying-exp-grade-1/",
-   "sku": "INV02100",
-   "url_verified": false
-  },
-  {
    "lot": "果加拼配 Fruity Blend",
    "roaster": "Ecofarm 意可坊",
    "origin": null,
@@ -6014,21 +6014,6 @@
    "url_verified": false
   },
   {
-   "lot": "2026肯尼亚 卡里米库 SL28&鲁伊鲁11&巴蒂安水洗AA",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Kenya",
-   "process": "SL28 · Washed",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥145 / pack",
-   "price_cny": 145.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/aXl6NUpmK1JsQVIvbkV2YWMzY2hLdz09.htm",
-   "url_verified": false
-  },
-  {
    "lot": "2026空运 埃塞俄比亚 西达摩 埃托 伯纳 74158 蜜处理 G1",
    "roaster": "Ecofarm 意可坊",
    "origin": "Ethiopia",
@@ -6254,21 +6239,6 @@
    "url_verified": false
   },
   {
-   "lot": "2026空运 巴拿马 阿布庄园 瑰夏",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Panama",
-   "process": "Geisha",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥1590 / pack",
-   "price_cny": 1590.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/UkR0TGh1dUFLdWxRdzJ4WE5GN29Kdz09.htm",
-   "url_verified": false
-  },
-  {
    "lot": "2026巴拿马 圣特蕾莎庄园 卡杜拉&卡杜艾 水洗 SHB",
    "roaster": "Ecofarm 意可坊",
    "origin": "Panama",
@@ -6419,18 +6389,18 @@
    "url_verified": false
   },
   {
-   "lot": "2026空运哥斯达黎加圣马丁庄园M-1056 瑰夏 双重水洗 SHB",
+   "lot": "2026 巴拿马 哈特曼庄园 卡杜拉 日晒 SHB",
    "roaster": "Ecofarm 意可坊",
-   "origin": "Costa Rica",
-   "process": "Geisha · Washed",
+   "origin": "Panama",
+   "process": "Caturra · Natural",
    "tasting_notes": [],
    "score": null,
    "arrival": null,
    "price_per_lb": null,
-   "price_display": "¥480 / pack",
-   "price_cny": 480.0,
+   "price_display": "¥140 / pack",
+   "price_cny": 140.0,
    "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/TnNRNU96cElVblVwdi9xazIwNklMUT09.htm",
+   "url": "https://www.taobao.com/list/item/RnFxYlJkbUF5a3lxUVBabCtWRXNJUT09.htm",
    "url_verified": false
   },
   {
@@ -6446,6 +6416,21 @@
    "price_cny": 120.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/QVR3aGJYTS9vSi81Tkg3L1prV1RPdz09.htm",
+   "url_verified": false
+  },
+  {
+   "lot": "2026 哥斯达黎加 大地之歌庄园M-2557 埃塞种红蜜",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Ethiopia",
+   "process": "Red honey",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥180 / pack",
+   "price_cny": 180.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/MFZnK3lEazN2bU81bkY1OW9ISklsUT09.htm",
    "url_verified": false
   },
   {

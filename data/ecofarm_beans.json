@@ -1,6 +1,6 @@
 {
  "meta": {
-  "updated_at": "2026-12-29T07:56:24",
+  "updated_at": "2026-12-30T07:40:56",
   "seller": "Nanjing Eco Farm Trading Co., Ltd. (南京意可坊进出口贸易有限公司)",
   "note": "Green beans per pack (bukan per lb) — harga Taobao apa adanya, CNY",
   "sources": [
@@ -384,21 +384,6 @@
    "url_verified": false
   },
   {
-   "lot": "2026肯尼亚 卡里米库 SL28&鲁伊鲁11&巴蒂安水洗AA",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Kenya",
-   "process": "SL28 · Washed",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥145 / pack",
-   "price_cny": 145.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/aXl6NUpmK1JsQVIvbkV2YWMzY2hLdz09.htm",
-   "url_verified": false
-  },
-  {
    "lot": "2026空运 埃塞俄比亚 西达摩 埃托 伯纳 74158 蜜处理 G1",
    "roaster": "Ecofarm 意可坊",
    "origin": "Ethiopia",
@@ -624,21 +609,6 @@
    "url_verified": false
   },
   {
-   "lot": "2026空运 巴拿马 阿布庄园 瑰夏",
-   "roaster": "Ecofarm 意可坊",
-   "origin": "Panama",
-   "process": "Geisha",
-   "tasting_notes": [],
-   "score": null,
-   "arrival": null,
-   "price_per_lb": null,
-   "price_display": "¥1590 / pack",
-   "price_cny": 1590.0,
-   "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/UkR0TGh1dUFLdWxRdzJ4WE5GN29Kdz09.htm",
-   "url_verified": false
-  },
-  {
    "lot": "2026巴拿马 圣特蕾莎庄园 卡杜拉&卡杜艾 水洗 SHB",
    "roaster": "Ecofarm 意可坊",
    "origin": "Panama",
@@ -789,18 +759,18 @@
    "url_verified": false
   },
   {
-   "lot": "2026空运哥斯达黎加圣马丁庄园M-1056 瑰夏 双重水洗 SHB",
+   "lot": "2026 巴拿马 哈特曼庄园 卡杜拉 日晒 SHB",
    "roaster": "Ecofarm 意可坊",
-   "origin": "Costa Rica",
-   "process": "Geisha · Washed",
+   "origin": "Panama",
+   "process": "Caturra · Natural",
    "tasting_notes": [],
    "score": null,
    "arrival": null,
    "price_per_lb": null,
-   "price_display": "¥480 / pack",
-   "price_cny": 480.0,
+   "price_display": "¥140 / pack",
+   "price_cny": 140.0,
    "currency": "CNY",
-   "url": "https://www.taobao.com/list/item/TnNRNU96cElVblVwdi9xazIwNklMUT09.htm",
+   "url": "https://www.taobao.com/list/item/RnFxYlJkbUF5a3lxUVBabCtWRXNJUT09.htm",
    "url_verified": false
   },
   {
@@ -816,6 +786,21 @@
    "price_cny": 120.0,
    "currency": "CNY",
    "url": "https://www.taobao.com/list/item/QVR3aGJYTS9vSi81Tkg3L1prV1RPdz09.htm",
+   "url_verified": false
+  },
+  {
+   "lot": "2026 哥斯达黎加 大地之歌庄园M-2557 埃塞种红蜜",
+   "roaster": "Ecofarm 意可坊",
+   "origin": "Ethiopia",
+   "process": "Red honey",
+   "tasting_notes": [],
+   "score": null,
+   "arrival": null,
+   "price_per_lb": null,
+   "price_display": "¥180 / pack",
+   "price_cny": 180.0,
+   "currency": "CNY",
+   "url": "https://www.taobao.com/list/item/MFZnK3lEazN2bU81bkY1OW9ISklsUT09.htm",
    "url_verified": false
   },
   {
