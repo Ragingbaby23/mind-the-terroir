@@ -64,7 +64,7 @@ export function TerroirGlobeView({
     <div className="pointer-events-none flex min-h-screen flex-col justify-between px-4 pt-20 pb-20 sm:px-6">
       <div className="mx-auto flex w-full max-w-7xl flex-col justify-between gap-4 lg:flex-row lg:items-start">
         {/* Left Title + Region Filter + Searchable Pin Index */}
-        <section className="pointer-events-auto w-full max-w-md rounded-2xl border border-[#d9cfc0] bg-[#fbf9f5]/88 p-5 backdrop-blur-md">
+        <section className="pointer-events-auto w-full max-w-md rounded-2xl border border-[#d9cfc0] bg-[#fbf9f5]/90 p-5 shadow-[0_12px_32px_-12px_rgba(28,24,21,0.12),0_2px_6px_-2px_rgba(28,24,21,0.06)] ring-1 ring-inset ring-white/55 backdrop-blur-md">
           <div className="flex items-center justify-between gap-2">
             <p className="font-mono text-[11px] uppercase tracking-widest text-[#9e4b2b]">
               3D Terroir Globe
@@ -103,11 +103,11 @@ export function TerroirGlobeView({
               aria-label={
                 locale === "id" ? "Cari micro-terroir" : "Search micro-terroirs"
               }
-              className="min-h-9 w-full rounded-xl border border-[#d9cfc0] bg-[#f5f0e6]/80 px-3 text-xs text-[#1c1815] placeholder:text-[#766a5e] focus:border-[#9e4b2b] focus:outline-none"
+              className="min-h-10 w-full rounded-xl border border-[#d9cfc0] bg-[#f5f0e6]/85 px-3.5 text-xs text-[#1c1815] placeholder:text-[#766a5e] transition-[border-color,background-color,box-shadow] duration-150 ease-out focus:border-[#9e4b2b] focus:bg-[#fbf9f5] focus:shadow-[0_0_0_3px_rgba(158,75,43,0.14)] focus:outline-none"
             />
           </div>
 
-          <div className="mt-2.5 max-h-52 overflow-y-auto pr-1">
+          <div className="atlas-scroll mt-2.5 max-h-52 overflow-y-auto pr-1">
             {visibleTerroirs.length === 0 ? (
               <p className="py-3 text-center text-xs text-[#766a5e]">
                 {locale === "id"
@@ -124,10 +124,11 @@ export function TerroirGlobeView({
                       type="button"
                       onClick={() => setTerroirId(t.id)}
                       data-testid={`terroir-pin-btn-${t.id}`}
-                      className={`inline-flex items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs transition-colors ${
+                      aria-pressed={selected}
+                      className={`inline-flex min-h-8 items-center gap-1.5 rounded-lg border px-2.5 py-1.5 text-xs font-medium transition-[background-color,border-color,color,transform] duration-150 ease-out active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[#9e4b2b] ${
                         selected
-                          ? "border-[#9e4b2b] bg-[#9e4b2b] text-white"
-                          : "border-[#d9cfc0] bg-[#f5f0e6] text-[#1c1815] hover:border-[#9e4b2b]"
+                          ? "border-[#9e4b2b] bg-[#9e4b2b] text-white shadow-[0_2px_8px_-2px_rgba(158,75,43,0.45)]"
+                          : "border-[#d9cfc0] bg-[#f5f0e6]/90 text-[#1c1815] hover:border-[#9e4b2b]/70 hover:bg-[#ede6da]"
                       }`}
                     >
                       <span
