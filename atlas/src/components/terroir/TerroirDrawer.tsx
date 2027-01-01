@@ -40,7 +40,7 @@ export function TerroirDrawer({ terroir, locale, onClose }: TerroirDrawerProps) 
       key={terroir.id}
       data-testid="terroir-drawer"
       aria-labelledby="terroir-drawer-title"
-      className="animate-panel-enter pointer-events-auto max-h-[calc(100vh-7.5rem)] w-full max-w-md overflow-y-auto rounded-2xl border border-[#d9cfc0] bg-[#fbf9f5]/92 p-5 shadow-md backdrop-blur-md"
+      className="atlas-scroll animate-panel-enter pointer-events-auto max-h-[calc(100vh-7.5rem)] w-full max-w-md overflow-y-auto rounded-2xl border border-[#d9cfc0] bg-[#fbf9f5]/94 p-5 shadow-[0_14px_36px_-12px_rgba(28,24,21,0.16),0_2px_6px_-2px_rgba(28,24,21,0.06)] ring-1 ring-inset ring-white/55 backdrop-blur-md"
     >
       <div className="flex items-start justify-between gap-3">
         <div>
@@ -81,7 +81,7 @@ export function TerroirDrawer({ terroir, locale, onClose }: TerroirDrawerProps) 
             {latLabel} &middot;{" "}
             {isSubtropical
               ? locale === "id"
-                ? "Subtropical Edge"
+                ? "Tepi Subtropis"
                 : "Subtropical Edge"
               : terroir.latitudeBand}
           </span>
@@ -171,7 +171,7 @@ export function TerroirDrawer({ terroir, locale, onClose }: TerroirDrawerProps) 
                 key={pid}
                 href={`/${locale}/process/${pid}?fromTerroir=${terroir.id}`}
                 data-testid={`terroir-process-link-${pid}`}
-                className="inline-flex items-center gap-1.5 rounded-xl bg-[#1c1815] px-3.5 py-2 text-xs font-medium text-[#fbf9f5] transition-colors hover:bg-[#9e4b2b]"
+                className="inline-flex min-h-10 items-center gap-1.5 rounded-xl bg-[#1c1815] px-3.5 py-2 text-xs font-medium text-[#fbf9f5] transition-[background-color,transform] duration-150 ease-out hover:bg-[#9e4b2b] active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9e4b2b]"
               >
                 {proc.name[locale]} &rarr;
               </Link>

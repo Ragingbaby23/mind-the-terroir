@@ -35,10 +35,10 @@ export function RegionFilterBar({ locale }: RegionFilterBarProps) {
             onClick={() => setRegionFilter(reg.id)}
             data-region-filter={reg.id}
             aria-pressed={active}
-            className={`rounded-full border px-3 py-1.5 text-xs font-medium transition-colors ${
+            className={`min-h-8 rounded-full border px-3 py-1 text-xs font-medium transition-[background-color,border-color,color,transform] duration-150 ease-out active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9e4b2b] ${
               active
-                ? "border-[#1c1815] bg-[#1c1815] text-[#fbf9f5]"
-                : "border-[#d9cfc0] bg-[#fbf9f5]/90 text-[#5a5046] hover:bg-[#ede6da] hover:text-[#1c1815]"
+                ? "border-[#1c1815] bg-[#1c1815] text-[#fbf9f5] shadow-[0_2px_6px_-2px_rgba(28,24,21,0.3)]"
+                : "border-[#d9cfc0] bg-[#fbf9f5]/90 text-[#5a5046] hover:border-[#b9ab97] hover:bg-[#ede6da] hover:text-[#1c1815]"
             }`}
           >
             {reg.label[locale]}

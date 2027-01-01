@@ -152,8 +152,8 @@ export function ProcessExplorerView({
   };
 
   const panelClass = darkSurface
-    ? "border-white/15 bg-[#1a1926]/82 text-[#f4f2f8]"
-    : "border-[#d9cfc0] bg-[#fbf9f5]/88 text-[#1c1815]";
+    ? "border-white/15 bg-[#1a1926]/86 text-[#f4f2f8] shadow-[0_16px_40px_-14px_rgba(0,0,0,0.5)] ring-1 ring-inset ring-white/8"
+    : "border-[#d9cfc0] bg-[#fbf9f5]/90 text-[#1c1815] shadow-[0_12px_32px_-12px_rgba(28,24,21,0.12),0_2px_6px_-2px_rgba(28,24,21,0.06)] ring-1 ring-inset ring-white/55";
 
   return (
     <div className="relative z-10 min-h-[320vh] pointer-events-none">
@@ -165,7 +165,7 @@ export function ProcessExplorerView({
         <div className="mx-auto flex w-full max-w-7xl flex-col justify-between gap-4 lg:flex-row lg:items-start">
           {/* Left Process Info & Stage Card */}
           <section
-            className={`pointer-events-auto max-h-[calc(100vh-11rem)] w-full max-w-md overflow-y-auto rounded-2xl border p-5 backdrop-blur-md transition-colors ${panelClass}`}
+            className={`atlas-scroll pointer-events-auto max-h-[calc(100vh-11rem)] w-full max-w-md overflow-y-auto rounded-2xl border p-5 backdrop-blur-md transition-[background-color,border-color,color,box-shadow] duration-200 ease-out ${panelClass}`}
           >
             <Suspense fallback={null}>
               <ContextBreadcrumb locale={locale} darkSurface={darkSurface} />
@@ -177,7 +177,11 @@ export function ProcessExplorerView({
               darkSurface={darkSurface}
             />
 
-            <p className="font-mono text-[11px] uppercase tracking-widest text-[#9e4b2b]">
+            <p
+              className={`font-mono text-[11px] uppercase tracking-widest ${
+                darkSurface ? "text-[#e59270]" : "text-[#9e4b2b]"
+              }`}
+            >
               {activeStage.key} &middot; {interp.lightEnv}
             </p>
             <h1 className="mt-1 font-serif text-2xl font-medium leading-tight sm:text-3xl">
@@ -197,7 +201,7 @@ export function ProcessExplorerView({
                   process.id === "infused-coffee" ? "co-fermentation" : "infused-coffee"
                 }`}
                 data-testid="compare-this-process"
-                className={`inline-flex min-h-9 items-center gap-1.5 rounded-full border px-3.5 text-xs font-semibold transition-colors ${
+                className={`inline-flex min-h-10 items-center gap-1.5 rounded-full border px-3.5 text-xs font-semibold transition-[background-color,border-color,color,transform] duration-150 ease-out active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9e4b2b] ${
                   darkSurface
                     ? "border-white/20 bg-white/10 text-[#f4f2f8] hover:bg-white/20"
                     : "border-[#c5b8a4] bg-[#f5f0e6] text-[#9e4b2b] hover:bg-[#ede6da]"

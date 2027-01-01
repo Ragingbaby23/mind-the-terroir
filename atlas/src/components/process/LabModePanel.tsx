@@ -68,7 +68,7 @@ export function LabModePanel({
         >
           Lab / Researcher Mode
         </span>
-        <span className="font-mono text-[10px] opacity-75">
+        <span className="font-mono text-[10px] tabular-nums opacity-75">
           {locale === "id"
             ? `Tahap ${activeStage.index + 1}/6`
             : `Stage ${activeStage.index + 1}/6`}
@@ -78,7 +78,7 @@ export function LabModePanel({
       <p className="leading-relaxed">{labDetails.biochemicalNote[locale]}</p>
 
       {metrics.length > 0 && (
-        <div className="grid grid-cols-2 gap-2 font-mono text-[11px]">
+        <div className="grid grid-cols-2 gap-2 font-mono text-[11px] tabular-nums">
           {metrics.map((metric) => (
             <div
               key={metric.label}
@@ -141,7 +141,11 @@ export function LabModePanel({
               : "border-[#c5b8a4] bg-[#fbf9f5]/90 text-[#1c1815]"
           }`}
         >
-          <div className="mb-0.5 font-mono text-[9px] font-semibold uppercase tracking-widest text-[#9e4b2b]">
+          <div
+            className={`mb-0.5 font-mono text-[9px] font-semibold uppercase tracking-widest ${
+              darkSurface ? "text-[#e59270]" : "text-[#9e4b2b]"
+            }`}
+          >
             {locale === "id" ? "Klarifikasi Ilmiah" : "Scientific Clarification"}
           </div>
           <p>{process.scientificClarification[locale]}</p>

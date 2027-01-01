@@ -43,7 +43,7 @@ export function ProcessCatalogDrawer({
           data-testid="process-catalog-toggle"
           aria-expanded={open}
           aria-controls="process-catalog-drawer"
-          className={`inline-flex min-h-9 items-center gap-2 rounded-full border px-3.5 text-xs font-semibold transition-colors ${
+          className={`inline-flex min-h-10 items-center gap-2 rounded-full border px-3.5 text-xs font-semibold transition-[background-color,border-color,color,transform] duration-150 ease-out active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9e4b2b] ${
             darkSurface
               ? "border-white/20 bg-white/10 text-[#f4f2f8] hover:bg-white/20"
               : "border-[#c5b8a4] bg-[#f5f0e6] text-[#1c1815] hover:bg-[#e8dfd0]"
@@ -104,20 +104,20 @@ export function ProcessCatalogDrawer({
                 type="button"
                 onClick={() => setOpen(false)}
                 aria-label={locale === "id" ? "Tutup katalog" : "Close catalog"}
-                className="inline-flex h-9 w-9 items-center justify-center rounded-full border border-[#d9cfc0] bg-[#f5f0e6] text-sm font-medium text-[#1c1815] transition-colors hover:bg-[#e8dfd0]"
+                className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-[#d9cfc0] bg-[#f5f0e6] text-base font-medium text-[#1c1815] transition-[background-color,transform] duration-150 ease-out hover:bg-[#e8dfd0] active:scale-[0.96] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#9e4b2b]"
               >
-                &times;
+                <span aria-hidden="true">&times;</span>
               </button>
             </div>
 
-            <div className="flex-1 space-y-5 overflow-y-auto px-5 py-4">
+            <div className="atlas-scroll flex-1 space-y-5 overflow-y-auto px-5 py-4">
               {grouped.map(({ family, items }) => (
                 <section key={family.id}>
                   <div className="mb-2 flex items-center justify-between border-b border-[#e8dfd0] pb-1.5">
                     <h3 className="font-mono text-[11px] font-semibold uppercase tracking-widest text-[#2c5b46]">
                       {family.label[locale]}
                     </h3>
-                    <span className="font-mono text-[10px] text-[#766a5e]">
+                    <span className="font-mono text-[10px] tabular-nums text-[#766a5e]">
                       {items.length}
                     </span>
                   </div>
@@ -129,9 +129,9 @@ export function ProcessCatalogDrawer({
                           key={item.id}
                           href={`/${locale}/process/${item.id}`}
                           onClick={() => setOpen(false)}
-                          className={`block rounded-xl border px-3.5 py-2.5 transition-colors ${
+                          className={`block rounded-xl border px-3.5 py-2.5 transition-[background-color,border-color,color,transform] duration-150 ease-out active:scale-[0.99] focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-[#9e4b2b] ${
                             isActive
-                              ? "border-[#9e4b2b] bg-[#9e4b2b] text-[#fbf9f5]"
+                              ? "border-[#9e4b2b] bg-[#9e4b2b] text-[#fbf9f5] shadow-[0_2px_8px_-2px_rgba(158,75,43,0.4)]"
                               : "border-[#e6ddd0] bg-[#f5f0e6]/70 text-[#1c1815] hover:border-[#c5b8a4] hover:bg-[#ede6da]"
                           }`}
                         >
